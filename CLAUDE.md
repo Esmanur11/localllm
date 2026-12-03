@@ -25,7 +25,7 @@ Read it before changing code or writing report text. Keep it up to date when a d
 |---|---|
 | Model | Qwen2.5-7B-Instruct (open source) |
 | Variants | GGUF Q8_0 (reference), GGUF Q4_K_M, AWQ INT4 |
-| Serving | Ollama for GGUF (`http://localhost:11434/v1`), vLLM for AWQ (`http://localhost:8000/v1`). Both are OpenAI-compatible. |
+| Serving | Ollama for GGUF (`http://localhost:11434/v1`), vLLM **0.34.0** for AWQ (`http://localhost:8000/v1`, tested on Colab T4). Both are OpenAI-compatible. |
 | Hardware | One Google Colab T4 (16 GB). Nobody has an NVIDIA GPU, so **all measurements run on Colab** for a fair comparison. Ollama and vLLM do not fit together, so they run one after the other. |
 | Commercial API | OpenAI GPT. `TODO: exact model name (Team Leader)` |
 | UI | Gradio (`app.py`) |
@@ -145,7 +145,8 @@ Deadlines come from the roadmap calendar (2026). Items dated 1–2 Dec are alrea
 - [x] 1 Dec · Repo skeleton, `requirements.txt`, `.env.example`, `.gitignore`
 - [x] 2 Dec · `src/metrics/logger.py`
 - [x] Colab notebook draft
-- [ ] Run the notebook on Colab once and fix any problems (vLLM version on T4, Ollama `usage` in streaming)
+- [x] Colab test: Ollama + both GGUF models and vLLM 0.34.0 + AWQ start on T4 (3 Dec)
+- [ ] Check whether Ollama returns token `usage` when streaming
 - [ ] 3 Dec · Open and verify the literature sources (section 8)
 - [ ] 4 Dec · Draft of report section 2
 - [ ] 6 Dec · Fresh setup test following the README
@@ -191,7 +192,6 @@ Status on 3 Dec 2026.
 
 **Open questions:**
 - Name of the commercial model
-- Which vLLM version works on the T4
 - Whether Ollama returns token `usage` when streaming
 - Docker or not
 - Video link and report link for the README
