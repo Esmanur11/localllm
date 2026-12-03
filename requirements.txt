@@ -1,0 +1,19 @@
+# Shared
+python-dotenv>=1.0       # read API keys / settings from .env
+requests>=2.31           # HTTP calls to the Ollama / vLLM servers
+pandas>=2.0              # analyze the CSV files in results/
+matplotlib>=3.8          # plots for the report
+
+# Metrics logger (src/metrics/logger.py)
+psutil>=5.9              # RAM usage
+nvidia-ml-py>=12.535     # GPU memory usage (imported as "pynvml")
+
+# Web app (app.py)
+gradio>=4.40
+
+# Commercial API baseline
+openai>=1.40
+
+# vLLM (AWQ INT4) needs an NVIDIA GPU, so it is installed only in the
+# Colab notebook (notebooks/colab_setup.ipynb), not here.
+# vllm

@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- localllm project ----
+# API keys live in .env (ignored above); the template stays in the repo
+!.env.example
+
+# Model weights – too large, downloaded from Ollama / Hugging Face instead
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Hugging Face cache
+.hf_cache/
+
+# Logger self-test output
+results/_logger_demo.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
