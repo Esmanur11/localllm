@@ -1,0 +1,25 @@
+# Secrets: passed at runtime with --env-file, never baked into the image
+.env
+.env.*
+!.env.example
+
+# Git and local environments
+.git
+.venv
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Not needed by the app
+results/
+notebooks/
+models/
+docs/
+
+# Model weights (served by Ollama on the host, never in the image)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
