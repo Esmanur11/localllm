@@ -16,7 +16,7 @@ LocalLLM answers this with measured numbers. We self-host the open-source model 
 | Reference | GGUF Q8_0 | Ollama | [ollama.com/library/qwen2.5](https://ollama.com/library/qwen2.5) (`qwen2.5:7b-instruct-q8_0`) |
 | Quantized | GGUF Q4_K_M | Ollama | [ollama.com/library/qwen2.5](https://ollama.com/library/qwen2.5) (`qwen2.5:7b-instruct-q4_K_M`) |
 | Quantized | AWQ INT4 | vLLM | [huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ) |
-| Baseline | OpenAI GPT (`TODO: model name`) | OpenAI API | – |
+| Baseline | OpenAI `gpt-5.6-luna` (reasoning effort `none`) | OpenAI API | – |
 
 All measurements run on **one Google Colab T4 GPU (16 GB)** session, so every self-hosted variant is measured on the same hardware.
 

@@ -23,7 +23,7 @@ every model. The test set contains no personal or confidential data.
 `src/eval/run_benchmark.py` sends every question to every model through the shared `generate()` client — the same
 code path the Gradio app uses — so the app and the benchmark measure exactly the same thing. The two GGUF variants
 (Q8_0, Q4_K_M) are served by Ollama and the AWQ INT4 variant by vLLM, one after the other on the same Colab T4 GPU
-(16 GB), because both servers do not fit in GPU memory together; the OpenAI baseline (`TODO: model name`) is called
+(16 GB), because both servers do not fit in GPU memory together; the OpenAI baseline (`gpt-5.6-luna`, reasoning effort `none`) is called
 through its API. Each model first receives two untimed warm-up requests, because the first request also loads the
 model into GPU memory. Each question is run `TODO` time(s) per model. Generation uses the servers' default settings.
 

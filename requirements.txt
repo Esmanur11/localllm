@@ -12,7 +12,7 @@ nvidia-ml-py>=12.535     # GPU memory usage (imported as "pynvml")
 gradio>=4.40
 
 # Commercial API baseline
-openai>=1.40
+openai>=1.58             # needs reasoning_effort support
 
 # vLLM (AWQ INT4) needs an NVIDIA GPU, so it is installed only in the
 # Colab notebook (notebooks/colab_setup.ipynb), not here.

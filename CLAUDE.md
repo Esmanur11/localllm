@@ -27,7 +27,7 @@ Read it before changing code or writing report text. Keep it up to date when a d
 | Variants | GGUF Q8_0 (reference), GGUF Q4_K_M, AWQ INT4 |
 | Serving | Ollama for GGUF (`http://localhost:11434/v1`), vLLM **0.34.0** for AWQ (`http://localhost:8000/v1`, tested on Colab T4). Both are OpenAI-compatible. |
 | Hardware | One Google Colab T4 (16 GB). Nobody has an NVIDIA GPU, so **all measurements run on Colab** for a fair comparison. Ollama and vLLM do not fit together, so they run one after the other. |
-| Commercial API | OpenAI GPT. `TODO: exact model name (Team Leader)` |
+| Commercial API | OpenAI `gpt-5.6-luna` (cost-sensitive, nano-like tier). Its default reasoning effort is `medium`; `commercial_api.py` sends `reasoning_effort="none"` so no hidden reasoning tokens distort TTFT and token counts. |
 | UI | Gradio (`app.py`) |
 | Setup | `notebooks/colab_setup.ipynb` (Run all). `TODO: the Excel DevOps component mentions Docker; decide whether to add a Dockerfile or update the Excel` |
 | Language | Python 3.10+. Code, comments, README and report are in English. |
@@ -99,7 +99,8 @@ Record fields: `timestamp`, `model_name`, `backend`, `prompt_id`, `ttft_s`, `tot
 
 ### 4.3 Cost per query – `src/cost/cost_calculator.py`
 
-- Name and signature: `TODO (Team Leader / Project Manager)`. It is used by `app.py` and the cost comparison.
+- `cost_per_query(record) -> float | None` (USD). `record` is the record returned by `generate()`. It is used by `app.py` and the cost comparison.
+- Prices are filled in with source and date (4 Dec 2026): `gpt-5.6-luna` $0.20 / $1.20 per 1M input / output tokens (OpenAI pricing page); self-hosted $0.5619636 per hour = Colab Enterprise T4 + 2 N1 vCPU + 13 GiB N1 memory, us-central1 (cloud.google.com/colab/pricing). The "Price" column already includes the management fee (confirmed by the Team Leader / Project Manager from the page footnote).
 - Commercial API: token count × the API's current token price.
 - Self-hosted: hourly hardware cost ÷ questions answered per hour (throughput comes from our benchmark).
 - Every price (API token price, Colab / GPU hourly price) is written with its source and date. These are the only external numbers allowed.
@@ -111,7 +112,8 @@ Defined in `.env.example` (local), set by the notebook (Colab) and passed with `
 | Variable | Default | Read by |
 |---|---|---|
 | `OPENAI_API_KEY` | – (secret) | `src/baseline/commercial_api.py` |
-| `OPENAI_MODEL` | `TODO` | `src/baseline/commercial_api.py` |
+| `OPENAI_MODEL` | `gpt-5.6-luna` | `src/baseline/commercial_api.py` |
+| `OPENAI_REASONING_EFFORT` | `none` | `src/baseline/commercial_api.py` |
 | `OLLAMA_BASE_URL` | `http://localhost:11434/v1` (Docker: `http://host.docker.internal:11434/v1`) | `src/serving/` |
 | `VLLM_BASE_URL` | `http://localhost:8000/v1` | `src/serving/` |
 | `HF_TOKEN` | – (optional) | model downloads |
@@ -194,18 +196,16 @@ Deadlines come from the roadmap calendar (2026). Items dated 1–2 Dec are alrea
 
 ## 7. Current repo status
 
-Status on 3 Dec 2026.
+Status on 4 Dec 2026.
 
-**Done:** README, `requirements.txt`, `.env.example`, `.gitignore`, `src/metrics/logger.py` (tested locally without a GPU), `notebooks/colab_setup.ipynb` (valid file, not yet run on Colab).
+**Done:** README, `requirements.txt`, `.env.example`, `.gitignore`, Dockerfile, `src/metrics/logger.py`, `notebooks/colab_setup.ipynb` (setup tested on Colab T4), `src/serving/`, `src/quantization/`, `src/eval/`, `src/baseline/commercial_api.py`, `docs/architecture.png`, and `app.py` (connected to `generate()`; tested only against the fake server).
 
 **Missing / not started:**
-- `app.py`
-- `src/baseline/commercial_api.py`
-- `src/cost/cost_calculator.py`
+- OpenAI API key
+- First real run of `generate()` / `app.py` against Ollama and vLLM
 - `results/*.csv` (no measurements yet)
 
 **Open questions:**
-- Name of the commercial model
 - Whether Ollama returns token `usage` when streaming
 - Docker or not
 - Video link and report link for the README

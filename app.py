@@ -1,196 +1,130 @@
+"""
+LocalLLM Gradio app.
+
+The user asks a question, picks a model and sees the answer together with
+the measured TTFT, tokens/s, total time and cost per query. In side-by-side
+mode the same question goes to two models.
+
+Every request goes through the shared generate() client (src/serving/), the
+same code path the benchmark uses, so the numbers on screen are measured in
+exactly the same way as in the results table.
+
+Run from the repo root:
+    python app.py        -> http://localhost:7860
+"""
 
 import gradio as gr
 
-
-# ---------------------------------
-# 1. MODEL LISTESI
-# ---------------------------------
-
-MODELS = ["Q8_0", "Q4_K_M", "AWQ", "OpenAI"]
+from src.cost.cost_calculator import cost_per_query
+from src.serving import generate
 
 
 # ---------------------------------
-# 2. MOCK GENERATE FUNCTION
+# 1. MODEL LIST
 # ---------------------------------
 
-def generate(model_name, prompt):
-    """
-    Backend hazir olana kadar ornek cevap uretir.
-    Daha sonra gercek generate() ile entegre edilecek.
-    """
-
-    answer = (
-        f"[MOCK RESPONSE - {model_name}]\n\n"
-        f"Bu, {model_name} modeli icin ornek cevaptir.\n\n"
-        f"Gonderdigin soru: {prompt}"
-    )
-
-    record = {
-        "ttft_s": 0.42,
-        "tokens_per_s": 35.5,
-        "total_s": 2.10,
-        "input_tokens": len(prompt.split()),
-        "output_tokens": 20
-    }
-
-    return answer, record
+# Label shown in the UI -> model key in MODELS (src/serving/client.py)
+MODEL_CHOICES = [
+    ("GGUF Q8_0 – reference (Ollama)", "qwen2.5-7b-q8_0"),
+    ("GGUF Q4_K_M (Ollama)", "qwen2.5-7b-q4_k_m"),
+    ("AWQ INT4 (vLLM)", "qwen2.5-7b-awq"),
+    ("OpenAI – commercial API", "openai"),
+]
 
 
 # ---------------------------------
-# 3. COST CALCULATION
+# 2. METRIC PANEL
 # ---------------------------------
 
-def cost_per_query(record):
-    """
-    Gecici maliyet fonksiyonu.
-    Gercek fiyatlandirma backend hazir olunca eklenecek.
-    """
+def fmt(value, unit="", digits=2):
+    """Format a number for the panel; None means it was not measured."""
+    if value is None:
+        return "n/a"
+    return f"{value:.{digits}f}{unit}"
 
-    return None
-
-
-# ---------------------------------
-# 4. METRIC PANEL
-# ---------------------------------
 
 def format_metrics(record):
-
+    """Turn a record from generate() into the text of the metrics panel."""
     cost = cost_per_query(record)
-
-    if cost is None:
-        cost_text = "Backend baglantisi bekleniyor (mock)"
-    else:
-        cost_text = f"${cost:.6f}"
+    cost_text = "price not set yet" if cost is None else f"${cost:.6f}"
 
     return (
-        f"TTFT: {record['ttft_s']} seconds\n"
-        f"Tokens/s: {record['tokens_per_s']}\n"
-        f"Total time: {record['total_s']} seconds\n"
+        f"TTFT: {fmt(record['ttft_s'], ' s')}\n"
+        f"Tokens/s: {fmt(record['tokens_per_s'], digits=1)}\n"
+        f"Total time: {fmt(record['total_s'], ' s')}\n"
+        f"Tokens (in / out): {record['input_tokens']} / {record['output_tokens']}"
+        f" ({record['token_count_method']})\n"
         f"Cost per query: {cost_text}"
     )
 
 
 # ---------------------------------
-# 5. CHAT AND COMPARISON
+# 3. CHAT AND COMPARISON
 # ---------------------------------
 
-def run_comparison(prompt, model_a, compare, model_b):
-
-    if not prompt.strip():
-        return (
-            "Please enter a question.",
-            "",
-            "",
-            ""
-        )
-
+def ask(model_key, prompt):
+    """Ask one model; on error show a message instead of crashing the app."""
     try:
-        answer_a, record_a = generate(model_a, prompt)
-        metrics_a = format_metrics(record_a)
+        answer, record = generate(model_key, prompt)
+        return answer, format_metrics(record)
+    except Exception as e:  # e.g. the server of this model is not running
+        return (f"Model error ({type(e).__name__}): {e}\n\n"
+                "Is the server for this model running?"), "Metrics unavailable"
 
-    except Exception as e:
-        answer_a = f"Model error: {e}"
-        metrics_a = "Metrics unavailable"
+
+def run_comparison(prompt, model_a, compare, model_b):
+    if not prompt.strip():
+        return "Please enter a question.", "", "", ""
+
+    answer_a, metrics_a = ask(model_a, prompt)
 
     if compare:
-
-        try:
-            answer_b, record_b = generate(model_b, prompt)
-            metrics_b = format_metrics(record_b)
-
-        except Exception as e:
-            answer_b = f"Model error: {e}"
-            metrics_b = "Metrics unavailable"
-
+        answer_b, metrics_b = ask(model_b, prompt)
     else:
-        answer_b = "Comparison mode is disabled."
-        metrics_b = ""
+        answer_b, metrics_b = "Comparison mode is disabled.", ""
 
     return answer_a, metrics_a, answer_b, metrics_b
 
 
 # ---------------------------------
-# 6. GRADIO INTERFACE
+# 4. GRADIO INTERFACE
 # ---------------------------------
 
 with gr.Blocks(title="LocalLLM Model Comparison") as demo:
 
     gr.Markdown("# LocalLLM - Model Comparison")
-
-    gr.Markdown(
-        "Self-Hosted Quantized LLM Serving: "
-        "Quality, Latency and Cost"
-    )
+    gr.Markdown("Self-Hosted Quantized LLM Serving: Quality, Latency and Cost")
 
     with gr.Row():
+        model_a = gr.Dropdown(choices=MODEL_CHOICES, value="qwen2.5-7b-q8_0", label="First model")
+        model_b = gr.Dropdown(choices=MODEL_CHOICES, value="qwen2.5-7b-q4_k_m", label="Second model")
 
-        model_a = gr.Dropdown(
-            choices=MODELS,
-            value="Q8_0",
-            label="First model"
-        )
+    compare = gr.Checkbox(label="Enable side-by-side comparison", value=True)
 
-        model_b = gr.Dropdown(
-            choices=MODELS,
-            value="Q4_K_M",
-            label="Second model"
-        )
-
-    compare = gr.Checkbox(
-        label="Enable side-by-side comparison",
-        value=True
-    )
-
-    prompt = gr.Textbox(
-        label="Your question",
-        placeholder="Ask something...",
-        lines=3
-    )
+    prompt = gr.Textbox(label="Your question", placeholder="Ask something...", lines=3)
 
     send = gr.Button("Generate", variant="primary")
 
     with gr.Row():
-
         with gr.Column():
             gr.Markdown("## Model A")
-
-            answer_a = gr.Textbox(
-                label="Model answer",
-                lines=7
-            )
-
-            metrics_a = gr.Textbox(
-                label="Performance metrics",
-                lines=5
-            )
+            answer_a = gr.Textbox(label="Model answer", lines=7)
+            metrics_a = gr.Textbox(label="Performance metrics", lines=5)
 
         with gr.Column():
             gr.Markdown("## Model B")
-
-            answer_b = gr.Textbox(
-                label="Model answer",
-                lines=7
-            )
-
-            metrics_b = gr.Textbox(
-                label="Performance metrics",
-                lines=5
-            )
+            answer_b = gr.Textbox(label="Model answer", lines=7)
+            metrics_b = gr.Textbox(label="Performance metrics", lines=5)
 
     send.click(
         fn=run_comparison,
         inputs=[prompt, model_a, compare, model_b],
-        outputs=[
-            answer_a,
-            metrics_a,
-            answer_b,
-            metrics_b
-        ]
+        outputs=[answer_a, metrics_a, answer_b, metrics_b],
     )
 
 
 # ---------------------------------
-# 7. APPLICATION START
+# 5. APPLICATION START
 # ---------------------------------
 
 if __name__ == "__main__":

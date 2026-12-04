@@ -29,6 +29,10 @@ def generate_commercial(prompt, prompt_id=None):
     # Read configuration from environment variables
     api_key = os.getenv("OPENAI_API_KEY")
     model_name = os.getenv("OPENAI_MODEL")
+    # gpt-5.6-luna reasons with effort "medium" by default. Hidden reasoning tokens
+    # would delay the first visible token and inflate the output token count, so the
+    # comparison with the self-hosted models would not be fair. We switch it off.
+    reasoning_effort = os.getenv("OPENAI_REASONING_EFFORT", "none")
 
     if not api_key:
         raise RuntimeError("OPENAI_API_KEY is not configured.")
@@ -55,7 +59,8 @@ def generate_commercial(prompt, prompt_id=None):
             {"role": "user", "content": prompt}
         ],
         stream=True,
-        stream_options={"include_usage": True}
+        stream_options={"include_usage": True},
+        reasoning_effort=reasoning_effort
     )
 
     response_parts = []
