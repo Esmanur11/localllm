@@ -49,7 +49,7 @@ localllm/
 ├── notebooks/colab_setup.ipynb     # one-click setup on Colab
 ├── src/
 │   ├── serving/client.py           # generate() client + MODELS (model key -> server)
-│   ├── quantization/               # variant notes and config
+│   ├── quantization/               # variant notes (README.md), variants.py, measure_variants.py
 │   ├── metrics/logger.py           # TTFT, tokens/s, total latency, memory
 │   ├── baseline/commercial_api.py  # commercial API baseline
 │   ├── cost/cost_calculator.py     # cost per query

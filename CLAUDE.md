@@ -166,9 +166,10 @@ Deadlines come from the roadmap calendar (2026). Items dated 1–2 Dec are alrea
 - [ ] 6 Dec · Fresh setup test following the README
 
 **Model / Retrieval Engineer**
-- [ ] 2 Dec · All 3 variants running; notes and config in `src/quantization/`
-- [ ] 3 Dec · Disk size and memory per variant (from `ollama list` and the logger)
-- [ ] 4 Dec · Draft of report section 3 (at least 3 alternatives in a table, at least one measured)
+- [x] 4 Dec · Notes and config in `src/quantization/` (`README.md`, `variants.py`)
+- [x] Disk size Q8_0 = 8.1 GB, Q4_K_M = 4.7 GB (`ollama list` on Colab)
+- [ ] AWQ disk size + GPU memory of all variants: run `python -m src.quantization.measure_variants …` on Colab → `results/variant_measurements.csv`
+- [x] 4 Dec · Report section 3 (`docs/report_section_3.md`)
 
 **Evaluation & Testing**
 - [ ] 2 Dec · Final `src/eval/test_set.jsonl`
@@ -196,7 +197,6 @@ Status on 3 Dec 2026.
 
 **Missing / not started:**
 - `app.py`
-- `src/quantization/` notes and config
 - `src/baseline/commercial_api.py`
 - `src/cost/cost_calculator.py`
 - `src/eval/test_set.jsonl`, `src/eval/run_benchmark.py` (the benchmark arguments in the notebook are placeholders)
