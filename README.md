@@ -139,10 +139,15 @@ Open http://localhost:7860. On Linux, Ollama must also listen outside localhost:
 ## 5. Benchmark
 
 ```bash
-python -m src.eval.run_benchmark          # TODO: final arguments
+# Ollama variants + OpenAI baseline
+python -m src.eval.run_benchmark --models qwen2.5-7b-q8_0 qwen2.5-7b-q4_k_m openai --test-set src/eval/test_set.jsonl --output results/benchmark_results.csv
+# AWQ variant (vLLM), appended to the same CSV
+python -m src.eval.run_benchmark --models qwen2.5-7b-awq --test-set src/eval/test_set.jsonl --output results/benchmark_results.csv
+# results table + failure examples
+python -m src.eval.summarize
 ```
 
-Run it from the repository root. It sends every question in `src/eval/test_set.jsonl` to each model through `generate()` and writes the results to `results/`. On Colab the notebook runs it for you.
+Run it from the repository root. It sends every question in `src/eval/test_set.jsonl` (74 questions: 54 team-written in Turkish and English, 20 from GSM8K) to each model through `generate()`, scores the answer automatically against the reference answer and writes one row per request to `results/benchmark_results.csv`. Details: [`src/eval/README.md`](src/eval/README.md). On Colab the notebook runs it for you.
 
 ## 6. Results
 

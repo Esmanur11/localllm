@@ -120,7 +120,9 @@ Defined in `.env.example` (local), set by the notebook (Colab) and passed with `
 
 ### 4.5 Commands
 
-- Benchmark: `python -m src.eval.run_benchmark …`, run from the repo root. `-m` is needed so `from src.… import …` works.
+- Benchmark: `python -m src.eval.run_benchmark --models <keys> --test-set src/eval/test_set.jsonl --output results/benchmark_results.csv [--repeats N] [--warmup 2] [--limit N]`, run from the repo root. `-m` is needed so `from src.… import …` works. Then `python -m src.eval.summarize` builds `results/benchmark_summary.md` and `results/failure_examples.md`.
+- Quality = accuracy of automatic scoring against `reference_answer` (exact / keyword / numeric / JSON / regex checks, see `src/eval/scoring.py`). No LLM-as-judge.
+- Scoring tests: `python -m pytest tests/ -q`
 - App: `python app.py`. For Colab, `app.py` defines a module-level Gradio object named `demo` and only calls `demo.launch()` under `if __name__ == "__main__":`.
 
 ## 5. Roles
@@ -172,8 +174,9 @@ Deadlines come from the roadmap calendar (2026). Items dated 1–2 Dec are alrea
 - [x] 4 Dec · Report section 3 (`docs/report_section_3.md`)
 
 **Evaluation & Testing**
-- [ ] 2 Dec · Final `src/eval/test_set.jsonl`
-- [ ] 3 Dec · `src/eval/run_benchmark.py`, run on all variants + API → `results/benchmark_results.csv`
+- [x] 4 Dec · Final `src/eval/test_set.jsonl`: 74 questions (54 team-written, 27 TR + 27 EN, and 20 from the GSM8K test split, seed 42)
+- [x] 4 Dec · `src/eval/run_benchmark.py`, `src/eval/scoring.py`, `src/eval/summarize.py` (tested against a fake OpenAI-compatible server through the real `generate()`)
+- [ ] Run on Colab on all variants + API → `results/benchmark_results.csv`
 - [ ] 3 Dec · Pick at least one hard case and one failure example (for section 7)
 - [ ] 4 Dec · Draft of report section 5 with the results table
 
@@ -199,7 +202,6 @@ Status on 3 Dec 2026.
 - `app.py`
 - `src/baseline/commercial_api.py`
 - `src/cost/cost_calculator.py`
-- `src/eval/test_set.jsonl`, `src/eval/run_benchmark.py` (the benchmark arguments in the notebook are placeholders)
 - `results/*.csv` (no measurements yet)
 
 **Open questions:**
