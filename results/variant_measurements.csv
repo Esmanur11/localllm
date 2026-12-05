@@ -1,0 +1,4 @@
+timestamp,model_name,backend,model_id,disk_size_gb,model_vram_mb,gpu_mem_used_mb,ram_used_mb
+2026-12-05T10:38:43+00:00,qwen2.5-7b-q8_0,ollama,qwen2.5:7b-instruct-q8_0,8.1,7532.4,8106.2,1812.9
+2026-12-05T10:41:26+00:00,qwen2.5-7b-q4_k_m,ollama,qwen2.5:7b-instruct-q4_K_M,4.68,4535.1,5110.2,1802.2
+2026-12-05T11:02:12+00:00,qwen2.5-7b-awq,vllm,Qwen/Qwen2.5-7B-Instruct-AWQ,5.58,,12976.2,4088.6

@@ -21,27 +21,38 @@ VARIANTS = {
         "format": "GGUF Q8_0 (8-bit)",
         "source_url": "https://ollama.com/library/qwen2.5",
         "download": "ollama pull qwen2.5:7b-instruct-q8_0",
-        # Measured on Colab with `ollama list`
+        # Measured on Colab with `ollama list` and measure_variants.py
         "disk_size_gb": 8.1,
         "disk_size_source": "ollama list (Colab)",
+        # Weights + Ollama's KV cache and buffers (`ollama ps` size_vram), MiB
+        "gpu_memory_mib": 7532.4,
+        "gpu_memory_source": "measure_variants.py -> results/variant_measurements.csv (model_vram_mb)",
     },
     "qwen2.5-7b-q4_k_m": {
         "role": "quantized",
         "format": "GGUF Q4_K_M (4-bit k-quant)",
         "source_url": "https://ollama.com/library/qwen2.5",
         "download": "ollama pull qwen2.5:7b-instruct-q4_K_M",
-        # Measured on Colab with `ollama list`
-        "disk_size_gb": 4.7,
-        "disk_size_source": "ollama list (Colab)",
+        # Measured on Colab with `ollama list` (4.7) and measure_variants.py (4.68)
+        "disk_size_gb": 4.68,
+        "disk_size_source": "measure_variants.py -> results/variant_measurements.csv",
+        # Weights + Ollama's KV cache and buffers (`ollama ps` size_vram), MiB
+        "gpu_memory_mib": 4535.1,
+        "gpu_memory_source": "measure_variants.py -> results/variant_measurements.csv (model_vram_mb)",
     },
     "qwen2.5-7b-awq": {
         "role": "quantized",
         "format": "AWQ INT4 (4-bit weights)",
         "source_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ",
         "download": "downloaded by `vllm serve Qwen/Qwen2.5-7B-Instruct-AWQ`",
-        # Not measured yet: run measure_variants.py on Colab
-        "disk_size_gb": None,
-        "disk_size_source": None,
+        # Size of the downloaded files in the Hugging Face cache
+        "disk_size_gb": 5.58,
+        "disk_size_source": "measure_variants.py -> results/variant_measurements.csv",
+        # Weights only (vLLM log "Model loading took 5.29 GiB"), 5.29 * 1024 MiB.
+        # Not directly comparable with the Ollama values, which also include the KV cache.
+        # vLLM's whole-GPU value (12976 MB) is its startup reservation, not the model.
+        "gpu_memory_mib": 5416.96,
+        "gpu_memory_source": "vLLM startup log -> results/vllm_awq_log.txt",
     },
 }
 

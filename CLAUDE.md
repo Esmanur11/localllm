@@ -172,7 +172,7 @@ Deadlines come from the roadmap calendar (2026). Items dated 1–2 Dec are alrea
 **Model / Retrieval Engineer**
 - [x] 4 Dec · Notes and config in `src/quantization/` (`README.md`, `variants.py`)
 - [x] Disk size Q8_0 = 8.1 GB, Q4_K_M = 4.7 GB (`ollama list` on Colab)
-- [ ] AWQ disk size + GPU memory of all variants: run `python -m src.quantization.measure_variants …` on Colab → `results/variant_measurements.csv`
+- [x] 5 Dec · Disk size + GPU memory of all variants (`results/variant_measurements.csv`, AWQ weights from `results/vllm_awq_log.txt`)
 - [x] 4 Dec · Report section 3 (`docs/report_section_3.md`)
 
 **Evaluation & Testing**

@@ -151,9 +151,32 @@ Run it from the repository root. It sends every question in `src/eval/test_set.j
 
 ## 6. Results
 
-`TODO: results table from results/benchmark_results.csv and results/cost_comparison.csv.`
+Every number in this section comes from our own runs on a Google Colab T4 (16 GB). Benchmark: one session on 4 Dec 2026, 74 questions per model, 1 run per question, 2 untimed warm-up requests per model. Prices used for the cost calculation are written with their source and date in [`src/cost/cost_calculator.py`](src/cost/cost_calculator.py).
 
-Every number in this section comes from our own runs. Prices used for the cost calculation (API token prices, GPU hourly price) are written with their source and date.
+### Quality, speed and cost
+
+| Model | Accuracy | TR | EN | TTFT (median) | Latency (median) | Tokens/s (median) | Cost per 1,000 queries |
+|---|---|---|---|---|---|---|---|
+| GGUF Q8_0 (reference) | 82.9 % | 64.0 % | 93.3 % | 0.08 s | 0.84 s | 30.4 | $0.350 |
+| GGUF Q4_K_M | 78.6 % | 56.0 % | 91.1 % | 0.07 s | 0.74 s | 34.0 | $0.280 |
+| AWQ INT4 | 82.9 % | 64.0 % | 93.3 % | 0.08 s | 0.56 s | 45.1 | $0.241 |
+| OpenAI `gpt-5.6-luna` | 97.1 % | 100.0 % | 95.6 % | 0.76 s | 1.01 s | 131.9 | $0.062 |
+
+- **Accuracy:** share of the 70 scored questions answered correctly (automatic scoring against the reference answer, [`src/eval/scoring.py`](src/eval/scoring.py)). The 4 long-answer prompts are not scored.
+- **Latency:** short-answer questions only. **Tokens/s** = output tokens ÷ (total time − TTFT).
+- **Cost:** mean cost per query × 1,000. OpenAI: tokens × `gpt-5.6-luna` prices. Self-hosted: $0.5619636 per hour (Colab Enterprise T4 + 2 vCPU + 13 GiB, us-central1) × request time. Requests were sent one at a time, so the GPU was not shared between requests.
+- Qwen and OpenAI use different tokenizers, so their token counts are not directly comparable.
+- Full tables: [`results/benchmark_summary.md`](results/benchmark_summary.md), raw data: [`results/benchmark_results.csv`](results/benchmark_results.csv), wrong answers: [`results/failure_examples.md`](results/failure_examples.md).
+
+### Model size
+
+| Model | Disk | GPU memory |
+|---|---|---|
+| GGUF Q8_0 | 8.1 GB | 7,532 MiB ¹ |
+| GGUF Q4_K_M | 4.68 GB | 4,535 MiB ¹ |
+| AWQ INT4 | 5.58 GB | 5.29 GiB ² |
+
+¹ Ollama (`ollama ps`), with only this model loaded; includes the weights and Ollama's KV cache. ² vLLM startup log, weights only ([`results/vllm_awq_log.txt`](results/vllm_awq_log.txt)). ¹ and ² are not directly comparable. Source: [`results/variant_measurements.csv`](results/variant_measurements.csv) (separate Colab T4 session, 5 Dec 2026).
 
 ## 7. Team and roles
 

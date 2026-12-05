@@ -14,9 +14,13 @@ Run from the repo root:
 """
 
 import gradio as gr
+from dotenv import load_dotenv
 
-from src.cost.cost_calculator import cost_per_query
-from src.serving import generate
+# Read OPENAI_API_KEY etc. from .env when running locally (Colab and Docker set them directly)
+load_dotenv()
+
+from src.cost.cost_calculator import cost_per_query  # noqa: E402
+from src.serving import generate  # noqa: E402
 
 
 # ---------------------------------

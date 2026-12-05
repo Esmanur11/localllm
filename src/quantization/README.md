@@ -8,11 +8,18 @@ All numbers below come from our own runs on Google Colab (one NVIDIA T4, 16 GB).
 
 | Model key | Format | Backend | Source | Tag / repo | Disk size | GPU memory |
 |---|---|---|---|---|---|---|
-| `qwen2.5-7b-q8_0` (reference) | GGUF Q8_0 | Ollama | [ollama.com/library/qwen2.5](https://ollama.com/library/qwen2.5) | `qwen2.5:7b-instruct-q8_0` | 8.1 GB (`ollama list`) | from `results/variant_measurements.csv` |
-| `qwen2.5-7b-q4_k_m` | GGUF Q4_K_M | Ollama | [ollama.com/library/qwen2.5](https://ollama.com/library/qwen2.5) | `qwen2.5:7b-instruct-q4_K_M` | 4.7 GB (`ollama list`) | from `results/variant_measurements.csv` |
-| `qwen2.5-7b-awq` | AWQ INT4 | vLLM | [huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ) | `Qwen/Qwen2.5-7B-Instruct-AWQ` | from `results/variant_measurements.csv` | from `results/variant_measurements.csv` |
+| `qwen2.5-7b-q8_0` (reference) | GGUF Q8_0 | Ollama | [ollama.com/library/qwen2.5](https://ollama.com/library/qwen2.5) | `qwen2.5:7b-instruct-q8_0` | 8.1 GB | 7532 MiB ¹ |
+| `qwen2.5-7b-q4_k_m` | GGUF Q4_K_M | Ollama | [ollama.com/library/qwen2.5](https://ollama.com/library/qwen2.5) | `qwen2.5:7b-instruct-q4_K_M` | 4.68 GB | 4535 MiB ¹ |
+| `qwen2.5-7b-awq` | AWQ INT4 | vLLM | [huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ) | `Qwen/Qwen2.5-7B-Instruct-AWQ` | 5.58 GB | 5.29 GiB (5417 MiB) ² |
 
-The Q4_K_M file is 3.4 GB (about 42 %) smaller than the Q8_0 file on disk.
+Disk sizes and Ollama GPU memory: `results/variant_measurements.csv` (Colab T4, 5 Dec 2026).
+
+¹ Ollama: `model_vram_mb` (`ollama ps` size_vram), measured with only this model loaded. Includes the weights **and** Ollama's KV cache and buffers.
+² vLLM: weights only, from the vLLM startup log ("Model loading took 5.29 GiB", `results/vllm_awq_log.txt`). vLLM reserves the rest of its 90 % share (13.11 GiB) for the KV cache (6.54 GiB), so its whole-GPU value (12976 MB) is not the model's size. ¹ and ² measure different things and are **not directly comparable**.
+
+What can be compared directly:
+- **Disk:** Q4_K_M (4.68 GB) < AWQ (5.58 GB) < Q8_0 (8.1 GB). The Q4_K_M file is about 42 % smaller than Q8_0.
+- **GPU memory on Ollama:** Q4_K_M uses about 40 % less than Q8_0 (4535 vs 7532 MiB).
 
 ## How to measure disk size and memory
 

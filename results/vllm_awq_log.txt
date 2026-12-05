@@ -1,0 +1,7 @@
+vLLM 0.34.0 startup log excerpt, Colab T4, 5 Dec 2026 (from /content/vllm.log).
+Source of the AWQ INT4 weight memory (5.29 GiB) used in the report.
+
+(EngineCore pid=8258) INFO 12-05 11:00:03 [weight_utils.py:567] Time spent downloading weights for Qwen/Qwen2.5-7B-Instruct-AWQ: 43.239999 seconds
+(EngineCore pid=8258) INFO 12-05 11:00:22 [default_loader.py:543] Loading weights took 18.53 seconds
+(EngineCore pid=8258) INFO 12-05 11:00:26 [model_runner.py:441] Model loading took 5.29 GiB memory and 71.767813 seconds
+(EngineCore pid=8258) INFO 12-05 11:01:55 [gpu_worker.py:1175] Free memory on device (14.41/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 5.55 GiB for consumed memory (weights + non-torch), 1.01 GiB for peak activation, and 0.49 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=6334999860` (5.9 GiB) to fit into requested memory, or `--kv-cache-memory=7738407424` (7.21 GiB) to fully utilize gpu memory. Current kv cache memory in use is 6.54 GiB.

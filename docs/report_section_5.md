@@ -25,7 +25,9 @@ code path the Gradio app uses — so the app and the benchmark measure exactly t
 (Q8_0, Q4_K_M) are served by Ollama and the AWQ INT4 variant by vLLM, one after the other on the same Colab T4 GPU
 (16 GB), because both servers do not fit in GPU memory together; the OpenAI baseline (`gpt-5.6-luna`, reasoning effort `none`) is called
 through its API. Each model first receives two untimed warm-up requests, because the first request also loads the
-model into GPU memory. Each question is run `TODO` time(s) per model. Generation uses the servers' default settings.
+model into GPU memory. Each question is run once per model. Generation uses the servers' default settings. The
+benchmark ran in one Colab session on 4 December 2026 (74 questions × 4 models = 296 requests, no errors). Disk size
+and GPU memory per variant were measured separately with `src/quantization/measure_variants.py` on 5 December 2026.
 
 ## 5.3 Metrics
 
@@ -35,17 +37,48 @@ model into GPU memory. Each question is run `TODO` time(s) per model. Generation
 | TTFT | Time from sending the request to the first generated token (s) |
 | Latency | Time from sending the request to the last token (s), median and 95th percentile, short-answer questions only |
 | Tokens/s | Output tokens ÷ (latency − TTFT): decoding speed after the first token |
-| GPU memory | Peak GPU memory in use during the run (MB), self-hosted variants only |
+| GPU memory | Memory of one variant loaded alone (measured separately, Table 5.2) |
 
 Timings are measured with `time.perf_counter()` by `RequestTimer` (`src/metrics/logger.py`). Token counts come from
 the server's usage report when available, otherwise from the number of streamed chunks (`token_count_method`).
 
 ## 5.4 Results
 
-TODO: paste `results/benchmark_summary.md`.
+> Draft prepared with AI help (Claude) from `results/benchmark_summary.csv`. Evaluation & Testing: check every number
+> against the files in `results/` and rewrite the text in your own words.
 
-TODO: 3–4 sentences describing only what the table shows: accuracy of Q4_K_M and AWQ compared with Q8_0 and with
-the commercial API, the Turkish vs. English difference, and the speed difference between the variants.
+*Table 5.1 – Quality and speed (70 scored questions per model; latency: short-answer questions only)*
 
-**Difficult case.** TODO: one question from `failure_examples.md` (e.g. a reasoning question), its reference answer,
-and what each model answered.
+| Model | Accuracy | TR | EN | Hard | Format | TTFT median (s) | TTFT p95 (s) | Latency median (s) | Latency p95 (s) | Tokens/s (median) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| GGUF Q8_0 (reference) | 82.9 % | 64.0 % | 93.3 % | 80.0 % | 83.3 % | 0.08 | 0.11 | 0.84 | 5.34 | 30.4 |
+| GGUF Q4_K_M | 78.6 % | 56.0 % | 91.1 % | 80.0 % | 66.7 % | 0.07 | 0.11 | 0.74 | 4.58 | 34.0 |
+| AWQ INT4 | 82.9 % | 64.0 % | 93.3 % | 80.0 % | 100.0 % | 0.08 | 0.10 | 0.56 | 3.69 | 45.1 |
+| OpenAI `gpt-5.6-luna` | 97.1 % | 100.0 % | 95.6 % | 100.0 % | 100.0 % | 0.76 | 1.32 | 1.01 | 1.58 | 131.9 |
+
+*Table 5.2 – Model size (`results/variant_measurements.csv`, `results/vllm_awq_log.txt`)*
+
+| Model | Disk | GPU memory |
+|---|---|---|
+| GGUF Q8_0 | 8.1 GB | 7,532 MiB (Ollama: weights + KV cache) |
+| GGUF Q4_K_M | 4.68 GB | 4,535 MiB (Ollama: weights + KV cache) |
+| AWQ INT4 | 5.58 GB | 5.29 GiB (vLLM: weights only) |
+
+The Ollama and vLLM memory values measure different things and are not directly comparable.
+
+**Quality.** AWQ INT4 reaches the same overall accuracy as the Q8_0 reference (82.9 %), while Q4_K_M is 4.3 percentage
+points lower (78.6 %). The commercial API answers 97.1 % of the questions correctly. All three self-hosted variants are
+much weaker in Turkish than in English (56.0–64.0 % vs. 91.1–93.3 %), while the commercial API scores 100.0 % in Turkish.
+On the exact-format tasks AWQ and the API answer all 6 correctly, Q8_0 5 and Q4_K_M 4.
+
+**Speed.** The self-hosted variants start answering about ten times faster than the API (median TTFT 0.07–0.08 s vs.
+0.76 s), because they run on the same machine and there is no network round trip. After the first token, the API
+generates faster (131.9 tokens/s). Among the self-hosted variants AWQ INT4 on vLLM is the fastest (45.1 tokens/s,
+median latency 0.56 s), followed by Q4_K_M (34.0) and Q8_0 (30.4).
+
+**Size.** Q4_K_M needs about 42 % less disk space and 40 % less GPU memory on Ollama than Q8_0.
+
+**Difficult case.** *"Bir kalem 12 TL, bir defter 25 TL'dir. Ali 3 kalem ve 2 defter alırsa toplam kaç TL öder?"*
+(reference: 86 TL = 3 × 12 + 2 × 25). The commercial API answered 86 TL. Q8_0 and Q4_K_M both answered 101 TL and
+AWQ INT4 answered 129 TL. All three self-hosted variants gave only a final number without any calculation, which shows
+that a simple two-step Turkish word problem is already difficult for the 7B model under our short-answer instruction.

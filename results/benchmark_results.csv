@@ -1,0 +1,1117 @@
+timestamp,model_name,backend,prompt_id,ttft_s,total_s,tokens_per_s,input_tokens,output_tokens,token_count_method,gpu_mem_used_mb,ram_used_mb,model_key,repeat,lang,category,difficulty,scoring,score,reference_answer,extracted_answer,error,response
+2026-12-04T15:36:57+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_01,0.046,0.1822,36.74,69,5,usage,8108.2,1832.1,qwen2.5-7b-q8_0,1,tr,factual,easy,exact,1.0,"""Ankara""",Ankara,,Final answer: Ankara
+2026-12-04T15:36:58+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_02,0.0846,0.2547,35.26,79,6,usage,8108.2,1853.8,qwen2.5-7b-q8_0,1,tr,factual,easy,numeric,0.0,100,0,,Final answer: 0
+2026-12-04T15:36:58+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_03,0.075,0.5857,31.33,70,16,usage,8108.2,1830.1,qwen2.5-7b-q8_0,1,tr,factual,easy,exact,1.0,"""Mustafa Kemal Atatürk""","""Nutuk"" adlı eseri Atatürk yazmıştır.",,"Final answer: ""Nutuk"" adlı eseri Atatürk yazmıştır."
+2026-12-04T15:36:59+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_04,0.0864,0.7678,30.82,77,21,usage,8108.2,1839.8,qwen2.5-7b-q8_0,1,tr,factual,easy,exact,1.0,"""Jüpiter""",Güneş Sistemi'ndeki en büyük gezegen Jupiter'tır.,,Final answer: Güneş Sistemi'ndeki en büyük gezegen Jupiter'tır.
+2026-12-04T15:37:00+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_05,0.0899,1.0822,30.23,75,30,usage,8108.2,1841.4,qwen2.5-7b-q8_0,1,tr,factual,medium,keywords_all,0.0,"[""Karadeniz"", ""Marmara""]",Meditteran Denizi ve Karadeniz,,"Mediterran Denizi ve Karadeniz'i birbirine bağlar.
+
+Final answer: Meditteran Denizi ve Karadeniz"
+2026-12-04T15:37:01+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_06,0.0826,0.2902,33.72,80,7,usage,8108.2,1841.4,qwen2.5-7b-q8_0,1,tr,factual,easy,exact,1.0,"""fotosentez""",Fotosentez,,Final answer: Fotosentez
+2026-12-04T15:37:01+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_07,0.0786,0.5914,31.2,69,16,usage,8108.2,1842.2,qwen2.5-7b-q8_0,1,tr,factual,medium,exact,0.0,"""Ağrı Dağı""",Türkiye'nin en yüksek dağı Dicle Dağıdır.,,Final answer: Türkiye'nin en yüksek dağı Dicle Dağıdır.
+2026-12-04T15:37:02+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_08,0.0838,0.2639,33.32,78,6,usage,8108.2,1834.3,qwen2.5-7b-q8_0,1,tr,factual,easy,exact,1.0,"""Demir""",Demir,,Final answer: Demir
+2026-12-04T15:37:02+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_09,0.0836,1.3308,30.47,75,38,usage,8108.2,1839.1,qwen2.5-7b-q8_0,1,tr,factual,medium,numeric,1.0,300000,"299,792 km/s",,"İşığın boşluktaki hızı yaklaşık 299,792 km/s'dir. Final answer: 299,792 km/s"
+2026-12-04T15:37:03+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_10,0.0772,0.6507,31.39,70,18,usage,8108.2,1839.1,qwen2.5-7b-q8_0,1,tr,factual,easy,numeric,1.0,1453,"İstanbul, 1453 yılında fethedilmiştir.",,"Final answer: İstanbul, 1453 yılında fethedilmiştir."
+2026-12-04T15:37:04+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_11,0.0746,0.7484,31.16,70,21,usage,8108.2,1839.1,qwen2.5-7b-q8_0,1,tr,factual,easy,exact,0.0,"""Victor Hugo""","""Sefiller"" romanının yazarı Orhan Pamuk'tur.",,"Final answer: ""Sefiller"" romanının yazarı Orhan Pamuk'tur."
+2026-12-04T15:37:05+00:00,qwen2.5-7b-q8_0,ollama,tr_fact_12,0.0821,0.3854,32.97,76,10,usage,8108.2,1839.1,qwen2.5-7b-q8_0,1,tr,factual,easy,numeric,1.0,180,180 Derece,,Final answer: 180 Derece
+2026-12-04T15:37:05+00:00,qwen2.5-7b-q8_0,ollama,en_fact_01,0.0642,0.5035,31.87,54,14,usage,8108.2,1839.8,qwen2.5-7b-q8_0,1,en,factual,easy,exact,1.0,"""Au""",Au,,"The chemical symbol for gold is Au. 
+
+Final answer: Au"
+2026-12-04T15:37:06+00:00,qwen2.5-7b-q8_0,ollama,en_fact_02,0.081,0.8573,30.92,58,24,usage,8108.2,1839.8,qwen2.5-7b-q8_0,1,en,factual,easy,exact,1.0,"""Jane Austen""",Jane Austen,,"The novel ""Pride and Prejudice"" was written by Jane Austen.
+
+Final answer: Jane Austen"
+2026-12-04T15:37:07+00:00,qwen2.5-7b-q8_0,ollama,en_fact_03,0.0669,0.5727,31.64,54,16,usage,8108.2,1839.8,qwen2.5-7b-q8_0,1,en,factual,easy,exact,1.0,"""Pacific""",Pacific Ocean,,"The largest ocean on Earth is the Pacific Ocean.
+
+Final answer: Pacific Ocean"
+2026-12-04T15:37:07+00:00,qwen2.5-7b-q8_0,ollama,en_fact_04,0.063,0.5709,31.5,55,16,usage,8108.2,1839.7,qwen2.5-7b-q8_0,1,en,factual,easy,numeric,1.0,8,8,,"There are 8 bits in one byte. 
+
+Final answer: 8"
+2026-12-04T15:37:08+00:00,qwen2.5-7b-q8_0,ollama,en_fact_05,0.067,0.4056,32.49,59,11,usage,8108.2,1839.9,qwen2.5-7b-q8_0,1,en,factual,easy,keywords_all,1.0,"[""central"", ""processing"", ""unit""]",Central Processing Unit,,"Central Processing Unit
+
+Final answer: Central Processing Unit"
+2026-12-04T15:37:08+00:00,qwen2.5-7b-q8_0,ollama,en_fact_06,0.0636,0.5369,31.69,55,15,usage,8108.2,1839.8,qwen2.5-7b-q8_0,1,en,factual,easy,exact,1.0,"""Mars""",Mars.,,Mars is known as the Red Planet. Final answer: Mars.
+2026-12-04T15:37:09+00:00,qwen2.5-7b-q8_0,ollama,en_fact_07,0.0693,0.9144,30.76,62,26,usage,8108.2,1837.2,qwen2.5-7b-q8_0,1,en,factual,medium,exact,1.0,"""O(log n)""",O(log n),,"The time complexity of binary search on a sorted array of n elements is O(log n).
+
+Final answer: O(log n)"
+2026-12-04T15:37:10+00:00,qwen2.5-7b-q8_0,ollama,en_fact_08,0.0757,0.9225,30.7,66,26,usage,8108.2,1838.9,qwen2.5-7b-q8_0,1,en,factual,easy,exact,1.0,"""HTTPS""",HTTPS,,HTTPS is the protocol used to browse websites securely and is shown with a padlock icon in the browser. Final answer: HTTPS
+2026-12-04T15:37:11+00:00,qwen2.5-7b-q8_0,ollama,en_fact_09,0.0665,0.6423,31.26,55,18,usage,8108.2,1838.9,qwen2.5-7b-q8_0,1,en,factual,easy,exact,1.0,"""Albert Einstein""",Albert Einstein,,"The theory of general relativity was developed by Albert Einstein.
+
+Final answer: Albert Einstein"
+2026-12-04T15:37:12+00:00,qwen2.5-7b-q8_0,ollama,en_fact_10,0.0669,0.7133,30.94,57,20,usage,8108.2,1846.4,qwen2.5-7b-q8_0,1,en,factual,easy,numeric,1.0,12,12,,"The square root of 144 is 12.
+
+Final answer: 12"
+2026-12-04T15:37:12+00:00,qwen2.5-7b-q8_0,ollama,en_fact_11,0.0732,0.758,30.67,62,21,usage,8108.2,1850.2,qwen2.5-7b-q8_0,1,en,factual,easy,exact,1.0,"""stack""",stack,,"A stack follows the Last-In-First-Out (LIFO) principle. 
+
+Final answer: stack"
+2026-12-04T15:37:13+00:00,qwen2.5-7b-q8_0,ollama,en_fact_12,0.0677,0.8278,30.26,57,23,usage,8108.2,1839.8,qwen2.5-7b-q8_0,1,en,factual,easy,numeric,1.0,1969,1969.,,Humans first landed on the Moon in 1969. Final answer: 1969.
+2026-12-04T15:37:14+00:00,qwen2.5-7b-q8_0,ollama,tr_math_01,0.0912,0.3669,32.65,98,9,usage,8108.2,1849.3,qwen2.5-7b-q8_0,1,tr,math,easy,numeric,0.0,86,101 TL,,Final answer: 101 TL
+2026-12-04T15:37:14+00:00,qwen2.5-7b-q8_0,ollama,tr_math_02,0.0867,0.3615,32.75,83,9,usage,8108.2,1840.2,qwen2.5-7b-q8_0,1,tr,math,easy,numeric,1.0,280,280 km,,Final answer: 280 km
+2026-12-04T15:37:15+00:00,qwen2.5-7b-q8_0,ollama,tr_math_03,0.0921,0.5088,31.2,85,13,usage,8108.2,1848.8,qwen2.5-7b-q8_0,1,tr,math,medium,numeric,0.0,156,160 erkek öğrenci vardır.,,Final answer: 160 erkek öğrenci vardır.
+2026-12-04T15:37:16+00:00,qwen2.5-7b-q8_0,ollama,tr_math_04,0.0908,0.3356,32.69,97,8,usage,8108.2,1849.3,qwen2.5-7b-q8_0,1,tr,math,easy,numeric,1.0,46,46 cm,,Final answer: 46 cm
+2026-12-04T15:37:16+00:00,qwen2.5-7b-q8_0,ollama,tr_math_05,0.0919,0.3012,33.43,91,7,usage,8108.2,1850.3,qwen2.5-7b-q8_0,1,tr,math,medium,numeric,1.0,27,27,,Final answer: 27
+2026-12-04T15:37:16+00:00,qwen2.5-7b-q8_0,ollama,tr_math_06,0.1055,0.4514,31.81,107,11,usage,8108.2,1841.9,qwen2.5-7b-q8_0,1,tr,math,hard,numeric,1.0,2,2 saatte dolar.,,Final answer: 2 saatte dolar.
+2026-12-04T15:37:17+00:00,qwen2.5-7b-q8_0,ollama,en_math_01,0.0767,1.7125,29.96,70,49,usage,8108.2,1847.0,qwen2.5-7b-q8_0,1,en,math,easy,numeric,1.0,6,$6.00,,"To find the total cost of 15 apples, you multiply the price per apple by the number of apples:
+
+$0.40 \times 15 = $6.00
+
+Final answer: $6.00"
+2026-12-04T15:37:19+00:00,qwen2.5-7b-q8_0,ollama,en_math_02,0.0746,1.9442,29.95,69,56,usage,8108.2,1846.9,qwen2.5-7b-q8_0,1,en,math,easy,numeric,1.0,680,$680.,,"First, calculate the discount amount: $800 * 15% = $120.
+
+Then, subtract the discount from the original price: $800 - $120 = $680.
+
+Final answer: $680."
+2026-12-04T15:37:21+00:00,qwen2.5-7b-q8_0,ollama,en_math_03,0.1014,5.399,29.64,74,157,usage,8108.2,1846.6,qwen2.5-7b-q8_0,1,en,math,medium,numeric,1.0,21,21 liters,,"To find out how many liters of fuel the car needs for 350 km, we can set up a simple proportion based on the given rate of fuel consumption.
+
+Given: 6 liters of fuel for 100 km.
+
+For 350 km, the calculation would be:
+\[ \frac{6 \text{ liters}}{100 \text{ km}} = \frac{x \text{ liters}}{350 \text{ km}} \]
+
+Solving for \( x \):
+\[ x = \frac{6 \text{ liters} \times 350 \text{ km}}{100 \text{ km}} = 21 \text{ liters} \]
+
+Final answer: 21 liters"
+2026-12-04T15:37:26+00:00,qwen2.5-7b-q8_0,ollama,en_math_04,0.079,4.9507,29.35,65,143,usage,8108.2,1852.8,qwen2.5-7b-q8_0,1,en,math,medium,numeric,1.0,25,25,,"Let the three consecutive integers be \(x\), \(x+1\), and \(x+2\). The sum of these integers is given by:
+\[x + (x+1) + (x+2) = 72\]
+Simplifying the left side, we get:
+\[3x + 3 = 72\]
+Subtract 3 from both sides:
+\[3x = 69\]
+Divide both sides by 3:
+\[x = 23\]
+So the three consecutive integers are 23, 24, and 25. The largest of these integers is 25.
+
+Final answer: 25"
+2026-12-04T15:37:31+00:00,qwen2.5-7b-q8_0,ollama,en_math_05,0.0794,2.9466,29.3,72,84,usage,8108.2,1847.9,qwen2.5-7b-q8_0,1,en,math,medium,numeric,1.0,180000,"180,000",,"First, calculate the number of minutes in 2.5 hours:
+
+2.5 hours * 60 minutes/hour = 150 minutes
+
+Next, multiply the number of minutes by the number of requests per minute:
+
+150 minutes * 1,200 requests/minute = 180,000 requests
+
+Final answer: 180,000"
+2026-12-04T15:37:34+00:00,qwen2.5-7b-q8_0,ollama,en_math_06,0.0751,5.4189,29.19,68,156,usage,8108.2,1843.2,qwen2.5-7b-q8_0,1,en,math,medium,numeric,1.0,7.5,7.5,,"To find out how many eggs are needed for 10 servings, we can set up a proportion based on the given information.
+
+Given: 3 eggs are needed for 4 servings.
+
+We need to find the number of eggs (x) for 10 servings.
+
+\[
+\frac{3 \text{ eggs}}{4 \text{ servings}} = \frac{x \text{ eggs}}{10 \text{ servings}}
+\]
+
+Solving for x:
+
+\[
+x = \frac{3 \text{ eggs} \times 10 \text{ servings}}{4 \text{ servings}} = \frac{30}{4} = 7.5 \text{ eggs}
+\]
+
+Final answer: 7.5"
+2026-12-04T15:37:39+00:00,qwen2.5-7b-q8_0,ollama,en_reason_01,0.0864,5.2717,28.93,83,150,usage,8108.2,1852.5,qwen2.5-7b-q8_0,1,en,reasoning,hard,numeric,1.0,5,5,,"Let's denote the cost of the ball as \( x \) dollars. Then the bat costs \( x + 1 \) dollars. According to the problem, the total cost is $1.10, so we can write the equation:
+
+\[ x + (x + 1) = 1.10 \]
+
+Simplifying, we get:
+
+\[ 2x + 1 = 1.10 \]
+
+Subtract 1 from both sides:
+
+\[ 2x = 0.10 \]
+
+Divide both sides by 2:
+
+\[ x = 0.05 \]
+
+So, the ball costs $0.05, which is 5 cents.
+
+Final answer: 5"
+2026-12-04T15:37:45+00:00,qwen2.5-7b-q8_0,ollama,en_reason_02,0.107,1.6946,28.97,80,46,usage,8108.2,1851.3,qwen2.5-7b-q8_0,1,en,reasoning,hard,numeric,1.0,5,5,,"Each machine makes a widget in 5 minutes. Therefore, 100 machines would make 100 widgets in 5 minutes, assuming no machine time is lost to setup or downtime.
+
+Final answer: 5"
+2026-12-04T15:37:47+00:00,qwen2.5-7b-q8_0,ollama,tr_reason_01,0.101,0.2817,33.21,87,6,usage,8108.2,1859.2,qwen2.5-7b-q8_0,1,tr,reasoning,medium,exact,1.0,"""Deniz""",Deniz,,Final answer: Deniz
+2026-12-04T15:37:47+00:00,qwen2.5-7b-q8_0,ollama,tr_reason_02,0.0892,0.2671,33.73,82,6,usage,8108.2,1860.4,qwen2.5-7b-q8_0,1,tr,reasoning,medium,numeric,0.0,9,8,,Final answer: 8
+2026-12-04T15:37:47+00:00,qwen2.5-7b-q8_0,ollama,en_reason_03,0.0785,4.5917,28.8,65,130,usage,8108.2,1846.2,qwen2.5-7b-q8_0,1,en,reasoning,medium,exact,1.0,"""Saturday""",Saturday,,"To find out the day of the week 10 days from today, we can count the days starting from Wednesday.
+
+1. Wednesday + 1 day = Thursday
+2. Thursday + 1 day = Friday
+3. Friday + 1 day = Saturday
+4. Saturday + 1 day = Sunday
+5. Sunday + 1 day = Monday
+6. Monday + 1 day = Tuesday
+7. Tuesday + 1 day = Wednesday
+8. Wednesday + 1 day = Thursday
+9. Thursday + 1 day = Friday
+10. Friday + 1 day = Saturday
+
+Final answer: Saturday"
+2026-12-04T15:37:52+00:00,qwen2.5-7b-q8_0,ollama,tr_reason_03,0.0893,0.3358,32.46,75,8,usage,8108.2,1841.4,qwen2.5-7b-q8_0,1,tr,reasoning,medium,exact,0.0,"""Salı""",Perşembe,,Final answer: Perşembe
+2026-12-04T15:37:52+00:00,qwen2.5-7b-q8_0,ollama,en_reason_04,0.0771,1.3099,29.2,69,36,usage,8108.2,1841.9,qwen2.5-7b-q8_0,1,en,reasoning,hard,numeric,0.0,1,2,,"Since Sally has 3 brothers and each of her brothers has 2 sisters, including Sally herself, this means there are 2 sisters in total.
+
+Final answer: 2"
+2026-12-04T15:37:54+00:00,qwen2.5-7b-q8_0,ollama,tr_reason_04,0.0933,0.4112,31.45,97,10,usage,8108.2,1841.8,qwen2.5-7b-q8_0,1,tr,reasoning,hard,numeric,1.0,37.5,37.5%,,Final answer: 37.5%
+2026-12-04T15:37:54+00:00,qwen2.5-7b-q8_0,ollama,en_format_01,0.0644,0.3825,31.43,53,10,usage,8108.2,1841.8,qwen2.5-7b-q8_0,1,en,format,medium,json_set,1.0,"[""red"", ""green"", ""blue""]","[""red"", ""green"", ""blue""]",,"[""red"", ""green"", ""blue""]"
+2026-12-04T15:37:54+00:00,qwen2.5-7b-q8_0,ollama,tr_format_01,0.0651,0.1368,41.81,56,3,usage,8108.2,1841.8,qwen2.5-7b-q8_0,1,tr,format,medium,regex,0.0,"""EVET""",Evet,,Evet
+2026-12-04T15:37:55+00:00,qwen2.5-7b-q8_0,ollama,en_format_02,0.0656,0.0995,59.01,46,2,usage,8108.2,1841.8,qwen2.5-7b-q8_0,1,en,format,medium,regex,1.0,"""HOT""",HOT,, HOT
+2026-12-04T15:37:55+00:00,qwen2.5-7b-q8_0,ollama,tr_format_02,0.0662,0.3124,32.5,59,8,usage,8108.2,1841.9,qwen2.5-7b-q8_0,1,tr,format,medium,keywords_all,1.0,"[""cat"", ""on"", ""table""]","""The cat is on the table.""",,"""The cat is on the table."""
+2026-12-04T15:37:55+00:00,qwen2.5-7b-q8_0,ollama,en_format_03,0.0645,0.8068,29.64,55,22,usage,8108.2,1842.1,qwen2.5-7b-q8_0,1,en,format,medium,json_fields,1.0,"{""city"": ""tokyo"", ""country"": ""japan""}","```json
+{
+  ""city"": ""Tokyo"",
+  ""country"": ""Japan""
+}
+```",,"```json
+{
+  ""city"": ""Tokyo"",
+  ""country"": ""Japan""
+}
+```"
+2026-12-04T15:37:56+00:00,qwen2.5-7b-q8_0,ollama,tr_format_03,0.069,0.3901,31.15,58,10,usage,8108.2,1842.1,qwen2.5-7b-q8_0,1,tr,format,medium,regex,1.0,"""1, 2, 3, 4, 5""","1,2,3,4,5",,"1,2,3,4,5"
+2026-12-04T15:37:56+00:00,qwen2.5-7b-q8_0,ollama,en_long_01,0.0647,4.492,28.23,53,125,usage,8108.2,1864.3,qwen2.5-7b-q8_0,1,en,long,n/a,none,,null,"Quantization in the context of large language models refers to the process of reducing the precision of the model's weights, typically from 32-bit floating point to lower bit representations like 16-b",,"Quantization in the context of large language models refers to the process of reducing the precision of the model's weights, typically from 32-bit floating point to lower bit representations like 16-bit, 8-bit, or even 4-bit and below. This reduces the memory footprint and can speed up computations. By using fewer bits to represent the same information, quantization significantly decreases the memory requirements, making the models more efficient to store and run, especially on devices with limited resources. This is crucial for deploying large language models on edge devices, mobile phones, and other hardware with constrained memory and computational power."
+2026-12-04T15:38:01+00:00,qwen2.5-7b-q8_0,ollama,en_long_02,0.0853,5.8551,27.56,62,159,usage,8108.2,1885.6,qwen2.5-7b-q8_0,1,en,long,n/a,none,,null,"Running a language model on your own server offers several advantages. Firstly, it provides full control over the data and model, ensuring privacy and compliance with data regulations. This is particu",,"Running a language model on your own server offers several advantages. Firstly, it provides full control over the data and model, ensuring privacy and compliance with data regulations. This is particularly beneficial for organizations handling sensitive or proprietary information. Additionally, running the model on-premises can reduce latency, as data does not need to travel over the internet, which is crucial for real-time applications. However, there are also disadvantages to consider. Managing the server infrastructure, including hardware, software, and maintenance, can be resource-intensive and costly. Furthermore, the technical expertise required for deployment and maintenance is substantial, which can be a barrier for smaller organizations. Cloud APIs, on the other hand, offer easier setup and ongoing management, but may introduce latency and could have usage limitations or costs based on data volume."
+2026-12-04T15:38:07+00:00,qwen2.5-7b-q8_0,ollama,tr_long_01,0.1099,16.0204,26.4,73,420,usage,8108.2,1881.6,qwen2.5-7b-q8_0,1,tr,long,n/a,none,,null,"Bir üniversitenin bilgi işlem birimi, kendi sunucusunda bir dil modeli çalıştırmak için birkaç önemli nedeni vardır:
+
+1. **Güvenlik ve Kontrol**: Kendi sunucularında çalıştırılan dil modelleri, bu mod",,"Bir üniversitenin bilgi işlem birimi, kendi sunucusunda bir dil modeli çalıştırmak için birkaç önemli nedeni vardır:
+
+1. **Güvenlik ve Kontrol**: Kendi sunucularında çalıştırılan dil modelleri, bu modellerin veri güvenliği ve gizlilik açısından daha kontrol edilebilir. Bu, kişisel ve eğitim verilerinin daha güvenli bir şekilde işlenmesine yardımcı olur.
+
+2. **Güvenilirlik**: Kendi sunucularında çalıştırılan modeller, ağ bağlantısı sorunları veya dış hizmetlerin etkisi altında kalınması durumunda daha güvenilir ve kullanılabilir.
+
+3. **Veri Doğruluğu**: Dil modellerinin kendi sunucularında çalıştırılması, verinin doğruluğunu ve hassasiyetini korur. Yüksek hassasiyetli uygulamaların bu doğruluğu önemlidir.
+
+4. **Sınırlı Bandwitch Kullanımı**: Kendi sunucularında dil modelleri çalıştırıldığında, ağ trafiği sınırlı olup, diğer veri transferi işlemlerine daha az etki etmektedir.
+
+5. **Yapay Zeka Uygulamaları**: Bilgi işlem biriminde yerel olarak çalışan dil modelleri, okuma ve yazma görevleri gibi yapay zeka uygulamalarını daha hızlı ve etkili bir şekilde gerçekleştirebilir.
+
+6. **Uzaktan Eğitim**: Öğrencilerin uzaktan eğitimlerinde, bu modellerin yerel olarak çalışması, internet bağlantısının düzensiz olduğu durumlarda bile verimli bir şekilde çalışabilmesine yardımcı olur.
+
+Bu nedenlerden dolayı, üniversiteler genellikle kendi sunucularında dil modellerini yerel olarak çalıştırırlar."
+2026-12-04T15:38:23+00:00,qwen2.5-7b-q8_0,ollama,tr_long_02,0.0835,8.7273,25.34,70,219,usage,8108.2,1916.6,qwen2.5-7b-q8_0,1,tr,long,n/a,none,,null,"Yapay zekâ modellerinde, gecikme (latency) ve verim (throughput) kavramları farklı amaçlar için önemlidir. Gecikme, modelin bir veri işlemesini bitirebilme süresini temsil eder. Örneğin, bir gerçek za",,"Yapay zekâ modellerinde, gecikme (latency) ve verim (throughput) kavramları farklı amaçlar için önemlidir. Gecikme, modelin bir veri işlemesini bitirebilme süresini temsil eder. Örneğin, bir gerçek zamanlı konuşma tarayıcılık uygulamasında gecikme çok uzun olursa, kullanıcı deneyimi bozulabilir. Yine de, verim, modelin belirli bir sürede işlem yapma kapasitesini gösterir. Yüksek verim, bir modelin çok sayıda veri işleme yeteneğini ifade eder. Örneğin, bir online e-ticaret platformunda yüksek verim, çok sayıda müşteri sorgusunun aynı anda işleme alınmasını sağlar. Bu iki kavram, uygulamanın performansını ve kullanıcı deneyimini etkileyen kritik faktörlerdir."
+2026-12-04T15:38:32+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0051,0.1047,4.6322,25.18,95,114,usage,8108.2,1930.2,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,5,5 hours,,"To find the time it takes Tom to travel back, we need to know the distance of the trip. Since Tom travels from 1 to 4 PM at 10 mph, the distance is \(3 \text{ hours} \times 10 \text{ mph} = 30 \text{ miles}\).
+
+Traveling back at 6 mph, the time it takes is \(\frac{30 \text{ miles}}{6 \text{ mph}} = 5 \text{ hours}\).
+
+Final answer: 5 hours"
+2026-12-04T15:38:36+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0054,0.1224,3.8523,25.2,128,94,usage,8110.2,1940.2,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,40,40,,"The Doubtfire sisters adopted 7 kittens. Their mother's two house cats have had additional kittens. Patchy has had thrice the number of adopted kittens, which is \(3 \times 7 = 21\) kittens. Trixie has had 12 kittens. Adding these to the adopted kittens, the total number of kittens is \(7 + 21 + 12 = 40\).
+
+Final answer: 40"
+2026-12-04T15:38:40+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0061,0.1102,3.5782,25.09,108,87,usage,8110.2,1952.2,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,1430,$1430,,"Janet pays $500 for the material and $800 for the jeweler's work, totaling $1300. Then, she pays 10% of $1300 for insurance, which is $130. Therefore, the total amount she pays is $1300 + $130 = $1430.
+
+Final answer: $1430"
+2026-12-04T15:38:44+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0065,0.1092,3.0841,25.21,93,75,usage,8110.2,1975.8,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,36,36,,"Jim spends 2 hours watching TV and then reads for 1 hour (half as long as watching TV). This totals 3 hours per session. He does this 3 times a week, so he spends 9 hours per week on TV and reading. Over 4 weeks, he spends 36 hours on TV and reading.
+
+Final answer: 36"
+2026-12-04T15:38:47+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0178,0.0976,2.9224,25.13,88,71,usage,8110.2,1984.7,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,122,122,,"Monic has 40 - 4 = 36 crabs. Rani has 36 + 10 = 46 crabs. The total number of crabs the three have together is 40 + 36 + 46 = 122 crabs.
+
+Final answer: 122"
+2026-12-04T15:38:50+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0191,0.0892,3.8336,25.1,83,94,usage,8110.2,1992.3,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,5,5 pounds.,,"First, calculate the total weekly insect consumption for the flock: \(10 \text{ ducks} \times 3.5 \text{ pounds/duck} = 35 \text{ pounds}\).
+
+Then, divide the total weekly consumption by 7 to find the daily consumption: \(35 \text{ pounds} \div 7 \text{ days} = 5 \text{ pounds/day}\).
+
+Final answer: 5 pounds."
+2026-12-04T15:38:54+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0209,0.0908,5.8959,24.98,83,145,usage,8110.2,1983.8,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,0.0,145,$10,,"First, calculate the cost of half a dozen plates:
+\[ \text{Cost of half a dozen plates} = \$6000 \]
+
+The total cost of twenty dozen cups is $1200 less than the cost of half a dozen plates:
+\[ \text{Cost of twenty dozen cups} = \$6000 - \$1200 = \$4800 \]
+
+Since twenty dozen cups equal \(24 \times 20 = 480\) cups, the cost per cup is:
+\[ \text{Cost per cup} = \frac{\$4800}{480} = \$10 \]
+
+Final answer: $10"
+2026-12-04T15:39:00+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0228,0.1089,3.4474,25.16,101,84,usage,8110.2,1997.5,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,1,1,,"Kalinda places 4 pieces per minute, and her mom places 2 pieces per minute, totaling 6 pieces per minute. Therefore, to place 360 pieces, it will take them \(360 \div 6 = 60\) minutes. Since there are 60 minutes in an hour, it will take them 1 hour to complete the puzzle.
+
+Final answer: 1"
+2026-12-04T15:39:03+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0285,0.0951,1.9423,25.44,72,47,usage,8110.2,2016.0,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,21,21,,"Ann's brother is currently 18 years old (since he is twice Ann's age, and Ann is 9). In 3 years, he will be 21 years old. 
+
+Final answer: 21"
+2026-12-04T15:39:05+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0447,0.0992,2.6597,25.39,95,65,usage,8110.2,2016.2,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,5,5,,"Joey now has \(214 + 26 = 240\) points, and Marcy has \(225 + 10 = 235\) points. Joey is winning by \(240 - 235 = 5\) points.
+
+Final answer: 5"
+2026-12-04T15:39:08+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0457,0.1217,2.7634,25.36,123,67,usage,8110.2,2017.7,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,45,45,,"Initially, Katelyn saw 50 fairies. After twenty minutes, another 25 fairies (half of 50) joined them, making the total 75 fairies. Ten minutes later, 30 fairies flew away, leaving 45 fairies.
+
+Final answer: 45"
+2026-12-04T15:39:11+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0476,0.0996,3.3906,25.22,93,83,usage,8110.2,2041.2,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,5,5,,"First, we calculate the total number of books Sarah bought by dividing the total amount spent by the price per book: $300 / $15 = 20 books. 
+
+Next, we divide the total number of books by the number of kids to find out how many books each child gets: 20 books / 4 kids = 5 books per child.
+
+Final answer: 5"
+2026-12-04T15:39:14+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0501,0.1192,5.3957,25.02,108,132,usage,8110.2,2057.9,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,273,273,,"Mariah used \( \frac{1}{4} \) of a skein, and her grandma used \( \frac{1}{2} \) of a skein. Adding these fractions gives:
+
+\[ \frac{1}{4} + \frac{1}{2} = \frac{1}{4} + \frac{2}{4} = \frac{3}{4} \]
+
+Since there are 364 yards in a skein, the total yards used is:
+
+\[ \frac{3}{4} \times 364 = 273 \]
+
+Final answer: 273"
+2026-12-04T15:39:20+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0563,0.0969,3.7541,25.16,95,92,usage,8110.2,2070.2,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,12,$12.,,"The younger son is 12 - 4 = 8 years old. 
+
+The total number of candles needed is 12 + 8 = 20 candles. 
+
+A pack of 5 candles costs $3, so the number of packs needed is 20 / 5 = 4 packs. 
+
+The total cost is 4 packs * $3/pack = $12. 
+
+Final answer: $12."
+2026-12-04T15:39:24+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_0864,0.1105,4.7865,25.45,110,119,usage,8110.2,2079.8,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,80,80,,"Each student received 10 burritos, so with 50 students, the total number of burritos consumed by students is \(50 \times 10 = 500\) burritos. Mr. George ate 20 burritos. Therefore, the total number of burritos consumed is \(500 + 20 = 520\). Since Mr. George ordered 600 burritos, the number of leftover burritos is \(600 - 520 = 80\).
+
+Final answer: 80"
+2026-12-04T15:39:28+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1034,0.0928,2.4654,25.71,83,61,usage,8110.2,2080.4,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,66,66,,"Ted spends \(3 \times 16 = 48\) dollars on books and \(3 \times 6 = 18\) dollars on pencils. Therefore, he spends a total of \(48 + 18 = 66\) dollars.
+
+Final answer: 66"
+2026-12-04T15:39:31+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1116,0.0989,3.0626,25.64,88,76,usage,8110.2,2097.4,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,60,60.,,"Last year, there were 50 students. This year, there is a 20% increase in enrollment. 
+
+To find the increase: \(50 \times 0.20 = 10\).
+
+Adding this increase to last year's enrollment: \(50 + 10 = 60\).
+
+Final answer: 60."
+2026-12-04T15:39:34+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1209,0.1908,4.6443,25.37,208,113,usage,8110.2,2100.7,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,29,29,,"Low setting: 1 liter/day
+Medium setting: 2 liters/day
+High setting: 4 liters/day
+
+3 days on low setting: 3 days * 1 liter/day = 3 liters
+3 days on medium setting: 3 days * 2 liters/day = 6 liters
+5 days on high setting: 5 days * 4 liters/day = 20 liters
+
+Total amount of water removed: 3 liters + 6 liters + 20 liters = 29 liters
+
+Final answer: 29"
+2026-12-04T15:39:39+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1232,0.104,3.4298,25.56,94,85,usage,8110.2,2104.5,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,15,15,,"Eve originally had 20 pieces of pomelos. After giving some away, she is left with \(\frac{1}{4}\) of her original amount, which is \(20 \times \frac{1}{4} = 5\) pomelos. Therefore, Eve gave away \(20 - 5 = 15\) pomelos.
+
+Final answer: 15"
+2026-12-04T15:39:42+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1309,0.1101,4.7616,25.37,107,118,usage,8110.2,2128.8,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,0.0,2280,2180,,"Alexandra raises $430. Kim raises $320 more than Alexandra, so Kim raises $430 + $320 = $750. Maryam raises $400 more than Sarah, who raises $300, so Maryam raises $300 + $400 = $700. 
+
+Adding these amounts together, the total raised is $430 + $750 + $300 + $700 = $2180.
+
+Final answer: 2180"
+2026-12-04T15:40:55+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_01,0.0297,0.1351,47.45,69,5,usage,12772.2,2773.5,qwen2.5-7b-q4_k_m,1,tr,factual,easy,exact,1.0,"""Ankara""",Ankara,,Final answer: Ankara
+2026-12-04T15:40:56+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_02,0.0728,0.4103,38.52,79,13,usage,12772.2,2773.6,qwen2.5-7b-q4_k_m,1,tr,factual,easy,numeric,1.0,100,100 santigrat derece,,Final answer: 100 santigrat derece
+2026-12-04T15:40:56+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_03,0.0676,0.5881,36.5,70,19,usage,12772.2,2774.7,qwen2.5-7b-q4_k_m,1,tr,factual,easy,exact,1.0,"""Mustafa Kemal Atatürk""","""Nutuk"" adlı eseri Atatürk tarafından yazılmıştır.",,"Final answer: ""Nutuk"" adlı eseri Atatürk tarafından yazılmıştır."
+2026-12-04T15:40:57+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_04,0.0721,0.7003,36.62,77,23,usage,12772.2,2775.9,qwen2.5-7b-q4_k_m,1,tr,factual,easy,exact,1.0,"""Jüpiter""",Güneş Sistemi'ndeki en büyük gezegen Jüpiter'tir.,,Final answer: Güneş Sistemi'ndeki en büyük gezegen Jüpiter'tir.
+2026-12-04T15:40:57+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_05,0.0738,0.8086,35.38,75,26,usage,12772.2,2775.9,qwen2.5-7b-q4_k_m,1,tr,factual,medium,keywords_all,0.0,"[""Karadeniz"", ""Marmara""]",İstanbul Boğazı Akdeniz'e ve Marmara Denizi'ni birbirine bağlar.,,Final answer: İstanbul Boğazı Akdeniz'e ve Marmara Denizi'ni birbirine bağlar.
+2026-12-04T15:40:58+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_06,0.073,0.2443,40.86,80,7,usage,12772.2,2772.7,qwen2.5-7b-q4_k_m,1,tr,factual,easy,exact,0.0,"""fotosentez""",Fotosintezi,,Final answer: Fotosintezi
+2026-12-04T15:40:59+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_07,0.0672,0.2966,39.24,69,9,usage,12772.2,2784.9,qwen2.5-7b-q4_k_m,1,tr,factual,medium,exact,0.0,"""Ağrı Dağı""",Gölcük Dağı,,Final answer: Gölcük Dağı
+2026-12-04T15:40:59+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_08,0.0738,0.2375,42.74,78,7,usage,12772.2,2785.9,qwen2.5-7b-q4_k_m,1,tr,factual,easy,exact,0.0,"""Demir""",Çelik,,Final answer: Çelik
+2026-12-04T15:40:59+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_09,0.0731,0.4498,37.17,75,14,usage,12772.2,2794.8,qwen2.5-7b-q4_k_m,1,tr,factual,medium,numeric,1.0,300000,"299,792 km/s",,"Final answer: 299,792 km/s"
+2026-12-04T15:41:00+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_10,0.0679,0.5767,35.37,70,18,usage,12772.2,2792.4,qwen2.5-7b-q4_k_m,1,tr,factual,easy,numeric,1.0,1453,"İstanbul, 1453 yılında fethedilmiştir.",,"Final answer: İstanbul, 1453 yılında fethedilmiştir."
+2026-12-04T15:41:00+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_11,0.064,0.3575,37.48,70,11,usage,12772.2,2792.7,qwen2.5-7b-q4_k_m,1,tr,factual,easy,exact,0.0,"""Victor Hugo""",Orhan Pamuk yazdı.,,Final answer: Orhan Pamuk yazdı.
+2026-12-04T15:41:01+00:00,qwen2.5-7b-q4_k_m,ollama,tr_fact_12,0.0764,0.3341,38.81,76,10,usage,12772.2,2804.0,qwen2.5-7b-q4_k_m,1,tr,factual,easy,numeric,1.0,180,180 derece,,Final answer: 180 derece
+2026-12-04T15:41:01+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_01,0.0588,0.4115,36.86,54,13,usage,12772.2,2803.6,qwen2.5-7b-q4_k_m,1,en,factual,easy,exact,1.0,"""Au""",Au,,"The chemical symbol for gold is Au.
+
+Final answer: Au"
+2026-12-04T15:41:02+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_02,0.0592,0.7866,34.37,58,25,usage,12772.2,2803.5,qwen2.5-7b-q4_k_m,1,en,factual,easy,exact,1.0,"""Jane Austen""",Jane Austen.,,"The novel ""Pride and Prejudice"" was written by Jane Austen. Final answer: Jane Austen."
+2026-12-04T15:41:03+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_03,0.0629,0.5121,35.62,54,16,usage,12772.2,2803.5,qwen2.5-7b-q4_k_m,1,en,factual,easy,exact,1.0,"""Pacific""",Pacific Ocean,,"The largest ocean on Earth is the Pacific Ocean.
+
+Final answer: Pacific Ocean"
+2026-12-04T15:41:03+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_04,0.0646,0.4739,36.64,55,15,usage,12772.2,2803.5,qwen2.5-7b-q4_k_m,1,en,factual,easy,numeric,1.0,8,8,,"There are 8 bits in one byte.
+
+Final answer: 8"
+2026-12-04T15:41:04+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_05,0.062,0.447,36.36,59,14,usage,12772.2,2803.7,qwen2.5-7b-q4_k_m,1,en,factual,easy,keywords_all,1.0,"[""central"", ""processing"", ""unit""]",Central Processing Unit,,"CPU stands for Central Processing Unit.
+
+Final answer: Central Processing Unit"
+2026-12-04T15:41:04+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_06,0.0528,0.4691,36.03,55,15,usage,12772.2,2803.7,qwen2.5-7b-q4_k_m,1,en,factual,easy,exact,1.0,"""Mars""",Mars,,"Mars is known as the Red Planet. 
+
+Final answer: Mars"
+2026-12-04T15:41:05+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_07,0.0583,0.8603,33.67,62,27,usage,12772.2,2803.7,qwen2.5-7b-q4_k_m,1,en,factual,medium,exact,1.0,"""O(log n)""",O(log n),,"The time complexity of binary search on a sorted array of n elements is O(log n). 
+
+Final answer: O(log n)"
+2026-12-04T15:41:06+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_08,0.0668,0.8346,33.86,66,26,usage,12772.2,2803.6,qwen2.5-7b-q4_k_m,1,en,factual,easy,exact,1.0,"""HTTPS""",HTTPS,,HTTPS is the protocol used to browse websites securely and is shown with a padlock icon in the browser. Final answer: HTTPS
+2026-12-04T15:41:06+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_09,0.0552,0.549,36.45,55,18,usage,12772.2,2803.6,qwen2.5-7b-q4_k_m,1,en,factual,easy,exact,1.0,"""Albert Einstein""",Albert Einstein,,"The theory of general relativity was developed by Albert Einstein.
+
+Final answer: Albert Einstein"
+2026-12-04T15:41:07+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_10,0.0577,0.6446,34.08,57,20,usage,12772.2,2803.5,qwen2.5-7b-q4_k_m,1,en,factual,easy,numeric,1.0,12,12,,"The square root of 144 is 12.
+
+Final answer: 12"
+2026-12-04T15:41:08+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_11,0.0572,0.6773,33.87,62,21,usage,12772.2,2803.5,qwen2.5-7b-q4_k_m,1,en,factual,easy,exact,1.0,"""stack""",stack,,"A stack follows the Last-In-First-Out (LIFO) principle. 
+
+Final answer: stack"
+2026-12-04T15:41:08+00:00,qwen2.5-7b-q4_k_m,ollama,en_fact_12,0.0546,0.794,33.81,57,25,usage,12772.2,2803.5,qwen2.5-7b-q4_k_m,1,en,factual,easy,numeric,1.0,1969,1969,,"The first landing on the Moon by humans occurred in 1969.
+
+Final answer: 1969"
+2026-12-04T15:41:09+00:00,qwen2.5-7b-q4_k_m,ollama,tr_math_01,0.0893,0.3311,37.22,98,9,usage,12772.2,2803.5,qwen2.5-7b-q4_k_m,1,tr,math,easy,numeric,0.0,86,101 TL,,Final answer: 101 TL
+2026-12-04T15:41:10+00:00,qwen2.5-7b-q4_k_m,ollama,tr_math_02,0.074,0.3164,37.13,83,9,usage,12772.2,2803.4,qwen2.5-7b-q4_k_m,1,tr,math,easy,numeric,1.0,280,280 km,,Final answer: 280 km
+2026-12-04T15:41:10+00:00,qwen2.5-7b-q4_k_m,ollama,tr_math_03,0.0764,0.4436,35.4,85,13,usage,12772.2,2803.4,qwen2.5-7b-q4_k_m,1,tr,math,medium,numeric,0.0,156,160 erkek öğrenci vardır.,,Final answer: 160 erkek öğrenci vardır.
+2026-12-04T15:41:10+00:00,qwen2.5-7b-q4_k_m,ollama,tr_math_04,0.0895,0.2947,38.98,97,8,usage,12772.2,2803.4,qwen2.5-7b-q4_k_m,1,tr,math,easy,numeric,1.0,46,46 cm,,Final answer: 46 cm
+2026-12-04T15:41:11+00:00,qwen2.5-7b-q4_k_m,ollama,tr_math_05,0.0896,0.2709,38.61,91,7,usage,12772.2,2803.4,qwen2.5-7b-q4_k_m,1,tr,math,medium,numeric,1.0,27,27,,Final answer: 27
+2026-12-04T15:41:11+00:00,qwen2.5-7b-q4_k_m,ollama,tr_math_06,0.102,0.5033,34.89,107,14,usage,12774.2,2803.6,qwen2.5-7b-q4_k_m,1,tr,math,hard,numeric,1.0,2,2 saatte doldurulur.,,Final answer: 2 saatte doldurulur.
+2026-12-04T15:41:12+00:00,qwen2.5-7b-q4_k_m,ollama,en_math_01,0.0654,1.4803,31.81,70,45,usage,12774.2,2803.5,qwen2.5-7b-q4_k_m,1,en,math,easy,numeric,1.0,6,$6.00,,"The cost of 15 apples at $0.40 each is \( 15 \times 0.40 = 6.00 \) dollars.
+
+Final answer: $6.00"
+2026-12-04T15:41:13+00:00,qwen2.5-7b-q4_k_m,ollama,en_math_02,0.061,2.5812,31.35,69,79,usage,12774.2,2797.1,qwen2.5-7b-q4_k_m,1,en,math,easy,numeric,1.0,680,$680,,"To find the sale price after a 15% discount, first calculate the amount of the discount: $800 * 15% = $800 * 0.15 = $120.
+
+Then subtract the discount from the original price: $800 - $120 = $680.
+
+Final answer: $680"
+2026-12-04T15:41:16+00:00,qwen2.5-7b-q4_k_m,ollama,en_math_03,0.0862,4.5301,30.6,74,136,usage,12774.2,2798.8,qwen2.5-7b-q4_k_m,1,en,math,medium,numeric,1.0,21,21 liters,,"To find out how many liters of fuel are needed for 350 km, we can set up a proportion based on the given rate of 6 liters per 100 km.
+
+\[ \frac{6 \text{ liters}}{100 \text{ km}} = \frac{x \text{ liters}}{350 \text{ km}} \]
+
+Solving for \( x \):
+
+\[ x = \frac{6 \text{ liters} \times 350 \text{ km}}{100 \text{ km}} = 21 \text{ liters} \]
+
+Final answer: 21 liters"
+2026-12-04T15:41:20+00:00,qwen2.5-7b-q4_k_m,ollama,en_math_04,0.0654,4.6154,29.89,65,136,usage,12774.2,2800.4,qwen2.5-7b-q4_k_m,1,en,math,medium,numeric,1.0,25,25,,"Let the three consecutive integers be \(n\), \(n+1\), and \(n+2\). Their sum is given by:
+
+\[n + (n+1) + (n+2) = 72\]
+
+Simplifying, we get:
+
+\[3n + 3 = 72\]
+
+Subtract 3 from both sides:
+
+\[3n = 69\]
+
+Divide both sides by 3:
+
+\[n = 23\]
+
+So the three consecutive integers are 23, 24, and 25. The largest of these is 25.
+
+Final answer: 25"
+2026-12-04T15:41:25+00:00,qwen2.5-7b-q4_k_m,ollama,en_math_05,0.069,2.8729,29.96,72,84,usage,12774.2,2776.4,qwen2.5-7b-q4_k_m,1,en,math,medium,numeric,1.0,180000,"180,000",,"First, convert 2.5 hours into minutes: 2.5 hours * 60 minutes/hour = 150 minutes.
+
+Then, multiply the number of requests per minute by the total number of minutes: 1,200 requests/minute * 150 minutes = 180,000 requests.
+
+Final answer: 180,000"
+2026-12-04T15:41:28+00:00,qwen2.5-7b-q4_k_m,ollama,en_math_06,0.0693,5.8259,29.88,68,172,usage,12774.2,2798.2,qwen2.5-7b-q4_k_m,1,en,math,medium,numeric,1.0,7.5,7.5,,"To find out how many eggs are needed for 10 servings, we can set up a proportion based on the given ratio of eggs to servings.
+
+For 4 servings, we need 3 eggs.
+For 10 servings, we need \( x \) eggs.
+
+The proportion is:
+\[ \frac{3 \text{ eggs}}{4 \text{ servings}} = \frac{x \text{ eggs}}{10 \text{ servings}} \]
+
+Cross-multiplying gives:
+\[ 3 \times 10 = 4 \times x \]
+\[ 30 = 4x \]
+\[ x = \frac{30}{4} \]
+\[ x = 7.5 \]
+
+Therefore, you need 7.5 eggs for 10 servings.
+
+Final answer: 7.5"
+2026-12-04T15:41:34+00:00,qwen2.5-7b-q4_k_m,ollama,en_reason_01,0.0853,4.3759,30.77,83,132,usage,12774.2,2799.0,qwen2.5-7b-q4_k_m,1,en,reasoning,hard,numeric,1.0,5,5,,"Let the cost of the ball be \( x \) dollars. Then the bat costs \( x + 1 \) dollars. According to the problem, the total cost is $1.10, so we can write the equation:
+
+\[ x + (x + 1) = 1.10 \]
+
+Simplifying, we get:
+
+\[ 2x + 1 = 1.10 \]
+\[ 2x = 0.10 \]
+\[ x = 0.05 \]
+
+So, the ball costs $0.05, which is 5 cents.
+
+Final answer: 5"
+2026-12-04T15:41:38+00:00,qwen2.5-7b-q4_k_m,ollama,en_reason_02,0.0769,1.206,31.88,80,36,usage,12774.2,2799.0,qwen2.5-7b-q4_k_m,1,en,reasoning,hard,numeric,1.0,5,5 minutes,,"Each machine makes one widget in 5 minutes. Therefore, 100 machines would make 100 widgets in 5 minutes.
+
+Final answer: 5 minutes"
+2026-12-04T15:41:40+00:00,qwen2.5-7b-q4_k_m,ollama,tr_reason_01,0.0746,0.2158,42.48,87,6,usage,12774.2,2799.0,qwen2.5-7b-q4_k_m,1,tr,reasoning,medium,exact,1.0,"""Deniz""",Deniz,,Final answer: Deniz
+2026-12-04T15:41:40+00:00,qwen2.5-7b-q4_k_m,ollama,tr_reason_02,0.0755,0.2256,39.99,82,6,usage,12774.2,2798.9,qwen2.5-7b-q4_k_m,1,tr,reasoning,medium,numeric,0.0,9,8,,Final answer: 8
+2026-12-04T15:41:40+00:00,qwen2.5-7b-q4_k_m,ollama,en_reason_03,0.0642,1.5149,31.71,65,46,usage,12774.2,2798.9,qwen2.5-7b-q4_k_m,1,en,reasoning,medium,exact,1.0,"""Saturday""",Saturday,,"Starting from Wednesday, 10 days later would be 1 full week (7 days) plus 3 additional days. Counting 3 days from Wednesday: Thursday, Friday, and Saturday. 
+
+Final answer: Saturday"
+2026-12-04T15:41:42+00:00,qwen2.5-7b-q4_k_m,ollama,tr_reason_03,0.0759,0.2274,39.62,75,6,usage,12774.2,2798.9,qwen2.5-7b-q4_k_m,1,tr,reasoning,medium,exact,0.0,"""Salı""",Pazar,,Final answer: Pazar
+2026-12-04T15:41:42+00:00,qwen2.5-7b-q4_k_m,ollama,en_reason_04,0.0639,1.3393,32.15,69,41,usage,12774.2,2798.9,qwen2.5-7b-q4_k_m,1,en,reasoning,hard,numeric,1.0,1,1,,"Sally has 3 brothers, and each of her brothers has 2 sisters. Since Sally is one of the sisters, the other sister must be Sally's only sister.
+
+Final answer: 1"
+2026-12-04T15:41:43+00:00,qwen2.5-7b-q4_k_m,ollama,tr_reason_04,0.0889,0.2955,38.72,97,8,usage,12774.2,2798.9,qwen2.5-7b-q4_k_m,1,tr,reasoning,hard,numeric,0.0,37.5,30%,,Final answer: 30%
+2026-12-04T15:41:44+00:00,qwen2.5-7b-q4_k_m,ollama,en_format_01,0.0551,0.334,35.85,53,10,usage,12774.2,2798.8,qwen2.5-7b-q4_k_m,1,en,format,medium,json_set,1.0,"[""red"", ""green"", ""blue""]","[""red"", ""green"", ""blue""]",,"[""red"", ""green"", ""blue""]"
+2026-12-04T15:41:44+00:00,qwen2.5-7b-q4_k_m,ollama,tr_format_01,0.0547,0.109,55.15,56,3,usage,12774.2,2798.8,qwen2.5-7b-q4_k_m,1,tr,format,medium,regex,0.0,"""EVET""",Evet,,Evet
+2026-12-04T15:41:44+00:00,qwen2.5-7b-q4_k_m,ollama,en_format_02,0.0511,0.1044,56.22,46,3,usage,12774.2,2798.8,qwen2.5-7b-q4_k_m,1,en,format,medium,regex,0.0,"""HOT""",WARM,,WARM
+2026-12-04T15:41:44+00:00,qwen2.5-7b-q4_k_m,ollama,tr_format_02,0.0654,0.2763,37.92,59,8,usage,12774.2,2788.3,qwen2.5-7b-q4_k_m,1,tr,format,medium,keywords_all,1.0,"[""cat"", ""on"", ""table""]","""The cat is on the table.""",,"""The cat is on the table."""
+2026-12-04T15:41:45+00:00,qwen2.5-7b-q4_k_m,ollama,en_format_03,0.0541,0.5801,34.22,55,18,usage,12774.2,2798.4,qwen2.5-7b-q4_k_m,1,en,format,medium,json_fields,1.0,"{""city"": ""tokyo"", ""country"": ""japan""}","{
+  ""city"": ""Tokyo"",
+  ""country"": ""Japan""
+}",,"{
+  ""city"": ""Tokyo"",
+  ""country"": ""Japan""
+}"
+2026-12-04T15:41:45+00:00,qwen2.5-7b-q4_k_m,ollama,tr_format_03,0.0582,0.3359,36.0,58,10,usage,12774.2,2798.6,qwen2.5-7b-q4_k_m,1,tr,format,medium,regex,1.0,"""1, 2, 3, 4, 5""","1,2,3,4,5",,"1,2,3,4,5"
+2026-12-04T15:41:46+00:00,qwen2.5-7b-q4_k_m,ollama,en_long_01,0.0613,2.8472,32.31,53,90,usage,12774.2,2788.5,qwen2.5-7b-q4_k_m,1,en,long,n/a,none,,null,"Quantization in large language models involves reducing the precision of the model's weights to lower bit depths (e.g., from 32-bit floating-point to 8-bit integer). This process significantly decreas",,"Quantization in large language models involves reducing the precision of the model's weights to lower bit depths (e.g., from 32-bit floating-point to 8-bit integer). This process significantly decreases memory usage and computational requirements without substantial loss of accuracy. By using less memory, quantization enables the deployment of larger models on devices with limited resources, such as mobile phones, and speeds up inference by reducing the number of operations needed during computation."
+2026-12-04T15:41:49+00:00,qwen2.5-7b-q4_k_m,ollama,en_long_02,0.0663,4.8176,32.2,62,153,usage,12774.2,2792.9,qwen2.5-7b-q4_k_m,1,en,long,n/a,none,,null,"Running a language model on your own server offers several advantages. Firstly, it provides greater control over the data and can be more cost-effective for organizations that need to handle a large v",,"Running a language model on your own server offers several advantages. Firstly, it provides greater control over the data and can be more cost-effective for organizations that need to handle a large volume of local data. Additionally, this setup can enhance security and privacy, as data does not leave the organization's network. However, it also comes with significant disadvantages. Maintaining the server, including ensuring hardware updates, software maintenance, and handling potential failures, can be resource-intensive. Moreover, scaling the model for increased load or higher accuracy might require substantial technical expertise and financial investment. Cloud APIs, on the other hand, often offer more scalable and reliable solutions, with continuous updates and support from the provider, although they may come with higher operational costs and potential dependency on external services."
+2026-12-04T15:41:54+00:00,qwen2.5-7b-q4_k_m,ollama,tr_long_01,0.075,7.9765,32.65,73,258,usage,12774.2,2795.9,qwen2.5-7b-q4_k_m,1,tr,long,n/a,none,,null,"Bir üniversitenin bilgi işlem birimi, kendi sunucusunda bir dil modeli çalıştırmak isteyebileceği birçok nedeni vardır. İlk olarak, dil modelini kendi kontrolü altında tutma ihtiyacı olabilir; bu mode",,"Bir üniversitenin bilgi işlem birimi, kendi sunucusunda bir dil modeli çalıştırmak isteyebileceği birçok nedeni vardır. İlk olarak, dil modelini kendi kontrolü altında tutma ihtiyacı olabilir; bu modelin veri işleme, kaynak kullanımı ve güvenlik politikalarına uygun şekilde çalışması için. İkincil olarak, yüksek performans ve hızlı yanıt zamanları için dil modelini kendi sunucularında çalıştırmak, internet bağlantısı sorunlarına karşı daha dayanıklı olabilir. Üçüncü olarak, özel verilerin ve kişisel bilgilerin daha güvenli bir şekilde işlenmesi ve saklanması için kendi sunucularında dil modelini çalıştırmak daha uygun olabilir. Dördüncü olarak, uzmanlık alanlarına göre özelleştirilmiş dil modelleri kullanılması için bu yetenek de önemlidir. Son olarak, bilişim teknolojilerini en üst düzeyde kontrol etmek ve yapay zeka uygulamalarını en iyi şekilde hizmet verebilmesi için de kendi sunucularında dil modeli çalıştırma yeteneği gereklidir."
+2026-12-04T15:42:02+00:00,qwen2.5-7b-q4_k_m,ollama,tr_long_02,0.0623,7.1891,32.97,70,235,usage,12774.2,2807.8,qwen2.5-7b-q4_k_m,1,tr,long,n/a,none,,null,"Yapay zekâ modellerinde, gecikme (latency) ve verim (throughput) kavramları, modellerin performansını ölçerken kullanılan temel parametrelerdir. Gecikme, modelin bir veri girişini işleme ve bir yanıt ",,"Yapay zekâ modellerinde, gecikme (latency) ve verim (throughput) kavramları, modellerin performansını ölçerken kullanılan temel parametrelerdir. Gecikme, modelin bir veri girişini işleme ve bir yanıt üretme için süren süreyi ifade eder. Örneğin, bir modelden bir预测模型正在生成回答，请稍等...
+egrator input'a yanıt vermekte geçen süreyi belirtir. Bu, modelin hızlı ve derin düşünceler yapma yeteneğine ilişkilidir. Verim, modelin bir veri akışı işlemek ve yanıt vermek için her bir birim sürede ne kadar veri işleme yapabileceğini belirtir. Daha yüksek verim, modelin daha fazla veriyi daha hızlı işleyip işlemeyi sağlar. Özetle, gecikme, modelin bir veri işleme süresini, verim ise modelin veri işleme kapasitesini ifade eder."
+2026-12-04T15:42:09+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0051,0.1108,3.0422,33.43,95,98,usage,12774.2,2791.2,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,5,5 hours,,"To find out how long it takes Tom to get back, we need to know the distance he travels. Since Tom travels from 1 to 4 PM at 10 miles per hour, the distance he travels is \(3 \times 10 = 30\) miles. 
+
+Traveling back at 6 mph, the time it takes to cover 30 miles is \(30 \div 6 = 5\) hours.
+
+Final answer: 5 hours"
+2026-12-04T15:42:12+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0054,0.117,2.436,33.64,128,78,usage,12776.2,2802.0,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,40,40,,"Patchy has had thrice the number of adopted kittens, which is \(3 \times 7 = 21\) kittens. Trixie has had 12 kittens. Adding the adopted kittens to the kittens from the house cats, the total number of kittens is \(7 + 21 + 12 = 40\).
+
+Final answer: 40"
+2026-12-04T15:42:14+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0061,0.1036,2.5152,33.59,108,81,usage,12776.2,2840.5,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,1430,$1430,,"Janet paid $500 for the material and $800 for the jeweler, totaling $1300. She then paid 10% of $1300 for insurance, which is $130. Adding this to the initial $1300, she paid a total of $1430.
+
+Final answer: $1430"
+2026-12-04T15:42:17+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0065,0.3564,2.2276,38.48,93,72,usage,12776.2,2860.0,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,36,36,,"Jim spends 2 hours watching TV and then reads for 1 hour (half as long as watching TV). This totals 3 hours per session. Since he does this 3 times a week, he spends 9 hours a week on TV and reading. Over 4 weeks, he spends 36 hours. 
+
+Final answer: 36"
+2026-12-04T15:42:19+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0178,0.0835,2.2007,33.53,88,71,usage,12776.2,2875.9,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,122,122,,"Monic has 40 - 4 = 36 crabs.
+Rani has 36 + 10 = 46 crabs.
+The total number of crabs the three have together is 40 + 36 + 46 = 122 crabs.
+
+Final answer: 122"
+2026-12-04T15:42:21+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0191,0.0773,3.7889,33.14,83,123,usage,12776.2,2875.8,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,5,5 pounds/day.,,"First, we calculate the total amount of insects needed per week for the flock: \(10 \text{ ducks} \times 3.5 \text{ pounds/duck/week} = 35 \text{ pounds/week}\).
+
+Then, to find out how many pounds of insects they need per day, we divide the weekly amount by 7 (the number of days in a week): \(35 \text{ pounds/week} \div 7 \text{ days/week} = 5 \text{ pounds/day}\).
+
+Final answer: 5 pounds/day."
+2026-12-04T15:42:25+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0209,0.078,5.0703,32.85,83,164,usage,12776.2,2877.1,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,0.0,145,$20,,"Let's denote the cost of one cup as \( c \) and the cost of one plate as \( p \).
+
+Given that half a dozen plates cost $6000, the cost of one plate is:
+\[ p = \frac{6000}{6} = 1000 \]
+
+The total cost of twenty dozen cups (which is 240 cups) is $1200 less than the total cost of half a dozen plates:
+\[ 240c = 6000 - 1200 \]
+\[ 240c = 4800 \]
+\[ c = \frac{4800}{240} \]
+\[ c = 20 \]
+
+Final answer: $20"
+2026-12-04T15:42:30+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0228,0.1038,4.024,32.91,101,129,usage,12776.2,2892.1,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,1,1 hour,,"Kalinda places 4 pieces per minute, and her mom places 2 pieces per minute (half as many as Kalinda). Together, they place 6 pieces per minute.
+
+The total number of pieces is 360. To find out how many minutes they need to complete the puzzle, we divide the total number of pieces by the number of pieces they can place together per minute:
+
+\[ \frac{360}{6} = 60 \text{ minutes} \]
+
+Since there are 60 minutes in an hour, 60 minutes is equivalent to 1 hour.
+
+Final answer: 1 hour"
+2026-12-04T15:42:34+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0285,0.0786,1.4749,33.66,72,47,usage,12776.2,2900.4,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,21,21,,"If Ann is 9 years old and her brother is twice her age, her brother is 18 years old. In 3 years, her brother will be 21 years old. 
+
+Final answer: 21"
+2026-12-04T15:42:36+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0447,0.0889,3.8102,32.25,95,120,usage,12776.2,2900.3,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,5,5,,"Joey initially has 214 points and scores 26 more, so he now has \(214 + 26 = 240\) points. Marcy initially has 225 points and scores 10 more, so she now has \(225 + 10 = 235\) points. By comparing their scores, Joey has 240 points and Marcy has 235 points, so Joey is winning by \(240 - 235 = 5\) points.
+
+Final answer: 5"
+2026-12-04T15:42:40+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0457,0.1166,2.8153,32.24,123,87,usage,12776.2,2911.1,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,45,45,,"Katelyn initially saw 50 fairies. Then, 20 minutes later, her friend saw half as many, which is 25 fairies, join the initial 50, making it 75 fairies. Ten minutes after that, 30 fairies flew away. Therefore, 75 - 30 = 45 fairies are remaining.
+
+Final answer: 45"
+2026-12-04T15:42:43+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0476,0.0921,2.8951,32.11,93,90,usage,12776.2,2926.4,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,5,5 books per child.,,"First, we calculate the total number of books Sarah bought by dividing the total amount spent by the price per book: $300 / $15 = 20 books. If she gave an equal number of books to her 4 kids, we divide the total number of books by the number of kids: 20 books / 4 kids = 5 books per child. 
+
+Final answer: 5 books per child."
+2026-12-04T15:42:46+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0501,0.1095,3.5307,32.15,108,110,usage,12776.2,2902.9,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,273,273,,"Mariah used \( \frac{1}{4} \) of a skein, which is \( \frac{364}{4} = 91 \) yards. Her grandma used \( \frac{1}{2} \) of a skein, which is \( \frac{364}{2} = 182 \) yards. Altogether, they used \( 91 + 182 = 273 \) yards of yarn.
+
+Final answer: 273"
+2026-12-04T15:42:49+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0563,0.1015,3.6295,32.03,95,113,usage,12776.2,2935.5,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,0.0,12,$15,,"The younger son is 10 years old (since he is 4 years younger than his brother, who is 12). Therefore, James needs 12 + 10 = 22 candles in total.
+
+Since each pack contains 5 candles and costs $3, James will need 5 packs to have enough candles (as 4 packs would only give him 20 candles, which is not enough).
+
+Therefore, James spends 5 packs * $3/pack = $15 on candles.
+
+Final answer: $15"
+2026-12-04T15:42:53+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_0864,0.109,3.4917,31.93,110,108,usage,12776.2,2936.3,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,80,80,,"Each student was given 10 burritos, so for 50 students, that's \(50 \times 10 = 500\) burritos. Adding the 20 burritos Mr. George ate gives \(500 + 20 = 520\) burritos consumed. Since Mr. George ordered 600 burritos, the total number of leftover burritos is \(600 - 520 = 80\).
+
+Final answer: 80"
+2026-12-04T15:42:56+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1034,0.0842,2.0048,32.28,83,62,usage,12776.2,2939.9,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,66,66,,"Ted spends \(3 \times 16 = 48\) dollars on books and \(3 \times 6 = 18\) dollars on pencils. 
+
+Therefore, he spends a total of \(48 + 18 = 66\) dollars.
+
+Final answer: 66"
+2026-12-04T15:42:59+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1116,0.0969,2.7466,32.08,88,85,usage,12776.2,2968.7,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,60,60,,"Last year there were 50 students. This year, there was a 20% increase in enrollment. A 20% increase of 50 students is \(50 \times 0.20 = 10\) students. Therefore, this year there are \(50 + 10 = 60\) students enrolled in the calligraphy class.
+
+Final answer: 60"
+2026-12-04T15:43:01+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1209,0.2058,5.0523,31.78,208,154,usage,12776.2,2985.4,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,29,29,,"The low setting removes 1 liter per day. 
+The medium setting removes twice as much, which is 2 liters per day. 
+The high setting removes twice as much as the medium setting, which is 4 liters per day.
+
+Brian ran the dehumidifier for:
+- 3 days on the low setting: 3 days * 1 liter/day = 3 liters
+- 3 days on the medium setting: 3 days * 2 liters/day = 6 liters
+- 5 days on the high setting: 5 days * 4 liters/day = 20 liters
+
+Adding these amounts together: 3 liters + 6 liters + 20 liters = 29 liters
+
+Final answer: 29"
+2026-12-04T15:43:06+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1232,0.1015,2.4109,32.04,94,74,usage,12776.2,2992.0,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,15,15,,"Eve originally had 20 pieces of pomelos. After giving some away, she is left with \( \frac{1}{4} \) of 20, which is 5 pomelos. Therefore, Eve gave away \( 20 - 5 = 15 \) pomelos.
+
+Final answer: 15"
+2026-12-04T15:43:09+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1309,0.1053,2.9128,32.06,107,90,usage,12776.2,3033.7,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,0.0,2280,2180,,"Alexandra raises $430.
+Kim raises $430 + $320 = $750.
+Maryam raises $300 + $400 = $700.
+Sarah raises $300.
+
+The total amount raised is $430 + $750 + $700 + $300 = $2180.
+
+Final answer: 2180"
+2026-12-04T15:43:16+00:00,gpt-5.6-luna,openai,tr_fact_01,0.7071,0.7797,220.39,41,16,usage,12776.2,3015.9,openai,1,tr,factual,easy,exact,1.0,"""Ankara""",Ankara,,"Türkiye'nin başkenti Ankara'dır.
+
+Final answer: Ankara"
+2026-12-04T15:43:17+00:00,gpt-5.6-luna,openai,tr_fact_02,0.6513,0.9279,97.61,52,27,usage,12776.2,3026.2,openai,1,tr,factual,easy,numeric,1.0,100,100 °C,,"Deniz seviyesinde suyun kaynama noktası 100 °C’dir.
+
+Final answer: 100 °C"
+2026-12-04T15:43:18+00:00,gpt-5.6-luna,openai,tr_fact_03,1.2335,1.5653,84.39,43,28,usage,12776.2,3009.7,openai,1,tr,factual,easy,exact,1.0,"""Mustafa Kemal Atatürk""",Mustafa Kemal Atatürk,,"“Nutuk” adlı eseri Mustafa Kemal Atatürk yazmıştır.
+
+Final answer: Mustafa Kemal Atatürk"
+2026-12-04T15:43:19+00:00,gpt-5.6-luna,openai,tr_fact_04,1.4764,1.5801,125.3,48,13,usage,12776.2,3009.8,openai,1,tr,factual,easy,exact,1.0,"""Jüpiter""",Jüpiter,,"Jüpiter.
+
+Final answer: Jüpiter"
+2026-12-04T15:43:21+00:00,gpt-5.6-luna,openai,tr_fact_05,1.1649,1.4263,137.74,47,36,usage,12776.2,3009.7,openai,1,tr,factual,medium,keywords_all,1.0,"[""Karadeniz"", ""Marmara""]",Karadeniz ve Marmara Denizi,,"İstanbul Boğazı, Karadeniz ile Marmara Denizi’ni birbirine bağlar.
+
+Final answer: Karadeniz ve Marmara Denizi"
+2026-12-04T15:43:22+00:00,gpt-5.6-luna,openai,tr_fact_06,0.7359,0.8334,133.27,50,13,usage,12776.2,3009.7,openai,1,tr,factual,easy,exact,1.0,"""fotosentez""",Fotosentez,,"Fotosentez.
+
+Final answer: Fotosentez"
+2026-12-04T15:43:23+00:00,gpt-5.6-luna,openai,tr_fact_07,1.663,1.912,108.43,41,27,usage,12776.2,3009.8,openai,1,tr,factual,medium,exact,1.0,"""Ağrı Dağı""",Ağrı Dağı,,"Türkiye’nin en yüksek dağı Ağrı Dağı’dır (5.137 m).
+
+Final answer: Ağrı Dağı"
+2026-12-04T15:43:25+00:00,gpt-5.6-luna,openai,tr_fact_08,0.7306,0.8132,205.97,48,17,usage,12776.2,3010.1,openai,1,tr,factual,easy,exact,1.0,"""Demir""",Demir,,"Fe, demir elementini gösterir.
+
+Final answer: Demir"
+2026-12-04T15:43:26+00:00,gpt-5.6-luna,openai,tr_fact_09,1.002,1.2621,88.44,48,23,usage,12776.2,3010.1,openai,1,tr,factual,medium,numeric,1.0,300000,300.000 km/s,,"Yaklaşık **300.000 km/s**.
+
+Final answer: 300.000 km/s"
+2026-12-04T15:43:27+00:00,gpt-5.6-luna,openai,tr_fact_10,1.95,2.1355,113.17,42,21,usage,12776.2,3007.2,openai,1,tr,factual,easy,numeric,1.0,1453,1453,,"İstanbul, 1453 yılında fethedilmiştir.
+
+Final answer: 1453"
+2026-12-04T15:43:30+00:00,gpt-5.6-luna,openai,tr_fact_11,0.8125,0.969,134.21,43,21,usage,12776.2,3016.7,openai,1,tr,factual,easy,exact,1.0,"""Victor Hugo""",Victor Hugo,,"“Sefiller” romanının yazarı Victor Hugo’dur.
+
+Final answer: Victor Hugo"
+2026-12-04T15:43:31+00:00,gpt-5.6-luna,openai,tr_fact_12,0.7073,0.8906,136.41,47,25,usage,12776.2,3017.2,openai,1,tr,factual,easy,numeric,1.0,180,180 derece,,"Üçgenin iç açılarının toplamı 180 derecedir.
+
+Final answer: 180 derece"
+2026-12-04T15:43:32+00:00,gpt-5.6-luna,openai,en_fact_01,0.7526,0.8814,116.39,31,15,usage,12776.2,3017.7,openai,1,en,factual,easy,exact,1.0,"""Au""",Au,,"The chemical symbol for gold is Au.
+
+Final answer: Au"
+2026-12-04T15:43:32+00:00,gpt-5.6-luna,openai,en_fact_02,0.7125,0.9193,120.9,34,25,usage,12776.2,3017.7,openai,1,en,factual,easy,exact,0.0,"""Jane Austen""",Christine de Pizan,,"""Christine de Pizan"" wrote *Pride and Prejudice*.
+
+Final answer: Christine de Pizan"
+2026-12-04T15:43:33+00:00,gpt-5.6-luna,openai,en_fact_03,1.0853,1.1708,210.59,31,18,usage,12776.2,3017.6,openai,1,en,factual,easy,exact,1.0,"""Pacific""",Pacific Ocean,,"The Pacific Ocean is the largest ocean on Earth.
+
+Final answer: Pacific Ocean"
+2026-12-04T15:43:35+00:00,gpt-5.6-luna,openai,en_fact_04,0.6217,0.7586,131.43,32,18,usage,12776.2,3017.6,openai,1,en,factual,easy,numeric,1.0,8,8 bits,,"There are 8 bits in one byte.
+
+Final answer: 8 bits"
+2026-12-04T15:43:35+00:00,gpt-5.6-luna,openai,en_fact_05,1.0127,1.1451,120.84,36,16,usage,12776.2,3017.6,openai,1,en,factual,easy,keywords_all,1.0,"[""central"", ""processing"", ""unit""]",Central Processing Unit,,"CPU stands for Central Processing Unit.
+
+Final answer: Central Processing Unit"
+2026-12-04T15:43:37+00:00,gpt-5.6-luna,openai,en_fact_06,0.7063,0.8251,75.76,32,9,usage,12776.2,3017.6,openai,1,en,factual,easy,exact,1.0,"""Mars""",Mars,,"Mars
+
+Final answer: Mars"
+2026-12-04T15:43:37+00:00,gpt-5.6-luna,openai,en_fact_07,0.8375,1.104,116.36,39,31,usage,12776.2,3017.6,openai,1,en,factual,medium,exact,1.0,"""O(log n)""",O(log n),,"Binary search halves the search space at each step, so its time complexity is **O(log n)**.
+
+Final answer: O(log n)"
+2026-12-04T15:43:39+00:00,gpt-5.6-luna,openai,en_fact_08,0.7706,0.8436,164.35,43,12,usage,12776.2,3017.6,openai,1,en,factual,easy,exact,1.0,"""HTTPS""",HTTPS,,"HTTPS (HTTP Secure)
+
+Final answer: HTTPS"
+2026-12-04T15:43:39+00:00,gpt-5.6-luna,openai,en_fact_09,0.707,0.8246,152.94,32,18,usage,12776.2,3017.6,openai,1,en,factual,easy,exact,1.0,"""Albert Einstein""",Albert Einstein,,"Albert Einstein developed the theory of general relativity.
+
+Final answer: Albert Einstein"
+2026-12-04T15:43:40+00:00,gpt-5.6-luna,openai,en_fact_10,0.7655,0.9103,124.33,32,18,usage,12776.2,3017.6,openai,1,en,factual,easy,numeric,1.0,12,12,,"The square root of 144 is 12.
+
+Final answer: 12"
+2026-12-04T15:43:41+00:00,gpt-5.6-luna,openai,en_fact_11,0.7755,0.9209,151.29,39,22,usage,12776.2,3006.5,openai,1,en,factual,easy,exact,1.0,"""stack""",Stack,,"A stack follows the Last-In-First-Out (LIFO) principle.
+
+Final answer: Stack"
+2026-12-04T15:43:42+00:00,gpt-5.6-luna,openai,en_fact_12,0.7775,0.8913,184.5,34,21,usage,12776.2,3009.5,openai,1,en,factual,easy,numeric,1.0,1969,1969,,"Humans first landed on the Moon in 1969.
+
+Final answer: 1969"
+2026-12-04T15:43:43+00:00,gpt-5.6-luna,openai,tr_math_01,0.7905,0.9594,177.66,67,30,usage,12776.2,3020.3,openai,1,tr,math,easy,numeric,1.0,86,86 TL,,"3 × 12 + 2 × 25 = 36 + 50 = 86 TL
+
+Final answer: 86 TL"
+2026-12-04T15:43:44+00:00,gpt-5.6-luna,openai,tr_math_02,0.6476,0.7987,132.36,54,20,usage,12776.2,3010.6,openai,1,tr,math,easy,numeric,1.0,280,280 km,,"80 × 3,5 = **280 km**
+
+Final answer: 280 km"
+2026-12-04T15:43:45+00:00,gpt-5.6-luna,openai,tr_math_03,0.8956,1.2298,128.67,55,43,usage,12776.2,3010.6,openai,1,tr,math,medium,numeric,1.0,156,156,,"Kız öğrenci sayısı: 240 × 0,35 = 84  
+Erkek öğrenci sayısı: 240 − 84 = 156
+
+Final answer: 156"
+2026-12-04T15:43:46+00:00,gpt-5.6-luna,openai,tr_math_04,0.6126,0.9346,83.84,67,27,usage,12776.2,3010.8,openai,1,tr,math,easy,numeric,1.0,46,46 cm,,"Çevre = 2 × (15 + 8) = 46 cm
+
+Final answer: 46 cm"
+2026-12-04T15:43:47+00:00,gpt-5.6-luna,openai,tr_math_05,0.6105,1.1306,146.12,62,76,usage,12776.2,3010.8,openai,1,tr,math,medium,numeric,1.0,27,27 yaşında,,"Kardeşinin yaşı \(x\), Ayşe’nin yaşı \(3x\) olsun.
+
+\(x + 3x = 36 \Rightarrow 4x = 36 \Rightarrow x = 9\)
+
+Ayşe \(3 \times 9 = 27\) yaşındadır.
+
+Final answer: 27 yaşında"
+2026-12-04T15:43:48+00:00,gpt-5.6-luna,openai,tr_math_06,0.6884,1.1616,150.05,74,71,usage,12776.2,3010.7,openai,1,tr,math,hard,numeric,1.0,2,2 saat,,"Birinci musluk saatte \(1/6\), ikinci musluk \(1/3\) havuz doldurur:
+
+\[
+\frac{1}{6}+\frac{1}{3}=\frac{1}{2}
+\]
+
+Havuz **2 saatte** dolar.
+
+Final answer: 2 saat"
+2026-12-04T15:43:50+00:00,gpt-5.6-luna,openai,en_math_01,0.6925,0.8045,196.48,45,22,usage,12776.2,3010.7,openai,1,en,math,easy,numeric,1.0,6,$6.00,,"15 × $0.40 = $6.00
+
+Final answer: $6.00"
+2026-12-04T15:43:51+00:00,gpt-5.6-luna,openai,en_math_02,1.0887,1.0929,7476.54,43,31,usage,12776.2,3010.7,openai,1,en,math,easy,numeric,1.0,680,$680,,"15% of $800 is $120, so the sale price is $800 − $120 = $680.
+
+Final answer: $680"
+2026-12-04T15:43:52+00:00,gpt-5.6-luna,openai,en_math_03,0.823,1.0156,155.76,47,30,usage,12776.2,3010.7,openai,1,en,math,medium,numeric,1.0,21,21 liters,,"Fuel needed = \(6 \times \frac{350}{100} = 21\) liters.
+
+Final answer: 21 liters"
+2026-12-04T15:43:53+00:00,gpt-5.6-luna,openai,en_math_04,0.747,0.8654,177.4,41,21,usage,12776.2,3010.7,openai,1,en,math,medium,numeric,1.0,25,25,,"The integers are 23, 24, and 25.
+
+Final answer: 25"
+2026-12-04T15:43:54+00:00,gpt-5.6-luna,openai,en_math_05,0.8129,1.0645,135.15,47,34,usage,12776.2,3014.8,openai,1,en,math,medium,numeric,1.0,180000,"180,000 requests",,"2.5 hours = 150 minutes.  
+1,200 × 150 = 180,000 requests.
+
+Final answer: 180,000 requests"
+2026-12-04T15:43:55+00:00,gpt-5.6-luna,openai,en_math_06,0.7132,1.0368,95.79,44,31,usage,12776.2,3018.7,openai,1,en,math,medium,numeric,1.0,7.5,7.5 eggs,,"\(3 \times \frac{10}{4} = 7.5\) eggs.
+
+Final answer: 7.5 eggs"
+2026-12-04T15:43:56+00:00,gpt-5.6-luna,openai,en_reason_01,0.9285,1.3987,121.25,58,57,usage,12776.2,3019.1,openai,1,en,reasoning,hard,numeric,1.0,5,5 cents,,"Let the ball cost \(x\) cents. Then the bat costs \(x+100\) cents:
+
+\[
+x+(x+100)=110 \Rightarrow 2x=10 \Rightarrow x=5
+\]
+
+Final answer: 5 cents"
+2026-12-04T15:43:57+00:00,gpt-5.6-luna,openai,en_reason_02,0.6575,0.9167,127.32,53,33,usage,12776.2,2993.3,openai,1,en,reasoning,hard,numeric,1.0,5,5 minutes,,"Each machine makes 1 widget in 5 minutes, so 100 machines make 100 widgets in 5 minutes.
+
+Final answer: 5 minutes"
+2026-12-04T15:43:58+00:00,gpt-5.6-luna,openai,tr_reason_01,0.642,0.7864,96.97,58,14,usage,12776.2,2993.3,openai,1,tr,reasoning,medium,exact,1.0,"""Deniz""",Deniz,,"Deniz en kısadır.
+
+Final answer: Deniz"
+2026-12-04T15:43:59+00:00,gpt-5.6-luna,openai,tr_reason_02,0.8185,1.1438,86.08,54,28,usage,12776.2,2993.5,openai,1,tr,reasoning,medium,numeric,1.0,9,9,,"4x - 7 = 29  
+4x = 36  
+x = 9  
+
+Final answer: 9"
+2026-12-04T15:44:00+00:00,gpt-5.6-luna,openai,en_reason_03,1.0818,1.1696,159.59,41,14,usage,12776.2,2993.5,openai,1,en,reasoning,medium,exact,1.0,"""Saturday""",Saturday,,"10 days from Wednesday is Saturday.
+
+Final answer: Saturday"
+2026-12-04T15:44:01+00:00,gpt-5.6-luna,openai,tr_reason_03,0.7731,0.8814,138.54,46,15,usage,12776.2,2993.7,openai,1,tr,reasoning,medium,exact,1.0,"""Salı""",Salı,,"15 gün sonra Salı olur.
+
+Final answer: Salı"
+2026-12-04T15:44:02+00:00,gpt-5.6-luna,openai,en_reason_04,0.6893,0.9698,124.78,46,35,usage,12776.2,2993.7,openai,1,en,reasoning,hard,numeric,1.0,1,1,,"Sally’s 3 brothers all share the same 2 sisters, one of whom is Sally. So Sally has 1 sister.
+
+Final answer: 1"
+2026-12-04T15:44:03+00:00,gpt-5.6-luna,openai,tr_reason_04,0.8911,1.3248,89.92,65,39,usage,12776.2,3006.7,openai,1,tr,reasoning,hard,numeric,1.0,37.5,"%37,5",,"Toplam 8 top vardır. Mavi çekme olasılığı: \(3/8 = \%37{,}5\).
+
+Final answer: %37,5"
+2026-12-04T15:44:05+00:00,gpt-5.6-luna,openai,en_format_01,0.7534,0.817,157.21,30,10,usage,12776.2,3007.4,openai,1,en,format,medium,json_set,1.0,"[""red"", ""green"", ""blue""]","[""red"",""green"",""blue""]",,"[""red"",""green"",""blue""]"
+2026-12-04T15:44:06+00:00,gpt-5.6-luna,openai,tr_format_01,0.6883,0.7152,186.01,29,5,usage,12776.2,3007.8,openai,1,tr,format,medium,regex,1.0,"""EVET""",EVET,,EVET
+2026-12-04T15:44:06+00:00,gpt-5.6-luna,openai,en_format_02,0.9022,0.9047,1597.47,23,4,usage,12776.2,3007.8,openai,1,en,format,medium,regex,1.0,"""HOT""",HOT,,HOT
+2026-12-04T15:44:07+00:00,gpt-5.6-luna,openai,tr_format_02,0.8485,0.9018,187.69,35,10,usage,12776.2,3001.4,openai,1,tr,format,medium,keywords_all,1.0,"[""cat"", ""on"", ""table""]",The cat is on the table.,,The cat is on the table.
+2026-12-04T15:44:08+00:00,gpt-5.6-luna,openai,en_format_03,0.8124,0.9257,105.83,32,12,usage,12776.2,3017.4,openai,1,en,format,medium,json_fields,1.0,"{""city"": ""tokyo"", ""country"": ""japan""}","{""city"":""Tokyo"",""country"":""Japan""}",,"{""city"":""Tokyo"",""country"":""Japan""}"
+2026-12-04T15:44:09+00:00,gpt-5.6-luna,openai,tr_format_03,0.9787,1.0417,190.34,34,12,usage,12776.2,3017.6,openai,1,tr,format,medium,regex,1.0,"""1, 2, 3, 4, 5""","1,2,3,4,5",,"1,2,3,4,5"
+2026-12-04T15:44:10+00:00,gpt-5.6-luna,openai,en_long_01,0.7582,3.1211,90.14,27,213,usage,12776.2,3018.7,openai,1,en,long,n/a,none,,null,"Quantization is the process of representing a large language model’s numerical parameters and calculations with lower-precision numbers. During training, models commonly use 16- or 32-bit floating-poi",,"Quantization is the process of representing a large language model’s numerical parameters and calculations with lower-precision numbers. During training, models commonly use 16- or 32-bit floating-point values. Quantization converts these to formats such as 8-bit integers, 4-bit values, or other compact representations.
+
+It reduces memory use because each parameter requires fewer bits to store. For example, replacing a 16-bit value with a 4-bit value cuts the raw storage requirement by 75%. Since modern language models contain billions of parameters, this produces substantial savings in model size and the memory needed to load and run the model. Lower-precision computation can also reduce memory bandwidth and sometimes improve inference speed, especially on hardware optimized for integer arithmetic.
+
+Quantization may slightly reduce accuracy because the compressed values cannot represent every original number precisely. However, carefully designed methods—such as calibration, group-wise scaling, or quantization-aware training—can preserve most of a model’s quality while making it practical to run on smaller GPUs, laptops, or mobile devices."
+2026-12-04T15:44:14+00:00,gpt-5.6-luna,openai,en_long_02,0.8113,2.8277,94.22,37,190,usage,12776.2,3018.6,openai,1,en,long,n/a,none,,null,"Running a language model on your own server offers greater control over data, privacy, and system behavior. Sensitive information remains within your organization, reducing concerns about third-party ",,"Running a language model on your own server offers greater control over data, privacy, and system behavior. Sensitive information remains within your organization, reducing concerns about third-party access, changing API policies, or service outages. Self-hosting can also lower costs for organizations with heavy, predictable workloads and allows extensive customization of the model and its software environment. However, it requires substantial upfront investment in GPUs, storage, networking, and technical expertise. Hardware must be maintained, upgraded, and secured, and electricity and cooling costs can be significant. Performance may also be limited by available equipment, whereas cloud APIs provide access to powerful, scalable infrastructure with minimal setup. Cloud services typically offer easier updates, monitoring, and support, but they introduce ongoing usage fees, potential latency, rate limits, and dependence on an external provider. Ultimately, self-hosting is most attractive when privacy, customization, and long-term control outweigh the convenience and flexibility of cloud-based services."
+2026-12-04T15:44:16+00:00,gpt-5.6-luna,openai,tr_long_01,0.8018,3.6324,101.04,44,286,usage,12776.2,3018.8,openai,1,tr,long,n/a,none,,null,"Bir üniversitenin bilgi işlem birimi, dil modelini kendi sunucularında çalıştırarak veri güvenliğini ve gizliliğini daha iyi koruyabilir. Öğrencilerin kişisel bilgileri, araştırma verileri, sınav içer",,"Bir üniversitenin bilgi işlem birimi, dil modelini kendi sunucularında çalıştırarak veri güvenliğini ve gizliliğini daha iyi koruyabilir. Öğrencilerin kişisel bilgileri, araştırma verileri, sınav içerikleri veya kurum içi belgeler dış hizmet sağlayıcılarına gönderilmeden işlenebilir. Bu yaklaşım, özellikle sağlık, hukuk veya fikrî mülkiyet içeren hassas çalışmalar açısından önemlidir. Ayrıca kurum, modelin hangi verilere erişeceğini, nasıl güncelleneceğini ve kimler tarafından kullanılacağını kendi politikalarına göre belirleyebilir. Uzun vadede yoğun kullanımda bulut hizmetlerinin işlem ve abonelik maliyetleri azalabilir. Yerel kurulum, üniversitenin ağ altyapısıyla ve mevcut kimlik doğrulama sistemleriyle daha kolay bütünleştirilebilir; böylece araştırmacılara, öğrencilere ve idari personele özelleştirilmiş hizmetler sunulabilir. İnternet bağlantısına bağımlılığın azalması da süreklilik sağlar. Bununla birlikte donanım yatırımı, bakım, enerji tüketimi, güvenlik güncellemeleri ve uzman personel gereksinimi dikkatle planlanmalıdır. Bu nedenle karar, toplam maliyet, kullanım yoğunluğu ve veri hassasiyeti değerlendirilerek verilmelidir."
+2026-12-04T15:44:20+00:00,gpt-5.6-luna,openai,tr_long_02,0.8035,3.0878,117.76,42,269,usage,12776.2,3009.3,openai,1,tr,long,n/a,none,,null,"Yapay zekâ modellerinde **gecikme (latency)**, bir isteğin modele gönderilmesinden yanıtın alınmasına kadar geçen süredir. Örneğin bir sohbet uygulamasında kullanıcının mesajına ne kadar hızlı yanıt v",,"Yapay zekâ modellerinde **gecikme (latency)**, bir isteğin modele gönderilmesinden yanıtın alınmasına kadar geçen süredir. Örneğin bir sohbet uygulamasında kullanıcının mesajına ne kadar hızlı yanıt verildiğini gösterir. Düşük gecikme; canlı asistanlar, oyunlar ve otonom sistemler için önemlidir.
+
+**Verim (throughput)** ise modelin belirli bir zaman aralığında işleyebildiği istek veya üretebildiği token sayısını ifade eder. Genellikle istek/saniye ya da token/saniye olarak ölçülür. Yüksek verim, aynı anda çok sayıda kullanıcının hizmet aldığı sistemlerde maliyet ve kapasite açısından avantaj sağlar.
+
+Bu iki ölçüt her zaman birlikte iyileşmez. Örneğin istekleri toplu hâlde işlemek (batching), donanımın toplam verimini artırabilir; ancak bir isteğin kuyruğu beklemesi nedeniyle bireysel gecikmeyi yükseltebilir. Benzer şekilde modeli küçültmek hem gecikmeyi azaltıp hem verimi artırabilir, fakat doğruluk düşebilir. Bu nedenle sistem tasarımında kullanım senaryosuna göre denge kurulmalıdır."
+2026-12-04T15:44:23+00:00,gpt-5.6-luna,openai,gsm8k_0051,0.8737,1.2212,135.22,71,47,usage,12776.2,3013.2,openai,1,en,math_public,medium,numeric,1.0,5,5 hours,,"He travels out for 3 hours at 10 mph, covering 30 miles. At 6 mph, the return takes \(30 \div 6 = 5\) hours.
+
+Final answer: 5 hours"
+2026-12-04T15:44:24+00:00,gpt-5.6-luna,openai,gsm8k_0054,0.6285,1.003,106.8,104,40,usage,12776.2,3013.2,openai,1,en,math_public,medium,numeric,1.0,40,40 kittens,,"Patchy had \(3 \times 7 = 21\) kittens. Total: \(7 + 21 + 12 = 40\).
+
+Final answer: 40 kittens"
+2026-12-04T15:44:26+00:00,gpt-5.6-luna,openai,gsm8k_0061,0.6409,0.9199,175.61,80,49,usage,12776.2,3013.1,openai,1,en,math_public,medium,numeric,1.0,1430,"$1,430",,"Material and construction: $500 + $800 = $1,300.  
+Insurance: 10% of $1,300 = $130.  
+Total paid: $1,430.
+
+Final answer: $1,430"
+2026-12-04T15:44:26+00:00,gpt-5.6-luna,openai,gsm8k_0065,0.6151,1.0346,150.19,70,63,usage,12776.2,3013.0,openai,1,en,math_public,medium,numeric,1.0,36,36 hours,,"TV: \(2 \times 3 \times 4 = 24\) hours.  
+Reading: \(1 \times 3 \times 4 = 12\) hours.  
+Total: \(24 + 12 = 36\) hours.
+
+Final answer: 36 hours"
+2026-12-04T15:44:28+00:00,gpt-5.6-luna,openai,gsm8k_0178,0.6529,1.1141,138.77,64,64,usage,12776.2,3013.0,openai,1,en,math_public,medium,numeric,1.0,122,122 crabs,,"Bo has 40 crabs.  
+Monic has 40 − 4 = 36 crabs.  
+Rani has 36 + 10 = 46 crabs.  
+
+Total: 40 + 36 + 46 = 122 crabs.
+
+Final answer: 122 crabs"
+2026-12-04T15:44:29+00:00,gpt-5.6-luna,openai,gsm8k_0191,0.7562,1.0162,180.82,60,47,usage,12776.2,3013.4,openai,1,en,math_public,medium,numeric,1.0,5,5 pounds per day,,"10 ducks need \(3.5 \times 10 = 35\) pounds per week.  
+\(35 \div 7 = 5\) pounds per day.
+
+Final answer: 5 pounds per day"
+2026-12-04T15:44:30+00:00,gpt-5.6-luna,openai,gsm8k_0209,0.8007,1.5697,132.64,56,102,usage,12776.2,3013.4,openai,1,en,math_public,medium,numeric,1.0,145,$145 per cup,,"Twenty dozen cups = \(20 \times 12 = 240\) cups.
+
+Total cost of half a dozen plates = \(6 \times \$6000 = \$36{,}000\).
+
+Cost of 240 cups = \(\$36{,}000 - \$1{,}200 = \$34{,}800\).
+
+Cost per cup = \(\$34{,}800 \div 240 = \$145\).
+
+Final answer: $145 per cup"
+2026-12-04T15:44:31+00:00,gpt-5.6-luna,openai,gsm8k_0228,0.7639,1.2819,113.89,76,59,usage,12776.2,3013.3,openai,1,en,math_public,medium,numeric,1.0,1,1 hour,,"Kalinda places 4 pieces/minute, and her mom places 2 pieces/minute, for a combined rate of 6 pieces/minute.
+
+\(360 \div 6 = 60\) minutes \(= 1\) hour.
+
+Final answer: 1 hour"
+2026-12-04T15:44:33+00:00,gpt-5.6-luna,openai,gsm8k_0285,0.7215,0.9513,117.5,49,27,usage,12776.2,3013.3,openai,1,en,math_public,medium,numeric,1.0,21,21,,"Ann’s brother is currently 18. In 3 years, he will be 21.
+
+Final answer: 21"
+2026-12-04T15:44:34+00:00,gpt-5.6-luna,openai,gsm8k_0447,2.2412,2.6903,53.43,66,24,usage,12776.2,3020.1,openai,1,en,math_public,medium,numeric,1.0,5,5 points,,"Joey has 240 points, and Marcy has 235 points.
+
+Final answer: 5 points"
+2026-12-04T15:44:36+00:00,gpt-5.6-luna,openai,gsm8k_0457,0.7369,1.2442,102.51,98,52,usage,12776.2,3012.4,openai,1,en,math_public,medium,numeric,1.0,45,45,,"Katelyn saw 50 fairies. Half as many joined: \(50 \div 2 = 25\). Then 30 flew away:
+
+\(50 + 25 - 30 = 45\).
+
+Final answer: 45"
+2026-12-04T15:44:38+00:00,gpt-5.6-luna,openai,gsm8k_0476,1.074,1.5834,86.38,67,44,usage,12776.2,3012.4,openai,1,en,math_public,medium,numeric,1.0,5,5 books,,"Sarah bought \(300 \div 15 = 20\) books. Dividing them equally among 4 children gives \(20 \div 4 = 5\).
+
+Final answer: 5 books"
+2026-12-04T15:44:39+00:00,gpt-5.6-luna,openai,gsm8k_0501,0.6814,0.9859,141.2,83,43,usage,12776.2,3012.6,openai,1,en,math_public,medium,numeric,1.0,273,273 yards,,"They used \( \frac14+\frac12=\frac34 \) of a skein.
+
+\(\frac34 \times 364 = 273\) yards.
+
+Final answer: 273 yards"
+2026-12-04T15:44:40+00:00,gpt-5.6-luna,openai,gsm8k_0563,0.7573,1.062,114.88,71,35,usage,12776.2,3012.6,openai,1,en,math_public,medium,numeric,1.0,12,$12,,"The sons are 12 and 8 years old, needing 20 candles total. That is 4 packs at $3 each.
+
+Final answer: $12"
+2026-12-04T15:44:41+00:00,gpt-5.6-luna,openai,gsm8k_0864,0.8706,1.2544,151.14,83,58,usage,12776.2,3012.3,openai,1,en,math_public,medium,numeric,1.0,80,80 burritos,,"Burritos given to students: \(50 \times 10 = 500\).  
+Including Mr. George: \(500 + 20 = 520\).  
+Leftover: \(600 - 520 = 80\).
+
+Final answer: 80 burritos"
+2026-12-04T15:44:43+00:00,gpt-5.6-luna,openai,gsm8k_1034,0.8851,1.1677,148.62,57,42,usage,12776.2,3012.3,openai,1,en,math_public,medium,numeric,1.0,66,$66,,"Books: 3 × $16 = $48  
+Pencils: 3 × $6 = $18  
+Total: $48 + $18 = $66
+
+Final answer: $66"
+2026-12-04T15:44:44+00:00,gpt-5.6-luna,openai,gsm8k_1116,0.6401,1.0128,109.99,63,41,usage,12776.2,3012.3,openai,1,en,math_public,medium,numeric,1.0,60,60 students,,"A 20% increase is \(50 \times 0.20 = 10\) students, so \(50 + 10 = 60\).
+
+Final answer: 60 students"
+2026-12-04T15:44:45+00:00,gpt-5.6-luna,openai,gsm8k_1209,0.6979,1.1275,165.27,182,71,usage,12776.2,3012.8,openai,1,en,math_public,medium,numeric,1.0,29,29 liters,,"Low: \(3 \times 1 = 3\) liters  
+Medium: \(3 \times 2 = 6\) liters  
+High: \(5 \times 4 = 20\) liters  
+
+Total: \(3 + 6 + 20 = 29\) liters.
+
+Final answer: 29 liters"
+2026-12-04T15:44:46+00:00,gpt-5.6-luna,openai,gsm8k_1232,0.6573,1.0143,120.43,66,43,usage,5116.2,2028.9,openai,1,en,math_public,medium,numeric,1.0,15,15 pomelos,,"Eve had \(20 \times \frac14 = 5\) pomelos left, so she gave away \(20 - 5 = 15\).
+
+Final answer: 15 pomelos"
+2026-12-04T15:44:47+00:00,gpt-5.6-luna,openai,gsm8k_1309,0.6075,1.1033,104.88,76,52,usage,5116.2,2052.4,openai,1,en,math_public,medium,numeric,0.0,2280,"$2,180",,"Kim: $430 + $320 = $750  
+Maryam: $300 + $400 = $700  
+Total: $430 + $750 + $300 + $700 = $2,180
+
+Final answer: $2,180"
+2026-12-04T15:50:43+00:00,qwen2.5-7b-awq,vllm,tr_fact_01,0.0404,0.125,59.14,69,5,usage,12976.2,3838.2,qwen2.5-7b-awq,1,tr,factual,easy,exact,1.0,"""Ankara""",Ankara,,Final answer: Ankara
+2026-12-04T15:50:44+00:00,qwen2.5-7b-awq,vllm,tr_fact_02,0.0747,0.192,51.15,79,6,usage,12976.2,3839.8,qwen2.5-7b-awq,1,tr,factual,easy,numeric,0.0,100,0,,Final answer: 0
+2026-12-04T15:50:44+00:00,qwen2.5-7b-awq,vllm,tr_fact_03,0.0734,0.4606,46.49,70,18,usage,12976.2,3843.9,qwen2.5-7b-awq,1,tr,factual,easy,exact,0.0,"""Mustafa Kemal Atatürk""",Nutuk adlı eseri Adolf Hitler tarafından yazılmıştır.,,Final answer: Nutuk adlı eseri Adolf Hitler tarafından yazılmıştır.
+2026-12-04T15:50:44+00:00,qwen2.5-7b-awq,vllm,tr_fact_04,0.0795,0.5383,45.78,77,21,usage,12976.2,3844.6,qwen2.5-7b-awq,1,tr,factual,easy,exact,1.0,"""Jüpiter""",Güneş Sistemi'ndeki en büyük gezegen Jupiter'tir.,,Final answer: Güneş Sistemi'ndeki en büyük gezegen Jupiter'tir.
+2026-12-04T15:50:45+00:00,qwen2.5-7b-awq,vllm,tr_fact_05,0.0742,0.6254,45.36,75,25,usage,12976.2,3825.8,qwen2.5-7b-awq,1,tr,factual,medium,keywords_all,1.0,"[""Karadeniz"", ""Marmara""]","İstanbul Boğazı, Marmara Denizi ile Karadeniz'i birbirine bağlar.",,"Final answer: İstanbul Boğazı, Marmara Denizi ile Karadeniz'i birbirine bağlar."
+2026-12-04T15:50:46+00:00,qwen2.5-7b-awq,vllm,tr_fact_06,0.0769,0.2154,50.54,80,7,usage,12976.2,3838.8,qwen2.5-7b-awq,1,tr,factual,easy,exact,1.0,"""fotosentez""",Fotosentez,,Final answer: Fotosentez
+2026-12-04T15:50:46+00:00,qwen2.5-7b-awq,vllm,tr_fact_07,0.0741,0.2583,48.87,69,9,usage,12976.2,3840.1,qwen2.5-7b-awq,1,tr,factual,medium,exact,0.0,"""Ağrı Dağı""",Göksel Dağı,,Final answer: Göksel Dağı
+2026-12-04T15:50:46+00:00,qwen2.5-7b-awq,vllm,tr_fact_08,0.0739,0.6064,45.07,78,24,usage,12976.2,3840.1,qwen2.5-7b-awq,1,tr,factual,easy,exact,1.0,"""Demir""",Fe sembolüperiodyk tabloda demir (Iron) elementi gösterir.,,Final answer: Fe sembolüperiodyk tabloda demir (Iron) elementi gösterir.
+2026-12-04T15:50:47+00:00,qwen2.5-7b-awq,vllm,tr_fact_09,0.0818,0.3825,46.56,75,14,usage,12976.2,3840.3,qwen2.5-7b-awq,1,tr,factual,medium,numeric,1.0,300000,"299,792 km/s",,"Final answer: 299,792 km/s"
+2026-12-04T15:50:47+00:00,qwen2.5-7b-awq,vllm,tr_fact_10,0.0703,0.2784,48.07,70,10,usage,12976.2,3840.2,qwen2.5-7b-awq,1,tr,factual,easy,numeric,1.0,1453,1453年,,Final answer: 1453年
+2026-12-04T15:50:48+00:00,qwen2.5-7b-awq,vllm,tr_fact_11,0.0703,0.532,45.49,70,21,usage,12976.2,3840.2,qwen2.5-7b-awq,1,tr,factual,easy,exact,0.0,"""Victor Hugo""","""Sefiller"" romanının yazarı Orhan Pamuk'tur.",,"Final answer: ""Sefiller"" romanının yazarı Orhan Pamuk'tur."
+2026-12-04T15:50:48+00:00,qwen2.5-7b-awq,vllm,tr_fact_12,0.0746,0.281,48.43,76,10,usage,12976.2,3840.2,qwen2.5-7b-awq,1,tr,factual,easy,numeric,1.0,180,180 derece,,Final answer: 180 derece
+2026-12-04T15:50:49+00:00,qwen2.5-7b-awq,vllm,en_fact_01,0.0508,0.1884,50.88,54,7,usage,12976.2,3840.2,qwen2.5-7b-awq,1,en,factual,easy,exact,1.0,"""Au""",Au,,"Au
+
+Final answer: Au"
+2026-12-04T15:50:49+00:00,qwen2.5-7b-awq,vllm,en_fact_02,0.0526,0.5814,45.39,58,24,usage,12976.2,3840.2,qwen2.5-7b-awq,1,en,factual,easy,exact,1.0,"""Jane Austen""",Jane Austen,,"The novel ""Pride and Prejudice"" was written by Jane Austen.
+
+Final answer: Jane Austen"
+2026-12-04T15:50:49+00:00,qwen2.5-7b-awq,vllm,en_fact_03,0.0502,0.3952,46.37,54,16,usage,12976.2,3840.2,qwen2.5-7b-awq,1,en,factual,easy,exact,1.0,"""Pacific""",Pacific Ocean,,"The largest ocean on Earth is the Pacific Ocean.
+
+Final answer: Pacific Ocean"
+2026-12-04T15:50:50+00:00,qwen2.5-7b-awq,vllm,en_fact_04,0.0515,0.3733,46.61,55,15,usage,12976.2,3840.1,qwen2.5-7b-awq,1,en,factual,easy,numeric,1.0,8,8,,"There are 8 bits in one byte.
+
+Final answer: 8"
+2026-12-04T15:50:50+00:00,qwen2.5-7b-awq,vllm,en_fact_05,0.0525,0.2832,47.67,59,11,usage,12976.2,3840.4,qwen2.5-7b-awq,1,en,factual,easy,keywords_all,1.0,"[""central"", ""processing"", ""unit""]",Central Processing Unit,,"Central Processing Unit
+
+Final answer: Central Processing Unit"
+2026-12-04T15:50:51+00:00,qwen2.5-7b-awq,vllm,en_fact_06,0.0508,0.3505,46.72,55,14,usage,12976.2,3840.3,qwen2.5-7b-awq,1,en,factual,easy,exact,1.0,"""Mars""",Mars,,"Mars is known as the Red Planet.
+
+Final answer: Mars"
+2026-12-04T15:50:51+00:00,qwen2.5-7b-awq,vllm,en_fact_07,0.0531,0.6303,45.05,62,26,usage,12976.2,3840.5,qwen2.5-7b-awq,1,en,factual,medium,exact,1.0,"""O(log n)""",O(log n),,"The time complexity of binary search on a sorted array of n elements is O(log n).
+
+Final answer: O(log n)"
+2026-12-04T15:50:52+00:00,qwen2.5-7b-awq,vllm,en_fact_08,0.0695,0.6492,44.85,66,26,usage,12976.2,3840.4,qwen2.5-7b-awq,1,en,factual,easy,exact,1.0,"""HTTPS""",HTTPS,,"The protocol used to browse websites securely and is shown with a padlock icon in the browser is HTTPS.
+
+Final answer: HTTPS"
+2026-12-04T15:50:52+00:00,qwen2.5-7b-awq,vllm,en_fact_09,0.0505,0.3962,46.28,55,16,usage,12976.2,3840.4,qwen2.5-7b-awq,1,en,factual,easy,exact,1.0,"""Albert Einstein""",Albert Einstein,,"Albert Einstein developed the theory of general relativity.
+
+Final answer: Albert Einstein"
+2026-12-04T15:50:53+00:00,qwen2.5-7b-awq,vllm,en_fact_10,0.0523,0.4914,45.55,57,20,usage,12976.2,3840.4,qwen2.5-7b-awq,1,en,factual,easy,numeric,1.0,12,12,,"The square root of 144 is 12.
+
+Final answer: 12"
+2026-12-04T15:50:53+00:00,qwen2.5-7b-awq,vllm,en_fact_11,0.0521,0.4923,45.44,62,20,usage,12976.2,3840.8,qwen2.5-7b-awq,1,en,factual,easy,exact,1.0,"""stack""",stack,,"A stack follows the Last-In-First-Out (LIFO) principle.
+
+Final answer: stack"
+2026-12-04T15:50:54+00:00,qwen2.5-7b-awq,vllm,en_fact_12,0.0503,0.537,45.2,57,22,usage,12976.2,3840.8,qwen2.5-7b-awq,1,en,factual,easy,numeric,1.0,1969,1969,,"Humans first landed on the Moon in 1969.
+
+Final answer: 1969"
+2026-12-04T15:50:55+00:00,qwen2.5-7b-awq,vllm,tr_math_01,0.0913,0.2786,48.06,98,9,usage,12976.2,3840.7,qwen2.5-7b-awq,1,tr,math,easy,numeric,0.0,86,129 TL,,Final answer: 129 TL
+2026-12-04T15:50:55+00:00,qwen2.5-7b-awq,vllm,tr_math_02,0.0802,0.2687,47.76,83,9,usage,12976.2,3840.7,qwen2.5-7b-awq,1,tr,math,easy,numeric,1.0,280,280 km,,Final answer: 280 km
+2026-12-04T15:50:55+00:00,qwen2.5-7b-awq,vllm,tr_math_03,0.081,0.2441,49.06,85,8,usage,12976.2,3840.7,qwen2.5-7b-awq,1,tr,math,medium,numeric,0.0,156,168,,Final answer: 168
+2026-12-04T15:50:55+00:00,qwen2.5-7b-awq,vllm,tr_math_04,0.0894,0.2539,48.63,97,8,usage,12976.2,3841.2,qwen2.5-7b-awq,1,tr,math,easy,numeric,1.0,46,46 cm,,Final answer: 46 cm
+2026-12-04T15:50:56+00:00,qwen2.5-7b-awq,vllm,tr_math_05,0.0804,0.2222,49.37,91,7,usage,12976.2,3841.1,qwen2.5-7b-awq,1,tr,math,medium,numeric,1.0,27,27,,Final answer: 27
+2026-12-04T15:50:56+00:00,qwen2.5-7b-awq,vllm,tr_math_06,0.0921,0.2336,49.45,107,7,usage,12976.2,3847.3,qwen2.5-7b-awq,1,tr,math,hard,numeric,1.0,2,2 saat,,Final answer: 2 saat
+2026-12-04T15:50:56+00:00,qwen2.5-7b-awq,vllm,en_math_01,0.0761,1.2162,43.85,70,50,usage,12976.2,3834.9,qwen2.5-7b-awq,1,en,math,easy,numeric,1.0,6,$6.00,,"The cost of one apple is $0.40. Therefore, the cost of 15 apples is \(15 \times 0.40 = 6.00\) dollars.
+
+Final answer: $6.00"
+2026-12-04T15:50:58+00:00,qwen2.5-7b-awq,vllm,en_math_02,0.0783,1.4302,43.64,69,59,usage,12976.2,3844.4,qwen2.5-7b-awq,1,en,math,easy,numeric,1.0,680,$680,,"The discount amount is calculated as $800 * 15% = $120.
+
+Subtracting the discount from the original price gives us the sale price: $800 - $120 = $680.
+
+Final answer: $680"
+2026-12-04T15:50:59+00:00,qwen2.5-7b-awq,vllm,en_math_03,0.0772,3.772,42.76,74,158,usage,12976.2,3853.1,qwen2.5-7b-awq,1,en,math,medium,numeric,1.0,21,21 liters,,"To find out how many liters of fuel the car needs for 350 km, we can set up a proportion based on the given fuel consumption rate.
+
+The car uses 6 liters of fuel for 100 km. So, for 350 km, we calculate:
+
+\[
+\frac{6 \text{ liters}}{100 \text{ km}} = \frac{x \text{ liters}}{350 \text{ km}}
+\]
+
+Solving for \(x\):
+
+\[
+x = \frac{6 \text{ liters} \times 350 \text{ km}}{100 \text{ km}} = 21 \text{ liters}
+\]
+
+Final answer: 21 liters"
+2026-12-04T15:51:03+00:00,qwen2.5-7b-awq,vllm,en_math_04,0.0714,3.4484,42.64,65,144,usage,12976.2,3852.4,qwen2.5-7b-awq,1,en,math,medium,numeric,1.0,25,25,,"Let the three consecutive integers be \(x\), \(x+1\), and \(x+2\). The sum of these integers is given by:
+
+\[x + (x+1) + (x+2) = 72\]
+
+Simplifying the left side, we get:
+
+\[3x + 3 = 72\]
+
+Subtract 3 from both sides:
+
+\[3x = 69\]
+
+Divide both sides by 3:
+
+\[x = 23\]
+
+So, the three consecutive integers are 23, 24, and 25. The largest of these integers is 25.
+
+Final answer: 25"
+2026-12-04T15:51:06+00:00,qwen2.5-7b-awq,vllm,en_math_05,0.0725,2.3224,42.67,72,96,usage,12976.2,3851.8,qwen2.5-7b-awq,1,en,math,medium,numeric,1.0,180000,"180,000",,"There are 60 minutes in an hour, so 2.5 hours is equivalent to \(2.5 \times 60 = 150\) minutes.
+
+The server handles 1,200 requests per minute, so in 150 minutes, it would handle \(1,200 \times 150 = 180,000\) requests.
+
+Final answer: 180,000"
+2026-12-04T15:51:09+00:00,qwen2.5-7b-awq,vllm,en_math_06,0.0723,2.4758,42.44,68,102,usage,12976.2,3853.1,qwen2.5-7b-awq,1,en,math,medium,numeric,1.0,7.5,7.5,,"To find out how many eggs are needed for 10 servings, we can set up a proportion based on the given information.
+
+For 4 servings, 3 eggs are needed.
+So, for 1 serving, \(\frac{3}{4}\) eggs are needed.
+
+For 10 servings, \(10 \times \frac{3}{4} = \frac{30}{4} = 7.5\) eggs are needed.
+
+Final answer: 7.5"
+2026-12-04T15:51:11+00:00,qwen2.5-7b-awq,vllm,en_reason_01,0.0838,3.5295,42.08,83,145,usage,12976.2,3853.5,qwen2.5-7b-awq,1,en,reasoning,hard,numeric,1.0,5,5,,"Let's denote the cost of the ball as \( x \) dollars. Then, the cost of the bat would be \( x + 1.00 \) dollars. According to the problem, the total cost is $1.10.
+
+So, we have:
+\[ x + (x + 1.00) = 1.10 \]
+
+Simplifying this equation:
+\[ 2x + 1.00 = 1.10 \]
+\[ 2x = 0.10 \]
+\[ x = 0.05 \]
+
+Therefore, the ball costs $0.05, which is 5 cents.
+
+Final answer: 5"
+2026-12-04T15:51:15+00:00,qwen2.5-7b-awq,vllm,en_reason_02,0.0762,1.1822,42.49,80,47,usage,12976.2,3853.4,qwen2.5-7b-awq,1,en,reasoning,hard,numeric,1.0,5,5 minutes,,"Each machine takes 5 minutes to make one widget. Therefore, 100 machines would make 100 widgets in the same amount of time because each machine is making one widget independently.
+
+Final answer: 5 minutes"
+2026-12-04T15:51:16+00:00,qwen2.5-7b-awq,vllm,tr_reason_01,0.0838,0.2048,49.61,87,6,usage,12976.2,3853.4,qwen2.5-7b-awq,1,tr,reasoning,medium,exact,1.0,"""Deniz""",Deniz,,Final answer: Deniz
+2026-12-04T15:51:16+00:00,qwen2.5-7b-awq,vllm,tr_reason_02,0.0818,0.2053,48.58,82,6,usage,12976.2,3852.4,qwen2.5-7b-awq,1,tr,reasoning,medium,numeric,0.0,9,8,,Final answer: 8
+2026-12-04T15:51:17+00:00,qwen2.5-7b-awq,vllm,en_reason_03,0.0711,0.5791,43.3,65,22,usage,12976.2,3852.4,qwen2.5-7b-awq,1,en,reasoning,medium,exact,0.0,"""Saturday""",Monday,,"Starting from Wednesday, 10 days from today will land on the following Monday.
+
+Final answer: Monday"
+2026-12-04T15:51:17+00:00,qwen2.5-7b-awq,vllm,tr_reason_03,0.0763,0.2452,47.37,75,8,usage,12976.2,3852.4,qwen2.5-7b-awq,1,tr,reasoning,medium,exact,0.0,"""Salı""",Perşembe,,Final answer: Perşembe
+2026-12-04T15:51:18+00:00,qwen2.5-7b-awq,vllm,en_reason_04,0.0714,0.9903,42.44,69,39,usage,12976.2,3852.5,qwen2.5-7b-awq,1,en,reasoning,hard,numeric,1.0,1,1,,"Sally has 3 brothers, and each of her brothers has 2 sisters. Since Sally is one of the sisters, the other sister must be Sally herself.
+
+Final answer: 1"
+2026-12-04T15:51:19+00:00,qwen2.5-7b-awq,vllm,tr_reason_04,0.0925,0.2631,46.89,97,8,usage,12976.2,3852.5,qwen2.5-7b-awq,1,tr,reasoning,hard,numeric,0.0,37.5,30%,,Final answer: 30%
+2026-12-04T15:51:19+00:00,qwen2.5-7b-awq,vllm,en_format_01,0.0535,0.2693,46.35,53,10,usage,12976.2,3852.4,qwen2.5-7b-awq,1,en,format,medium,json_set,1.0,"[""red"", ""green"", ""blue""]","[""red"", ""green"", ""blue""]",,"[""red"", ""green"", ""blue""]"
+2026-12-04T15:51:19+00:00,qwen2.5-7b-awq,vllm,tr_format_01,0.0697,0.1193,60.51,56,3,usage,12976.2,3852.4,qwen2.5-7b-awq,1,tr,format,medium,regex,1.0,"""EVET""",EVET,,EVET
+2026-12-04T15:51:19+00:00,qwen2.5-7b-awq,vllm,en_format_02,0.049,0.0712,90.42,46,2,usage,12976.2,3852.4,qwen2.5-7b-awq,1,en,format,medium,regex,1.0,"""HOT""",HOT,, HOT
+2026-12-04T15:51:19+00:00,qwen2.5-7b-awq,vllm,tr_format_02,0.0538,0.2227,47.36,59,8,usage,12976.2,3852.4,qwen2.5-7b-awq,1,tr,format,medium,keywords_all,1.0,"[""cat"", ""on"", ""table""]","""The cat is on the table.""",,"""The cat is on the table."""
+2026-12-04T15:51:20+00:00,qwen2.5-7b-awq,vllm,en_format_03,0.0508,0.4621,43.76,55,18,usage,12976.2,3852.4,qwen2.5-7b-awq,1,en,format,medium,json_fields,1.0,"{""city"": ""tokyo"", ""country"": ""japan""}","{
+  ""city"": ""Tokyo"",
+  ""country"": ""Japan""
+}",,"{
+  ""city"": ""Tokyo"",
+  ""country"": ""Japan""
+}"
+2026-12-04T15:51:20+00:00,qwen2.5-7b-awq,vllm,tr_format_03,0.0516,0.2701,45.77,58,10,usage,12976.2,3852.3,qwen2.5-7b-awq,1,tr,format,medium,regex,1.0,"""1, 2, 3, 4, 5""","1,2,3,4,5",,"1,2,3,4,5"
+2026-12-04T15:51:21+00:00,qwen2.5-7b-awq,vllm,en_long_01,0.0541,2.7205,41.63,53,111,usage,12976.2,3842.5,qwen2.5-7b-awq,1,en,long,n/a,none,,null,"Quantization is a technique used to reduce the precision of weights in large language models, typically from 32-bit floating point to 8-bit integers or even lower precision formats. This process signi",,"Quantization is a technique used to reduce the precision of weights in large language models, typically from 32-bit floating point to 8-bit integers or even lower precision formats. This process significantly reduces the memory footprint and computational requirements of these models without drastically compromising their performance. By decreasing the number of bits needed to represent each weight, quantization effectively compresses the model's parameters, making it more efficient to store and run on devices with limited resources. This is particularly beneficial for deploying models on edge devices or in scenarios where bandwidth is a constraint."
+2026-12-04T15:51:23+00:00,qwen2.5-7b-awq,vllm,en_long_02,0.0527,3.3988,41.24,62,138,usage,12976.2,3841.0,qwen2.5-7b-awq,1,en,long,n/a,none,,null,"Running a language model on your own server offers several advantages. Firstly, it provides full control over the data and privacy, which is crucial for organizations handling sensitive information. A",,"Running a language model on your own server offers several advantages. Firstly, it provides full control over the data and privacy, which is crucial for organizations handling sensitive information. Additionally, you can tailor the model to specific needs without being constrained by public API limitations. However, this approach also comes with significant challenges. Setting up and maintaining your own infrastructure requires substantial technical expertise and resources, including servers, storage, and network bandwidth. Moreover, scaling the model to handle increased load or new data can be complex and may require additional investment in hardware or software. Despite these challenges, for those with the necessary resources and expertise, running a language model on a private server can offer unparalleled flexibility and security."
+2026-12-04T15:51:27+00:00,qwen2.5-7b-awq,vllm,tr_long_01,0.0765,11.2129,40.41,73,450,usage,12976.2,3859.0,qwen2.5-7b-awq,1,tr,long,n/a,none,,null,"Bir üniversitenin bilgi İşlem birimi (Bİ) tarafından sunulan sistemlerde bir dil modeli çalıştırma kararı, çeşitli avantajlara sahiptir. Öncelikle, bu model, akademik araştırmalar ve eğitim amaçları i",,"Bir üniversitenin bilgi İşlem birimi (Bİ) tarafından sunulan sistemlerde bir dil modeli çalıştırma kararı, çeşitli avantajlara sahiptir. Öncelikle, bu model, akademik araştırmalar ve eğitim amaçları için daha hassas ve etkili bir iletişim aracı sağlar. Örneğin, dil modeli, farklı dil ve kültürlere olan erişim sağlayarak uluslararası bir ortamda daha iyi iletişim kurmayı kolaylaştırabilir.
+
+Daha fazla teknik açıdan, dil modeli, Bİ'nin sistemlerinin daha doğru ve daha anlamlı yanıt verebilmesine yardımcı olur. Örneğin, bir kurs notları veya akademik makaleler için yanıtlar üretirken, dil modeli daha doğrusal ve akıcı yanıtlar sağlayabilir. Bu, kullanıcıların daha iyi ve daha net bilgi edinmesini sağlar.
+
+Ayrıca, bu tür sistemler, akademik ortamın belirli ihtiyaçlarını karşılamak için özelleştirilebilir. Örneğin, belirli bir dildeki akademik terminolojiye veya konu alanına uyum sağlamak için dil modeli özelleştirilebilir. Bu, akademik ortamın gereksinimlerini daha iyi karşılamayı sağlar.
+
+Son olarak, bu tür sistemler, bilgi işleme ve akademik araştırma alanlarında yeni teknolojik gelişmeleri hızlandıracaktır. Dil modeli gibi teknolojiler, bilgisayar destekli öğrenme ve öğretme yöntemlerini geliştirecektir ve akademik ortamı daha etkili ve etkileyici hale getirecektir. Bu nedenle, bir üniversitenin Bİ'nin sunucusunda bir dil modeli çalıştırmaya karar vermesi, teknolojik avantajlar ve akademik yenilikleri hızlandırma potansiyeline sahiptir."
+2026-12-04T15:51:38+00:00,qwen2.5-7b-awq,vllm,tr_long_02,0.0796,7.8436,40.44,70,314,usage,12976.2,3860.0,qwen2.5-7b-awq,1,tr,long,n/a,none,,null,"Yapay zekâ modellerinde, gecikme (latency) ve verim (throughput) kavramları, sistemlerin performansını etkileyen önemli faktörlerdir.
+
+Gecikme, bir modelin bir veri kümesine sahip olduğunda ve bu veri",,"Yapay zekâ modellerinde, gecikme (latency) ve verim (throughput) kavramları, sistemlerin performansını etkileyen önemli faktörlerdir.
+
+Gecikme, bir modelin bir veri kümesine sahip olduğunda ve bu veriyi işlemedikçe süren süradır. Örneğin, bir web sitesindeki bir öneri sistemi için, kullanıcıya önerileri gönderebilmek için gereken süreyi ifade eder. Yüksek gecikme, kullanıcılara daha zorlu bir deneyim verebilir.
+
+Öte yandan, verim, belirli bir sürede işleme yapılabilen veri miktarını ifade eder. Bir modelin her saniye ne kadar veriyi işleme kapasitesini gösterir. Yüksek verim, daha fazla veriyi daha hızlı işlemeyi sağlar ve genellikle daha fazla maliyet gerektirir.
+
+Bu iki faktör arasında bir denge bulunmalıdır: düşük gecikme ve yüksek verim, hızlı ve etkili işlemler için idealdir. Ancak, bu durum genellikle yüksek maliyetlere neden olur. Bu yüzden, çoğu sistem bu faktörleri optimize etmeye çalışır, ancak bununla birlikte her durumda bu iki faktör arasında bir trade-off vardır."
+2026-12-04T15:51:46+00:00,qwen2.5-7b-awq,vllm,gsm8k_0051,0.0861,2.6099,40.81,95,103,usage,12976.2,3848.4,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,5,5 hours,,"First, we need to determine the distance Tom travels from 1 to 4 PM. Since he travels for 3 hours at 10 miles per hour, the distance is \(3 \times 10 = 30\) miles.
+
+Next, we calculate the time it takes for Tom to travel back at 6 miles per hour. The time required is the distance divided by the speed, which is \(30 \div 6 = 5\) hours.
+
+Final answer: 5 hours"
+2026-12-04T15:51:49+00:00,qwen2.5-7b-awq,vllm,gsm8k_0054,0.1033,2.5359,40.7,128,99,usage,12976.2,3861.4,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,40,40,,"The Doubtfire sisters have 7 kittens from the shelter. Their mother's two house cats have also produced kittens. Patchy has three times the number of adopted kittens, which means Patchy has \(3 \times 7 = 21\) kittens. Trixie has 12 kittens.
+
+Adding the adopted kittens to the kittens born to the house cats gives \(7 + 21 + 12 = 40\) kittens.
+
+Final answer: 40"
+2026-12-04T15:51:51+00:00,qwen2.5-7b-awq,vllm,gsm8k_0061,0.0927,2.5234,40.73,108,99,usage,12976.2,3861.4,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,1430,$1430,,"First, Janet pays $500 for the material and $800 for construction, which totals $1300. Then, she pays 10% of this amount to get it insured, which is $1300 * 10% = $130. Adding this to the initial cost, the total amount paid is $1300 + $130 = $1430.
+
+Final answer: $1430"
+2026-12-04T15:51:54+00:00,qwen2.5-7b-awq,vllm,gsm8k_0065,0.0872,2.3202,40.75,93,91,usage,12976.2,3861.3,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,36,36,,"Jim spends 2 hours watching TV each time and reads for 1 hour (half as long as watching TV) each time. This totals 3 hours per session. He does this 3 times a week, so he spends \(3 \times 3 = 9\) hours per week on TV and reading.
+
+Over 4 weeks, he spends \(9 \times 4 = 36\) hours.
+
+Final answer: 36"
+2026-12-04T15:51:56+00:00,qwen2.5-7b-awq,vllm,gsm8k_0178,0.0848,2.2654,40.82,88,89,usage,12976.2,3861.2,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,122,122,,"Monic has 4 fewer crabs than Bo, so she has \(40 - 4 = 36\) crabs. Rani has ten more crabs than Monic, so she has \(36 + 10 = 46\) crabs. Together, they have \(40 + 36 + 46 = 122\) crabs.
+
+Final answer: 122"
+2026-12-04T15:51:58+00:00,qwen2.5-7b-awq,vllm,gsm8k_0191,0.0844,1.7676,40.99,83,69,usage,12976.2,3861.1,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,5,5 pounds per day.,,"First, calculate the total weekly requirement for the flock:
+
+10 ducks * 3.5 pounds/duck = 35 pounds per week.
+
+Then, convert this weekly amount into a daily amount:
+
+35 pounds per week / 7 days per week = 5 pounds per day.
+
+Final answer: 5 pounds per day."
+2026-12-04T15:52:00+00:00,qwen2.5-7b-awq,vllm,gsm8k_0209,0.0839,4.5467,40.56,83,181,usage,12976.2,3846.3,qwen2.5-7b-awq,1,en,math_public,medium,numeric,0.0,145,$390,,"Let's denote the cost of one dozen cups as \( C \).
+
+Given that twenty dozen cups cost $1200 less than half a dozen plates, we can set up the following equation based on the information provided:
+
+\[ 20C = \frac{3}{2} \times 6000 - 1200 \]
+
+Simplifying the right side of the equation:
+
+\[ 20C = 9000 - 1200 \]
+\[ 20C = 7800 \]
+
+To find the cost of one dozen cups (\( C \)):
+
+\[ C = \frac{7800}{20} \]
+\[ C = 390 \]
+
+Therefore, the total cost of buying each cup (one dozen) is $390.
+
+Final answer: $390"
+2026-12-04T15:52:05+00:00,qwen2.5-7b-awq,vllm,gsm8k_0228,0.0953,4.7352,40.52,101,188,usage,12976.2,3846.7,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,1,1,,"First, calculate the rate at which Kalinda's mom can place puzzle pieces:
+- Kalinda places 4 pieces per minute.
+- Her mom places \( \frac{1}{2} \times 4 = 2 \) pieces per minute.
+
+Next, find their combined rate of placing pieces:
+- Combined rate = Kalinda's rate + Mom's rate = \( 4 + 2 = 6 \) pieces per minute.
+
+Now, determine the total number of pieces in the puzzle:
+- Total pieces = 360.
+
+Calculate the time required to complete the puzzle:
+- Time (in minutes) = Total pieces / Combined rate = \( \frac{360}{6} = 60 \) minutes.
+
+Convert the time from minutes to hours:
+- Time (in hours) = \( \frac{60}{60} = 1 \) hour.
+
+Final answer: 1"
+2026-12-04T15:52:10+00:00,qwen2.5-7b-awq,vllm,gsm8k_0285,0.0766,1.1607,41.51,72,45,usage,12976.2,3847.1,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,21,21,,"Ann's brother is currently 18 years old (since he is twice her age, and she is 9). In 3 years, he will be 21 years old.
+
+Final answer: 21"
+2026-12-04T15:52:11+00:00,qwen2.5-7b-awq,vllm,gsm8k_0447,0.0874,1.9876,41.05,95,78,usage,12976.2,3848.0,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,5,Joey is winning by 5 points.,,"After Joey's turn, he has \(214 + 26 = 240\) points. After Marcy's turn, she has \(225 + 10 = 235\) points. Now, Joey has 240 points and Marcy has 235 points.
+
+Final answer: Joey is winning by 5 points."
+2026-12-04T15:52:13+00:00,qwen2.5-7b-awq,vllm,gsm8k_0457,0.1008,3.0959,40.73,123,122,usage,12976.2,3869.6,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,45,45,,"Initially, Katelyn saw 50 fairies. After twenty minutes, another 25 fairies (half of 50) joined them from the east. So, the total number of fairies became:
+
+50 (initial fairies) + 25 (new fairies) = 75 fairies
+
+Ten minutes later, 30 fairies flew away. Therefore, the number of fairies remaining is:
+
+75 (current fairies) - 30 (fairies that flew away) = 45 fairies
+
+Final answer: 45"
+2026-12-04T15:52:16+00:00,qwen2.5-7b-awq,vllm,gsm8k_0476,0.1292,2.7073,41.5,93,107,usage,12976.2,3873.7,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,5,5,,"First, we need to find out how many books Sarah bought. We do this by dividing the total amount spent by the price per book:
+
+\[ \frac{300}{15} = 20 \]
+
+So, Sarah bought 20 books in total.
+
+Next, we divide the total number of books by the number of kids to find out how many books each child gets:
+
+\[ \frac{20}{4} = 5 \]
+
+Each child gets 5 books.
+
+Final answer: 5"
+2026-12-04T15:52:19+00:00,qwen2.5-7b-awq,vllm,gsm8k_0501,0.0949,2.7589,40.92,108,109,usage,12976.2,3858.2,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,273,273,,"Mariah used \(\frac{1}{4}\) of a skein, which is \(364 \times \frac{1}{4} = 91\) yards.
+
+Her grandma used \(\frac{1}{2}\) of a skein, which is \(364 \times \frac{1}{2} = 182\) yards.
+
+Together, they used \(91 + 182 = 273\) yards of yarn.
+
+Final answer: 273"
+2026-12-04T15:52:22+00:00,qwen2.5-7b-awq,vllm,gsm8k_0563,0.0867,3.5792,40.95,95,143,usage,12976.2,3858.1,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,12,$12,,"The 4-year-old son is 8 years old (since he is 4 years younger than his brother who is 12). Therefore, James needs to buy 12 candles for the older son and 8 candles for the younger son, totaling 20 candles.
+
+A pack of 5 candles costs $3. To find out how many packs James needs, we divide the total number of candles by 5:
+
+\[ \frac{20}{5} = 4 \]
+
+So, James needs 4 packs of candles. Since each pack costs $3, the total cost is:
+
+\[ 4 \times 3 = 12 \]
+
+Final answer: $12"
+2026-12-04T15:52:25+00:00,qwen2.5-7b-awq,vllm,gsm8k_0864,0.0952,2.8211,41.09,110,112,usage,12976.2,3868.3,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,80,80,,"Each student received 10 burritos, so for 50 students, the total is \(50 \times 10 = 500\) burritos. Mr. George ate an additional 20 burritos, making the total consumed \(500 + 20 = 520\) burritos.
+
+Since Mr. George ordered 600 burritos in total, the number of leftover burritos is \(600 - 520 = 80\).
+
+Final answer: 80"
+2026-12-04T15:52:28+00:00,qwen2.5-7b-awq,vllm,gsm8k_1034,0.0866,1.5793,41.54,83,62,usage,12976.2,3870.9,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,66,66,,"Ted spends \(3 \times 16 = 48\) dollars on books and \(3 \times 6 = 18\) dollars on pencils. 
+
+So, he spends a total of \(48 + 18 = 66\) dollars.
+
+Final answer: 66"
+2026-12-04T15:52:30+00:00,qwen2.5-7b-awq,vllm,gsm8k_1116,0.0846,2.149,41.17,88,85,usage,12976.2,3870.9,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,60,60,,"This year, there was a 20% increase in the number of students enrolled in the calligraphy class.
+
+First, calculate 20% of 50:
+\[ 50 \times 0.20 = 10 \]
+
+Then, add this increase to the original number of students:
+\[ 50 + 10 = 60 \]
+
+Final answer: 60"
+2026-12-04T15:52:32+00:00,qwen2.5-7b-awq,vllm,gsm8k_1209,0.1805,3.8985,40.88,208,152,usage,12976.2,3870.8,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,29,29,,"The low setting removes 1 liter per day. For 3 days, it removes \(3 \times 1 = 3\) liters.
+
+The medium setting removes twice as much as the low setting, which is \(2 \times 1 = 2\) liters per day. For 3 days, it removes \(3 \times 2 = 6\) liters.
+
+The high setting removes twice as much as the medium setting, which is \(2 \times 2 = 4\) liters per day. For 5 days, it removes \(5 \times 4 = 20\) liters.
+
+Adding these amounts together: \(3 + 6 + 20 = 29\) liters.
+
+Final answer: 29"
+2026-12-04T15:52:36+00:00,qwen2.5-7b-awq,vllm,gsm8k_1232,0.0858,2.2393,41.33,94,89,usage,12976.2,3870.6,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,15,15,,"Eve originally had 20 pomelos. After giving some away, she is left with \( \frac{1}{4} \) of 20, which is 5 pomelos.
+
+To find out how many pomelos Eve gave away, we subtract the pomelos she has left from the original amount:
+
+\[ 20 - 5 = 15 \]
+
+Final answer: 15"
+2026-12-04T15:52:38+00:00,qwen2.5-7b-awq,vllm,gsm8k_1309,0.0939,3.1589,41.11,107,126,usage,12976.2,3860.5,qwen2.5-7b-awq,1,en,math_public,medium,numeric,0.0,2280,2180,,"Kim raises $320 more than Alexandra, so Kim raises $750 (since $430 + $320 = $750).  
+Maryam raises $400 more than Sarah, so Maryam raises $700 (since $300 + $400 = $700).
+
+Adding up all their contributions:
+$750 (Kim) + $430 (Alexandra) + $700 (Maryam) + $300 (Sarah) = $2180.
+
+Final answer: 2180"
