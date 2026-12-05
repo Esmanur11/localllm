@@ -59,3 +59,9 @@ def test_schema():
             assert key in it, (it["id"], key)
         assert it["lang"] in {"tr", "en"}
     assert 50 <= len(ITEMS) <= 100
+
+
+def test_corrected_gsm8k_reference():
+    item = ITEMS["gsm8k_1309"]
+    assert item["reference_answer"] == 2180
+    assert score("Final answer: $2,180", item) == 1.0

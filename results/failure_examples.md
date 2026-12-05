@@ -112,19 +112,6 @@ Since twenty dozen cups equal \(24 \times 20 = 480\) cups, the cost per cup is:
 Final answer: $10
 ```
 
-## qwen2.5-7b-q8_0 – gsm8k_1309 (math_public, medium, en)
-- Reference: 2280
-- Extracted: 2180
-- Full response:
-
-```
-Alexandra raises $430. Kim raises $320 more than Alexandra, so Kim raises $430 + $320 = $750. Maryam raises $400 more than Sarah, who raises $300, so Maryam raises $300 + $400 = $700. 
-
-Adding these amounts together, the total raised is $430 + $750 + $300 + $700 = $2180.
-
-Final answer: 2180
-```
-
 ## qwen2.5-7b-q4_k_m – tr_fact_05 (factual, medium, tr)
 - Reference: ["Karadeniz", "Marmara"]
 - Extracted: İstanbul Boğazı Akdeniz'e ve Marmara Denizi'ni birbirine bağlar.
@@ -268,22 +255,6 @@ Therefore, James spends 5 packs * $3/pack = $15 on candles.
 Final answer: $15
 ```
 
-## qwen2.5-7b-q4_k_m – gsm8k_1309 (math_public, medium, en)
-- Reference: 2280
-- Extracted: 2180
-- Full response:
-
-```
-Alexandra raises $430.
-Kim raises $430 + $320 = $750.
-Maryam raises $300 + $400 = $700.
-Sarah raises $300.
-
-The total amount raised is $430 + $750 + $700 + $300 = $2180.
-
-Final answer: 2180
-```
-
 ## qwen2.5-7b-awq – tr_fact_02 (factual, easy, tr)
 - Reference: 100
 - Extracted: 0
@@ -401,19 +372,4 @@ To find the cost of one dozen cups (\( C \)):
 Therefore, the total cost of buying each cup (one dozen) is $390.
 
 Final answer: $390
-```
-
-## qwen2.5-7b-awq – gsm8k_1309 (math_public, medium, en)
-- Reference: 2280
-- Extracted: 2180
-- Full response:
-
-```
-Kim raises $320 more than Alexandra, so Kim raises $750 (since $430 + $320 = $750).  
-Maryam raises $400 more than Sarah, so Maryam raises $700 (since $300 + $400 = $700).
-
-Adding up all their contributions:
-$750 (Kim) + $430 (Alexandra) + $700 (Maryam) + $300 (Sarah) = $2180.
-
-Final answer: 2180
 ```

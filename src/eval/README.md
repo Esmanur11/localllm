@@ -6,6 +6,7 @@
 | `add_gsm8k_subset.py` | Adds the GSM8K subset (fixed seed 42) from the official GSM8K repo. Already run; re-running gives the same 20 questions |
 | `scoring.py` | Automatic quality scoring against `reference_answer` |
 | `run_benchmark.py` | Sends every question to every model through `generate()`, scores it, writes `results/benchmark_results.csv` |
+| `rescore.py` | Re-scores the stored answers after a reference answer is corrected (no model is run again) |
 | `summarize.py` | Builds `results/benchmark_summary.{csv,md}` and `results/failure_examples.md` |
 
 ## Test set
@@ -20,7 +21,7 @@ One JSON object per line:
 | reasoning | 8 (4 TR, 4 EN) | exact / numeric | Hard "trick" questions |
 | format | 6 (3 TR, 3 EN) | regex / json_set / json_fields | Instruction following (exact output format) |
 | long | 4 (2 TR, 2 EN) | not scored | ~150-word answers, used only for tokens/s |
-| math_public | 20 (EN) | numeric | GSM8K test split (Cobbe et al., 2021, arXiv:2110.14168, MIT licence) |
+| math_public | 20 (EN) | numeric | GSM8K test split (Cobbe et al., 2021, arXiv:2110.14168, MIT licence); the wrong official reference of line 1309 (2280) is corrected to 2180 |
 
 No personal or confidential data.
 

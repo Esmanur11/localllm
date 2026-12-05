@@ -157,12 +157,13 @@ Every number in this section comes from our own runs on a Google Colab T4 (16 GB
 
 | Model | Accuracy | TR | EN | TTFT (median) | Latency (median) | Tokens/s (median) | Cost per 1,000 queries |
 |---|---|---|---|---|---|---|---|
-| GGUF Q8_0 (reference) | 82.9 % | 64.0 % | 93.3 % | 0.08 s | 0.84 s | 30.4 | $0.350 |
-| GGUF Q4_K_M | 78.6 % | 56.0 % | 91.1 % | 0.07 s | 0.74 s | 34.0 | $0.280 |
-| AWQ INT4 | 82.9 % | 64.0 % | 93.3 % | 0.08 s | 0.56 s | 45.1 | $0.241 |
-| OpenAI `gpt-5.6-luna` | 97.1 % | 100.0 % | 95.6 % | 0.76 s | 1.01 s | 131.9 | $0.062 |
+| GGUF Q8_0 (reference) | 84.3 % | 64.0 % | 95.6 % | 0.08 s | 0.84 s | 30.4 | $0.350 |
+| GGUF Q4_K_M | 80.0 % | 56.0 % | 93.3 % | 0.07 s | 0.74 s | 34.0 | $0.280 |
+| AWQ INT4 | 84.3 % | 64.0 % | 95.6 % | 0.08 s | 0.56 s | 45.1 | $0.241 |
+| OpenAI `gpt-5.6-luna` | 98.6 % | 100.0 % | 97.8 % | 0.76 s | 1.01 s | 131.9 | $0.062 |
 
 - **Accuracy:** share of the 70 scored questions answered correctly (automatic scoring against the reference answer, [`src/eval/scoring.py`](src/eval/scoring.py)). The 4 long-answer prompts are not scored.
+- **Corrected reference:** the official GSM8K answer to test line 1309 is wrong (its solution adds 400 instead of 300; correct: 2180). All four models answered 2180. We corrected the reference in `src/eval/test_set.jsonl` and re-scored the stored answers with `python -m src.eval.rescore`; no timing changed.
 - **Latency:** short-answer questions only. **Tokens/s** = output tokens ÷ (total time − TTFT).
 - **Cost:** mean cost per query × 1,000. OpenAI: tokens × `gpt-5.6-luna` prices. Self-hosted: $0.5619636 per hour (Colab Enterprise T4 + 2 vCPU + 13 GiB, us-central1) × request time. Requests were sent one at a time, so the GPU was not shared between requests.
 - Qwen and OpenAI use different tokenizers, so their token counts are not directly comparable.

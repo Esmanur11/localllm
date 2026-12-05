@@ -51,10 +51,10 @@ the server's usage report when available, otherwise from the number of streamed 
 
 | Model | Accuracy | TR | EN | Hard | Format | TTFT median (s) | TTFT p95 (s) | Latency median (s) | Latency p95 (s) | Tokens/s (median) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GGUF Q8_0 (reference) | 82.9 % | 64.0 % | 93.3 % | 80.0 % | 83.3 % | 0.08 | 0.11 | 0.84 | 5.34 | 30.4 |
-| GGUF Q4_K_M | 78.6 % | 56.0 % | 91.1 % | 80.0 % | 66.7 % | 0.07 | 0.11 | 0.74 | 4.58 | 34.0 |
-| AWQ INT4 | 82.9 % | 64.0 % | 93.3 % | 80.0 % | 100.0 % | 0.08 | 0.10 | 0.56 | 3.69 | 45.1 |
-| OpenAI `gpt-5.6-luna` | 97.1 % | 100.0 % | 95.6 % | 100.0 % | 100.0 % | 0.76 | 1.32 | 1.01 | 1.58 | 131.9 |
+| GGUF Q8_0 (reference) | 84.3 % | 64.0 % | 95.6 % | 80.0 % | 83.3 % | 0.08 | 0.11 | 0.84 | 5.34 | 30.4 |
+| GGUF Q4_K_M | 80.0 % | 56.0 % | 93.3 % | 80.0 % | 66.7 % | 0.07 | 0.11 | 0.74 | 4.58 | 34.0 |
+| AWQ INT4 | 84.3 % | 64.0 % | 95.6 % | 80.0 % | 100.0 % | 0.08 | 0.10 | 0.56 | 3.69 | 45.1 |
+| OpenAI `gpt-5.6-luna` | 98.6 % | 100.0 % | 97.8 % | 100.0 % | 100.0 % | 0.76 | 1.32 | 1.01 | 1.58 | 131.9 |
 
 *Table 5.2 – Model size (`results/variant_measurements.csv`, `results/vllm_awq_log.txt`)*
 
@@ -66,9 +66,9 @@ the server's usage report when available, otherwise from the number of streamed 
 
 The Ollama and vLLM memory values measure different things and are not directly comparable.
 
-**Quality.** AWQ INT4 reaches the same overall accuracy as the Q8_0 reference (82.9 %), while Q4_K_M is 4.3 percentage
-points lower (78.6 %). The commercial API answers 97.1 % of the questions correctly. All three self-hosted variants are
-much weaker in Turkish than in English (56.0–64.0 % vs. 91.1–93.3 %), while the commercial API scores 100.0 % in Turkish.
+**Quality.** AWQ INT4 reaches the same overall accuracy as the Q8_0 reference (84.3 %), while Q4_K_M is 4.3 percentage
+points lower (80.0 %). The commercial API answers 98.6 % of the questions correctly. All three self-hosted variants are
+much weaker in Turkish than in English (56.0–64.0 % vs. 93.3–95.6 %), while the commercial API scores 100.0 % in Turkish.
 On the exact-format tasks AWQ and the API answer all 6 correctly, Q8_0 5 and Q4_K_M 4.
 
 **Speed.** The self-hosted variants start answering about ten times faster than the API (median TTFT 0.07–0.08 s vs.
@@ -77,6 +77,11 @@ generates faster (131.9 tokens/s). Among the self-hosted variants AWQ INT4 on vL
 median latency 0.56 s), followed by Q4_K_M (34.0) and Q8_0 (30.4).
 
 **Size.** Q4_K_M needs about 42 % less disk space and 40 % less GPU memory on Ollama than Q8_0.
+
+**Corrected GSM8K reference.** All four models answered 2180 to GSM8K test line 1309. The official solution adds Maryam's
+$400 difference instead of Sarah's $300, so its reference (2280) is wrong; 2180 is correct (750 + 430 + 700 + 300).
+We corrected the reference in `src/eval/test_set.jsonl` (and in `add_gsm8k_subset.py`, so it is reproducible) and
+re-scored the stored answers with `src/eval/rescore.py`; no model was run again and no timing changed.
 
 **Difficult case.** *"Bir kalem 12 TL, bir defter 25 TL'dir. Ali 3 kalem ve 2 defter alırsa toplam kaç TL öder?"*
 (reference: 86 TL = 3 × 12 + 2 × 25). The commercial API answered 86 TL. Q8_0 and Q4_K_M both answered 101 TL and

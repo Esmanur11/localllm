@@ -19,7 +19,7 @@ runs on one Colab T4; prices are listed with their source and date in Section 6.
 
 | Gain | AWQ INT4 vs. Q8_0 | Q4_K_M vs. Q8_0 | How it is calculated |
 |---|---|---|---|
-| Accuracy | ±0 points (82.9 % vs. 82.9 %) | −4.3 points (78.6 % vs. 82.9 %) | difference of accuracy on 70 scored questions |
+| Accuracy | ±0 points (84.3 % vs. 84.3 %) | −4.3 points (80.0 % vs. 84.3 %) | difference of accuracy on 70 scored questions |
 | Generation speed | +48 % (45.1 vs. 30.4 tokens/s) | +12 % (34.0 vs. 30.4 tokens/s) | ratio of median tokens/s − 1 |
 | Median latency | −34 % (0.56 s vs. 0.84 s) | −12 % (0.74 s vs. 0.84 s) | ratio of median latency − 1 |
 | Cost per query | −31 % ($0.000241 vs. $0.000350) | −20 % ($0.000280 vs. $0.000350) | ratio of mean cost per query − 1 |
@@ -50,7 +50,7 @@ averaged per model:
 ### 6.3 Self-hosted vs. commercial API
 
 - **Quality:** the commercial API is 14.3 percentage points more accurate than the best self-hosted variant
-  (97.1 % vs. 82.9 %), and the gap is largest in Turkish (100.0 % vs. 64.0 %).
+  (98.6 % vs. 84.3 %), and the gap is largest in Turkish (100.0 % vs. 64.0 %).
 - **Cost:** in our setup the best self-hosted variant (AWQ INT4) costs about 3.9 times more per query than the API
   ($0.000241 vs. $0.000062).
 - **Responsiveness:** the self-hosted variants show the first token about ten times sooner (median TTFT 0.08 s vs. 0.76 s).

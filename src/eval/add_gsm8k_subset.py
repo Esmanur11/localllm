@@ -18,6 +18,11 @@ GSM8K_TEST_URL = ("https://raw.githubusercontent.com/openai/grade-school-math/"
                   "master/grade_school_math/data/test.jsonl")
 TEST_SET = Path(__file__).parent / "test_set.jsonl"
 
+# Reference answers we found to be wrong in the official data, checked by hand.
+# Line 1309: the official solution adds Maryam's difference (400) instead of Sarah's 300,
+# so it gets 2280; the correct total is 750 + 430 + 700 + 300 = 2180.
+CORRECTIONS = {1309: (2180, "the official solution adds 400 instead of Sarah's 300 (750 + 430 + 700 + 300 = 2180)")}
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -36,6 +41,11 @@ def main():
         ex = gsm8k[i]
         # Every GSM8K answer ends with "#### <final number>"
         gold = ex["answer"].split("####")[-1].strip().replace(",", "")
+        source = f"GSM8K test split, line {i} (Cobbe et al., 2021, MIT licence)"
+        if i in CORRECTIONS:
+            fixed, why = CORRECTIONS[i]
+            source += f"; reference corrected from {gold} to {fixed}: {why}"
+            gold = str(fixed)
         rows.append({
             "id": f"gsm8k_{i:04d}",
             "lang": "en",
@@ -45,7 +55,7 @@ def main():
             "reference_answer": float(gold) if "." in gold else int(gold),
             "aliases": [],
             "scoring": "numeric",
-            "source": f"GSM8K test split, line {i} (Cobbe et al., 2021, MIT licence)",
+            "source": source,
         })
 
     with TEST_SET.open("w", encoding="utf-8") as f:

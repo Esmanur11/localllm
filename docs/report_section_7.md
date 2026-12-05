@@ -19,7 +19,7 @@ variants. Two typical failures:
 answered *"'Sefiller' romanının yazarı Orhan Pamuk'tur."* and Q4_K_M answered *"Orhan Pamuk yazdı."* The commercial API
 answered correctly. The model gives a fluent, confident and wrong answer, and a user without background knowledge
 could not notice the error. This is the most common type of failure in our results: the self-hosted variants reach
-91.1–93.3 % accuracy in English but only 56.0–64.0 % in Turkish.
+93.3–95.6 % accuracy in English but only 56.0–64.0 % in Turkish.
 
 **Arithmetic word problem.** *"Bir kalem 12 TL, bir defter 25 TL'dir. Ali 3 kalem ve 2 defter alırsa toplam kaç TL öder?"*
 (reference: 86). Q8_0 and Q4_K_M answered 101 TL, AWQ INT4 129 TL, and the API 86 TL. The self-hosted variants wrote

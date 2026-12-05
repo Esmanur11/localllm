@@ -280,7 +280,7 @@ Final answer: 29"
 2026-12-04T15:39:39+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1232,0.104,3.4298,25.56,94,85,usage,8110.2,2104.5,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,15,15,,"Eve originally had 20 pieces of pomelos. After giving some away, she is left with \(\frac{1}{4}\) of her original amount, which is \(20 \times \frac{1}{4} = 5\) pomelos. Therefore, Eve gave away \(20 - 5 = 15\) pomelos.
 
 Final answer: 15"
-2026-12-04T15:39:42+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1309,0.1101,4.7616,25.37,107,118,usage,8110.2,2128.8,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,0.0,2280,2180,,"Alexandra raises $430. Kim raises $320 more than Alexandra, so Kim raises $430 + $320 = $750. Maryam raises $400 more than Sarah, who raises $300, so Maryam raises $300 + $400 = $700. 
+2026-12-04T15:39:42+00:00,qwen2.5-7b-q8_0,ollama,gsm8k_1309,0.1101,4.7616,25.37,107,118,usage,8110.2,2128.8,qwen2.5-7b-q8_0,1,en,math_public,medium,numeric,1.0,2180,2180,,"Alexandra raises $430. Kim raises $320 more than Alexandra, so Kim raises $430 + $320 = $750. Maryam raises $400 more than Sarah, who raises $300, so Maryam raises $300 + $400 = $700. 
 
 Adding these amounts together, the total raised is $430 + $750 + $300 + $700 = $2180.
 
@@ -529,7 +529,7 @@ Final answer: 29"
 2026-12-04T15:43:06+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1232,0.1015,2.4109,32.04,94,74,usage,12776.2,2992.0,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,15,15,,"Eve originally had 20 pieces of pomelos. After giving some away, she is left with \( \frac{1}{4} \) of 20, which is 5 pomelos. Therefore, Eve gave away \( 20 - 5 = 15 \) pomelos.
 
 Final answer: 15"
-2026-12-04T15:43:09+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1309,0.1053,2.9128,32.06,107,90,usage,12776.2,3033.7,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,0.0,2280,2180,,"Alexandra raises $430.
+2026-12-04T15:43:09+00:00,qwen2.5-7b-q4_k_m,ollama,gsm8k_1309,0.1053,2.9128,32.06,107,90,usage,12776.2,3033.7,qwen2.5-7b-q4_k_m,1,en,math_public,medium,numeric,1.0,2180,2180,,"Alexandra raises $430.
 Kim raises $430 + $320 = $750.
 Maryam raises $300 + $400 = $700.
 Sarah raises $300.
@@ -791,7 +791,7 @@ Final answer: 29 liters"
 2026-12-04T15:44:46+00:00,gpt-5.6-luna,openai,gsm8k_1232,0.6573,1.0143,120.43,66,43,usage,5116.2,2028.9,openai,1,en,math_public,medium,numeric,1.0,15,15 pomelos,,"Eve had \(20 \times \frac14 = 5\) pomelos left, so she gave away \(20 - 5 = 15\).
 
 Final answer: 15 pomelos"
-2026-12-04T15:44:47+00:00,gpt-5.6-luna,openai,gsm8k_1309,0.6075,1.1033,104.88,76,52,usage,5116.2,2052.4,openai,1,en,math_public,medium,numeric,0.0,2280,"$2,180",,"Kim: $430 + $320 = $750  
+2026-12-04T15:44:47+00:00,gpt-5.6-luna,openai,gsm8k_1309,0.6075,1.1033,104.88,76,52,usage,5116.2,2052.4,openai,1,en,math_public,medium,numeric,1.0,2180,"$2,180",,"Kim: $430 + $320 = $750  
 Maryam: $300 + $400 = $700  
 Total: $430 + $750 + $300 + $700 = $2,180
 
@@ -1108,7 +1108,7 @@ To find out how many pomelos Eve gave away, we subtract the pomelos she has left
 \[ 20 - 5 = 15 \]
 
 Final answer: 15"
-2026-12-04T15:52:38+00:00,qwen2.5-7b-awq,vllm,gsm8k_1309,0.0939,3.1589,41.11,107,126,usage,12976.2,3860.5,qwen2.5-7b-awq,1,en,math_public,medium,numeric,0.0,2280,2180,,"Kim raises $320 more than Alexandra, so Kim raises $750 (since $430 + $320 = $750).  
+2026-12-04T15:52:38+00:00,qwen2.5-7b-awq,vllm,gsm8k_1309,0.0939,3.1589,41.11,107,126,usage,12976.2,3860.5,qwen2.5-7b-awq,1,en,math_public,medium,numeric,1.0,2180,2180,,"Kim raises $320 more than Alexandra, so Kim raises $750 (since $430 + $320 = $750).  
 Maryam raises $400 more than Sarah, so Maryam raises $700 (since $300 + $400 = $700).
 
 Adding up all their contributions:
