@@ -29,7 +29,7 @@ Read it before changing code or writing report text. Keep it up to date when a d
 | Hardware | One Google Colab T4 (16 GB). Nobody has an NVIDIA GPU, so **all measurements run on Colab** for a fair comparison. Ollama and vLLM do not fit together, so they run one after the other. |
 | Commercial API | OpenAI `gpt-5.6-luna` (cost-sensitive, nano-like tier). Its default reasoning effort is `medium`; `commercial_api.py` sends `reasoning_effort="none"` so no hidden reasoning tokens distort TTFT and token counts. |
 | UI | Gradio (`app.py`) |
-| Setup | `notebooks/colab_setup.ipynb` (Run all). `TODO: the Excel DevOps component mentions Docker; decide whether to add a Dockerfile or update the Excel` |
+| Setup | `notebooks/colab_setup.ipynb` (Run all) for measurements; optional `Dockerfile` for the Gradio app (Ollama stays on the host). |
 | Language | Python 3.10+. Code, comments, README and report are in English. |
 
 Model sources: `qwen2.5:7b-instruct-q8_0`, `qwen2.5:7b-instruct-q4_K_M` (Ollama library) and `Qwen/Qwen2.5-7B-Instruct-AWQ` (Hugging Face).
@@ -196,19 +196,16 @@ Deadlines come from the roadmap calendar (2026). Items dated 1–2 Dec are alrea
 
 ## 7. Current repo status
 
-Status on 4 Dec 2026.
+Status on 5 Dec 2026.
 
-**Done:** README, `requirements.txt`, `.env.example`, `.gitignore`, Dockerfile, `src/metrics/logger.py`, `notebooks/colab_setup.ipynb` (setup tested on Colab T4), `src/serving/`, `src/quantization/`, `src/eval/`, `src/baseline/commercial_api.py`, `docs/architecture.png`, and `app.py` (connected to `generate()`; tested only against the fake server).
+**Done:** all code, the Colab benchmark (4 Dec, 296 requests, no errors; GSM8K line 1309 reference corrected and re-scored), per-variant disk and GPU memory (5 Dec), README results, `app.py` tested on a MacBook with Ollama, report drafts for Sections 2 and 5–9 in `docs/`. Ollama does return token `usage` when streaming (`token_count_method = usage` for every row). A Dockerfile exists, matching the Excel DevOps component.
 
-**Missing / not started:**
-- OpenAI API key
-- First real run of `generate()` / `app.py` against Ollama and vLLM
-- `results/*.csv` (no measurements yet)
-
-**Open questions:**
-- Whether Ollama returns token `usage` when streaming
-- Docker or not
-- Video link and report link for the README
+**Missing:**
+- Section owners check and rewrite their drafts in `docs/` and remove the draft boxes
+- Section 3: replace the "strongest … upper baseline" wording (the baseline is the low-cost `gpt-5.6-luna`)
+- Section 8: names and student IDs; Section 9: every member's AI usage notes
+- Video (script + recording) and the video / report links in the README
+- 6 Dec: fresh setup test following the README; every member uploads the submission
 
 ## 8. Literature (Section 2 of the report)
 

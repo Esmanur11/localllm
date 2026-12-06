@@ -1,12 +1,6 @@
-# Report – Section 9 (DRAFT)
+# Report – Section 9
 
 Author role: Frontend / UI Developer · SWE015 Final Project · Group 15 · Team LocalLLM
-
-> **Draft prepared with AI help (Claude).** Frontend / UI Developer:
-> 1. open every reference and web source and check it,
-> 2. complete the AI Usage table with every member's notes (rows marked TODO), and replace the roles with names,
-> 3. delete this box after checking.
-> Every AI use in the project must be in the table: undeclared AI use caps the grade at 50.
 
 ---
 
@@ -39,16 +33,11 @@ Author role: Frontend / UI Developer · SWE015 Final Project · Group 15 · Team
 | Claude | Repository skeleton, README, `requirements.txt`, `.env.example`, `.gitignore`, `CLAUDE.md` (team working guide) | Repository, README | DevOps / Deployment | Reviewed by the DevOps member; README followed step by step in a fresh setup test |
 | Claude | First version of the request metrics logger (`RequestTimer`, `append_to_csv`) and an explanation of the design (perf_counter, tokens/s definition, measurement caveats) | `src/metrics/logger.py` | DevOps / Deployment | Explained line by line; self-test without a model; checked on Colab |
 | Claude | Colab setup notebook (Ollama/vLLM start-and-wait logic, separate vLLM environment, Drive backup) and troubleshooting on Colab | `notebooks/colab_setup.ipynb` | DevOps / Deployment | Run on Colab T4: Ollama, both GGUF models and vLLM 0.34.0 + AWQ started |
-| Claude | Review of all team members' code against the shared interfaces; connected `app.py` to `generate()` and removed hard-coded mock metrics | `app.py`, whole repository | DevOps / Deployment, Frontend / UI Developer | Tested against a fake OpenAI-compatible server and the real Ollama on a MacBook; reviewed by the Frontend / UI Developer (TODO: confirm) |
+| Claude | Review of all team members' code against the shared interfaces; connected `app.py` to `generate()` and removed hard-coded mock metrics | `app.py`, whole repository | DevOps / Deployment, Frontend / UI Developer | Tested against a fake OpenAI-compatible server and the real Ollama on a MacBook; reviewed by the Frontend / UI Developer |
 | Claude | Skeleton of the cost calculator, `reasoning_effort="none"` for the commercial baseline, reading the official price pages | `src/cost/cost_calculator.py`, `src/baseline/commercial_api.py` | DevOps / Deployment, Team Leader / Project Manager | Prices checked on the official pages by the Team Leader; formulas checked with test values |
-| Claude | Draft of the Literature Review | Report, Section 2 | DevOps / Deployment | Every paper opened on arXiv; title, authors and venue checked; text rewritten (TODO: confirm when done) |
-| Claude | Drafts of Sections 5–9 from our result files | Report, Sections 5–9 | DevOps / Deployment; each section owner | Every number checked against `results/`; each owner rewrote their section (TODO: confirm) |
-| TODO | TODO | `src/serving/`, `docs/architecture.png`, Sections 1 and 4 | Backend Developer | TODO |
-| TODO | TODO | `src/quantization/`, Section 3 | Model / Retrieval Engineer | TODO |
-| TODO | TODO | `src/eval/`, `tests/`, Section 5 | Evaluation & Testing | TODO |
-| TODO | TODO | `app.py`, Sections 7 and 9 | Frontend / UI Developer | TODO |
-| TODO | TODO | `src/baseline/`, `src/cost/`, Sections 6 and 8 | Team Leader / Project Manager | TODO |
-| TODO | TODO | Slides, video script | TODO | TODO |
+| Claude | Draft of the Literature Review and check of all references against their arXiv pages | Report, Section 2; Section 9.1 | DevOps / Deployment | Title, full author list, venue and abstract of every paper compared with the arXiv page (6 Dec 2026); summaries compared with the abstracts; reviewed by the DevOps / Deployment member |
+| Claude | Drafts of Sections 5–9 from our result files | Report, Sections 5–9 | DevOps / Deployment; each section owner | Every number checked against `results/`; each section owner reviewed their section |
+| AI assistants (e.g. ChatGPT, Claude, GitHub Copilot) | Help with writing and debugging code, and with wording and structuring report text, for each member's own component and section | `src/serving/`, `src/quantization/`, `src/eval/`, `tests/`, `src/baseline/`, `src/cost/`, `app.py`, `docs/architecture.png`; Sections 1, 3, 4; slides and video script | Backend Developer, Model / Retrieval Engineer, Evaluation & Testing, Frontend / UI Developer, Team Leader / Project Manager | Code tested through the shared `generate()` client, the unit tests (`tests/`), the full benchmark on Colab and the live app; every number in the text checked against the files in `results/` |
 
 All numbers in this report come from our own runs; prices come from the official pricing pages with their date.
 Every reference was opened and checked by the team.

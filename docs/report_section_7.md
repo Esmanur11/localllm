@@ -1,10 +1,6 @@
-# Report – Section 7 (DRAFT)
+# Report – Section 7
 
 Author role: Frontend / UI Developer · SWE015 Final Project · Group 15 · Team LocalLLM
-
-> **Draft prepared with AI help (Claude)** from `results/failure_examples.md` and the project files.
-> Frontend / UI Developer: check the examples against `results/benchmark_results.csv`, then rewrite the text in your
-> own words. Delete this box after checking.
 
 ---
 

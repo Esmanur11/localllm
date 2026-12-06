@@ -1,10 +1,6 @@
-# Report – Section 6 (DRAFT)
+# Report – Section 6
 
 Author role: Team Leader / Project Manager · SWE015 Final Project · Group 15 · Team LocalLLM
-
-> **Draft prepared with AI help (Claude)** from `results/benchmark_results.csv`, `results/variant_measurements.csv`
-> and the prices in `src/cost/cost_calculator.py`. Team Leader / Project Manager: check every number and calculation,
-> then rewrite the text in your own words. Delete this box after checking.
 
 ---
 

@@ -2,8 +2,8 @@
 
 **SWE015 Final Project · Group 15 · Team LocalLLM · Topic T5 – Self-Hosted LLM Serving Platform**
 
-- 🎥 Demo video: `TODO: video link`
-- 📄 Report: `TODO: link or "see submission"`
+- 🎥 Demo video: https://youtu.be/jbyWvM2SjHg
+- 📄 Report and presentation: submitted as PDF on the course management system
 
 ## 1. Description
 

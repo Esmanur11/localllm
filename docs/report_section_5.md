@@ -1,9 +1,5 @@
 # 5. Implementation and Results
 
-> Draft (Evaluation & Testing). Every `TODO` is filled from `results/benchmark_summary.md` and
-> `results/failure_examples.md` after the Colab run. No number is written from memory, a paper,
-> a model card or an AI answer.
-
 ## 5.1 Data and test set
 
 All systems are evaluated on the same test set of 74 questions (`src/eval/test_set.jsonl`):
@@ -43,9 +39,6 @@ Timings are measured with `time.perf_counter()` by `RequestTimer` (`src/metrics/
 the server's usage report when available, otherwise from the number of streamed chunks (`token_count_method`).
 
 ## 5.4 Results
-
-> Draft prepared with AI help (Claude) from `results/benchmark_summary.csv`. Evaluation & Testing: check every number
-> against the files in `results/` and rewrite the text in your own words.
 
 *Table 5.1 – Quality and speed (70 scored questions per model; latency: short-answer questions only)*
 

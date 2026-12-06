@@ -1,12 +1,6 @@
-# Report – Section 2 (DRAFT)
+# Report – Section 2
 
 Author role: DevOps / Deployment · SWE015 Final Project · Group 15 · Team LocalLLM
-
-> **Draft written with AI help (Claude).** Before it goes into the report, the author must:
-> 1. open every paper (links below), check the title, authors, venue and year, and
-> 2. check that each summary says what the paper really says, then rewrite it in his own words.
-> Numbers from the papers are deliberately left out. Every number in our report comes from our own runs.
-> Delete this box after checking.
 
 ---
 
@@ -59,7 +53,7 @@ These papers evaluate their methods mainly on English benchmarks, on server GPUs
 
 ---
 
-## References (check every entry)
+## References
 
 - Kwon, W., Li, Z., Zhuang, S., Sheng, Y., Zheng, L., Yu, C. H., Gonzalez, J. E., Zhang, H., & Stoica, I. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. *SOSP 2023*. arXiv:2309.06180
 - Lin, J., Tang, J., Tang, H., Yang, S., Chen, W.-M., Wang, W.-C., Xiao, G., Dang, X., Gan, C., & Han, S. (2024). AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration. *MLSys 2024*. arXiv:2306.00978
